@@ -1,183 +1,117 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/shamuddin/isomorphic-labs-5-billion-record-round-for-ai-drug-design-5gk1",
-      "pushed_at": "2026-11-28",
-      "title": "Isomorphic Labs 5 Billion: Record Round for AI Drug Design",
+      "url": "https://dev.to/cognitalk/inside-the-ai-training-data-market-gabe-greenberg-g2i-1h15",
+      "pushed_at": "2026-11-29",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i | AI训练数据的隐秘帝国：对话G2I CEO，揭秘百亿美金“数据军火”市场的游戏规则",
       "score": 9
-    },
-    {
-      "url": "https://dev.to/shamuddin/sarvam-token-factory-india-launch-ai-inference-from-rs-14-5p1",
-      "pushed_at": "2026-11-28",
-      "title": "Sarvam Token Factory India Launch: AI Inference From Rs 14",
-      "score": 9
-    },
-    {
-      "url": "https://dev.to/shamuddin/olala-mini-7a1b-is-open-but-only-its-fork-can-run-it-o95",
-      "pushed_at": "2026-11-28",
-      "title": "Olala Mini 7A1B Is Open, But Only Its Fork Can Run It",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/shakeelahmed/your-ai-agent-aces-linux-then-fails-4-out-of-5-iphone-tasks-3p38",
-      "pushed_at": "2026-11-28",
-      "title": "Your AI Agent Aces Linux — Then Fails 4 Out of 5 iPhone Tasks",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/shamuddin/mai-code-2-launch-price-vs-benchmark-reality-for-enterprise-coding-2iii",
-      "pushed_at": "2026-11-28",
-      "title": "MAI Code 2 Launch: Price vs Benchmark Reality for Enterprise Coding",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/firecrawl/firecrawl",
-      "pushed_at": "2026-11-28",
-      "title": "firecrawl/firecrawl",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-11-28",
-      "title": "mjmirza/app-store-compliance",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "pushed_at": "2026-11-28",
-      "title": "zhouxiaoka/autoclip",
-      "score": 8
-    },
-    {
-      "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-11-28",
-      "title": "Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw",
-      "pushed_at": "2026-11-28",
-      "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-      "score": 8
-    },
-    {
-      "url": "https://tesseracted.com/experiments-llm-os/",
-      "pushed_at": "2026-11-28",
-      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-      "score": 8
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
-      "pushed_at": "2026-11-28",
-      "title": "AI takes a swing at physics' biggest puzzle",
-      "score": 7
-    },
-    {
-      "url": "https://dev.to/shamuddin/spoton-restaurant-ai-agent-one-deli-saved-124000-4fl0",
-      "pushed_at": "2026-11-28",
-      "title": "SpotOn Restaurant AI Agent: One Deli Saved $124,000",
-      "score": 7
     },
     {
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "title": "cathrynlavery/diagram-design",
-      "score": 7
+      "score": 8
     },
     {
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "pushed_at": "2026-11-28",
-      "title": "Tracer-Cloud/opensre",
-      "score": 7
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "pushed_at": "2026-11-29",
+      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "score": 8
     },
     {
-      "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
-      "pushed_at": "2026-11-28",
-      "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
-      "score": 7
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "pushed_at": "2026-11-28",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/routeflags/ai-citation-monitor",
-      "pushed_at": "2026-11-28",
-      "title": "Show HN: A CLI that measures whether AI answers cite your site",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/francescor/oscura-atti",
-      "pushed_at": "2026-11-28",
-      "title": "Show HN: Redact personal data in documents with consistent labels",
+      "url": "https://dev.to/uchitchakma/building-a-zero-upload-in-browser-neural-text-to-speech-engine-with-kokoro-82m-webgpu-webassembly-37h1",
+      "pushed_at": "2026-11-29",
+      "title": "Building a Zero-Upload In-Browser Neural Text-to-Speech Engine with Kokoro-82M, WebGPU & WebAssembly",
       "score": 7
     },
     {
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "title": "google-labs-code/stitch-skills",
-      "score": 6
+      "score": 7
+    },
+    {
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "pushed_at": "2026-11-29",
+      "title": "zhouxiaoka/autoclip",
+      "score": 7
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "pushed_at": "2026-11-29",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/webbrain-one/webbrain",
+      "pushed_at": "2026-11-29",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "score": 7
     },
     {
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "title": "mvanhorn/last30days-skill",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-11-28",
-      "title": "Agent 上车元年，支付宝造了一个行动座舱",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "pushed_at": "2026-11-29",
+      "title": "mjmirza/app-store-compliance",
       "score": 6
     },
     {
-      "url": "https://construct22.com/",
-      "pushed_at": "2026-11-28",
-      "title": "Group chat where your AI talks behind your back",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "pushed_at": "2026-11-29",
+      "title": "Tracer-Cloud/opensre",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-      "pushed_at": "2026-11-28",
-      "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745576&idx=2&sn=46f3c08c790a24b5ebca7731e8518434",
+      "pushed_at": "2026-11-29",
+      "title": "奥特曼宣布：OpenAI推出隐私推理！GPT-6.2修正额度错误，开发者却怒了",
       "score": 6
     },
     {
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "pushed_at": "2026-11-28",
-      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-11-29",
+      "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
       "score": 6
     },
     {
-      "url": "https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2",
-      "pushed_at": "2026-11-28",
-      "title": "An Overview of Go's Tooling: Version 2",
+      "url": "https://compunity.ai/",
+      "pushed_at": "2026-11-29",
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
       "score": 6
     },
     {
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "pushed_at": "2026-11-28",
-      "title": "datasette-charts 0.4a0",
-      "score": 5
+      "url": "https://github.com/loayabdalslam/HR-AGENT",
+      "pushed_at": "2026-11-29",
+      "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+      "score": 6
+    },
+    {
+      "url": "https://trylanes.com",
+      "pushed_at": "2026-11-29",
+      "title": "Show HN: Lanes, computer-use agents that find your first users",
+      "score": 6
     },
     {
       "url": "https://github.com/openvinotoolkit/openvino",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "title": "openvinotoolkit/openvino",
       "score": 5
     },
     {
       "url": "https://github.com/toeverything/AFFiNE",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "title": "toeverything/AFFiNE",
       "score": 5
     },
     {
-      "url": "https://news.ycombinator.com/item?id=50672873",
-      "pushed_at": "2026-11-28",
-      "title": "Show HN: OpenMessageBoard: a message board spec for people and AI agents",
+      "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+      "pushed_at": "2026-11-29",
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
       "score": 5
     }
   ]
