@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-30",
+  "highlights": [
+    "这款名为`mvanhorn/last30days-skill`的AI代理技能通过并行搜索Reddit、X、YouTube、HN及Polymarket等十余个平台，利用点赞数和真实现金押注进行加权评分，从而生成基于真实用户共识的摘要，弥补了传…",
+    "Ghost-Downloader-3 是一款支持 Windows、macOS、Linux 和 Android 四平台的集成下载工具，兼容 HTTP、Magnet/BT、M3U8 及 YouTube/Bilibili 等协议，具备真实浏览器 …",
+    "Enalitica 对 10 万多家电商店铺的分析显示，AI 购物带来的订单占比同比翻了四倍，且近 90% 来自新客，但 Valtech 和 Criteo 专家指出高转化率可能仅反映高意向而非新增需求，需通过控制实验评估真实增量。Crite…"
+  ],
+  "items": [
+    {
+      "id": "b88590c43555",
+      "title": "mvanhorn/last30days-skill",
+      "summary": "这款名为`mvanhorn/last30days-skill`的AI代理技能通过并行搜索Reddit、X、YouTube、HN及Polymarket等十余个平台，利用点赞数和真实现金押注进行加权评分，从而生成基于真实用户共识的摘要，弥补了传统搜索引擎仅依赖编辑内容的缺陷。该工具支持通过`npx skills add`或插件市场安装，具备零配置特性，能在30秒内通过设置向导解锁多个数据源，适用于在销售前调研企业或会前掌握人物近况等场景。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "tags": [
+        "Agent",
+        "信息检索",
+        "开源项目",
+        "工作流"
+      ],
+      "why_now": "last30days-skill刚发布，让AI一次性打通Reddit、X、Polymarket等10多个平台的实时数据，精准捕捉30天内的市场动向。",
+      "why_now_en": "Zero-config, cross-platform agent skill launches now.",
+      "summary_en": "Last30days-skill is an AI agent tool that performs parallel searches across Reddit, X, YouTube, Polymarket, and the web to generate grounded summaries based on user engagement metrics like upvotes and real-money odds rather than editorial curation. Compatible with over 50 agent hosts including Claude Code, Codex, and Cursor, it operates on a zero-config baseline for Reddit, HN, and GitHub while requiring user keys to unlock additional platforms. By bridging disconnected data silos that individual models like ChatGPT or Gemini cannot access natively, the tool enables users to retrieve recent, high-signal information for business research, personal meeting prep, and technical development.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "f1a82f8367a7",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "summary": "Ghost-Downloader-3 是一款支持 Windows、macOS、Linux 和 Android 四平台的集成下载工具，兼容 HTTP、Magnet/BT、M3U8 及 YouTube/Bilibili 等协议，具备真实浏览器 TLS 指纹以规避反爬虫检测，并提供 aria2 兼容的 RPC API。该项目起源于辅助 B 站创作者管理资源的热情项目，现已演变为支持跨平台原生体验及插件生态系统的成熟工具，支持在下载过程中动态调整 URL、头部信息或代理配置。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "tags": [
+        "GitHub开源项目",
+        "下载工具",
+        "跨平台",
+        "开发者工具"
+      ],
+      "why_now": "该文章为下载工具更新日志，无明确时效性信号，故输出：",
+      "why_now_en": "No clear timeliness signal found.",
+      "summary_en": "Ghost Downloader is a cross-platform application for Windows 10+, macOS 13.0+, Linux (glibc 2.35+), and Android 9.0+ that consolidates support for HTTP, Magnet/BT, FTP, M3U8, MPEG-DASH, and eD2k protocols into a single native interface. The tool features smart chunking, auto-bandwidth detection, and real-browser TLS fingerprints to bypass anti-bot checks, while including specialized capabilities for YouTube/Bilibili clip selection and GitHub/HuggingFace mirror acceleration. It supports live M3U8 recording on Android and offers an aria2-compatible RPC API, with system requirements specifying AVX instruction set support due to its Qt 6.6+ framework.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "d5cab7cf656c",
+      "title": "Lessons from AI Shopping Thus Far",
+      "summary": "Enalitica 对 10 万多家电商店铺的分析显示，AI 购物带来的订单占比同比翻了四倍，且近 90% 来自新客，但 Valtech 和 Criteo 专家指出高转化率可能仅反映高意向而非新增需求，需通过控制实验评估真实增量。Criteo 数据显示 70% 以上的 AI 推荐直接落地产品页，绕过了传统零售媒体广告位，同时 StoreHero 分析 2.1 万次 AI 响应发现推荐品牌首位每天变更率达 55%，迫使商家将关注点从固定排名转向被推荐的频次，并需在缺乏对话上下文的情况下通过着陆页信号优化个性化体验。",
+      "score": 8,
+      "topic": "AI+电商",
+      "source": "Practical Ecommerce",
+      "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+      "tags": [
+        "AI购物助手",
+        "零售媒体",
+        "电商归因",
+        "AI流量分析"
+      ],
+      "why_now": "Criteo数据显示超70%的AI推荐直达商品页，正在削弱传统零售媒体价值。",
+      "why_now_en": "AI shopping order share quadrupled YoY, forcing retailers to rethink retail media.",
+      "summary_en": "An analysis of over 100,000 ecommerce stores reveals that AI-referred orders have quadrupled year-over-year, with nearly 90% originating from first-time customers, though experts caution that high conversion rates may reflect high intent rather than true demand incrementality. While AI shopping creates unstable digital shelf space—where the top recommended brand changes in 55% of repeat tests across 21,000 responses—it disrupts retail media by directing over 70% of referrals directly to product pages, bypassing traditional sponsored search and category listings.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "9c939c7199af",
+      "title": "cathrynlavery/diagram-design",
+      "summary": "该项目提供包含52种图表类型的Agent Skill，生成无阴影、非Mermaid的自包含HTML+SVG文件以适配品牌风格，支持通过`npx skills add`或Claude Code插件市场安装。用户可通过自然语言指令让Cursor、Claude Code等代理自动生成架构、象限等图表，并支持从网站导入调色板和字体，在Claude Desktop中需使用特定脚本构建限定ZIP包以绕过200文件限制。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "tags": [
+        "Agent Skills",
+        "图表生成",
+        "Cursor",
+        "Claude Code",
+        "开源工具"
+      ],
+      "why_now": "支持Cursor、Claude Code等多智能体技能市场，填补了无Mermaid依赖的自包含图表生成空白。",
+      "why_now_en": "It supports 9 coding agents including Cursor and Claude Code.",
+      "summary_en": "The diagram-design agent skill generates 52 types of self-contained HTML + SVG diagrams for AI coding assistants like Claude Code, Cursor, and GitHub Copilot, eliminating dependency on rendering libraries like Mermaid. Users install it via the command `npx skills add cathrynlavery/diagram-design` or through the Claude Code plugin marketplace, enabling plain-language prompts to produce brand-matched visual outputs in a single file. The tool supports multi-host installation with symlink or copy methods and includes a custom build script for Claude Desktop to handle its 200-file ZIP upload limit.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "83475f57615f",
+      "title": "Tracer-Cloud/opensre",
+      "summary": "OpenSRE是一款开源的CI/CD可靠性智能体（CLI Agent），当前处于公开Alpha阶段，旨在自动追踪失败构建的根本原因并推送修复方案供审查。它支持自托管部署并允许接入自有模型，可集成EKS、Kubernetes、Grafana等基础设施以调查生产事故，通过区分CI故障与代码故障来解决CI不稳定导致的问题。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "tags": [
+        "开源项目",
+        "CI/CD",
+        "Agent",
+        "DevOps"
+      ],
+      "why_now": "开源CI修复智能体OpenSRE刚发布Public Alpha，提供自助托管新窗口。",
+      "why_now_en": "",
+      "summary_en": "OpenSRE is an open-source CLI agent for CI/CD reliability that reads failed runs, traces causes, and pushes fixes for review while maintaining self-hosted deployment with user-provided models. Currently in public alpha, it integrates with infrastructure tools like Kubernetes, EKS, and Datadog to distinguish between CI-caused and code-caused failures, reducing developer downtime by automating incident investigation across production environments.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "5e3b6c9f20fc",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "Antigravity CLI 在 1.5.17 版本中引入回归缺陷，导致使用 `--agent` 指定自定义代理时，Gemini 模型每个 token 消耗的 4.00 倍周配额和 5 小时配额，而该版本下默认代理的配额消耗与 1.5.16 版本保持一致。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Best",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "tags": [
+        "Google Antigravity",
+        "Gemini CLI",
+        "Bug报告",
+        "Quota回归",
+        "Agent配置"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Starting with Antigravity CLI version 1.5.17, using the \"custom-agent\" flag via the ACP interface causes Gemini quota consumption to spike to 4.00x per token compared to version 1.5.16, a regression not noted in release logs. This 4x penalty applies specifically to custom agents (e.g., minimal 1-line prompts with no tools), whereas the default agent maintains the standard 1:1 quota ratio across both versions.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "a2b5c6d85ba5",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "summary": "NVIDIA被多名作家（包括Abdi Nazemian和Susan Orlean）起诉，指控其使用aria2c和put.io等工具下载盗版书籍后未完全关闭上传功能，导致向第三方“做种”并分发侵权内容。诉讼文件披露，NVIDIA通过“PDF提取项目”将2.5亿页源自Anna’s Archive和LibGen的盗版数据共享给Adobe、Cohere和Imbue等合作伙伴，以换取对方在其产品中使用NVIDIA的NeMo模型。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "Hacker News Best",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "tags": [
+        "法律合规",
+        "数据版权",
+        "Nvidia",
+        "诉讼",
+        "Adobe"
+      ],
+      "why_now": "Nvidia因向Adobe共享盗版书遭二次修订诉讼，或引发AI数据合规审查危机。",
+      "why_now_en": "",
+      "summary_en": "In an amended class action lawsuit, authors allege that NVIDIA used aria2c and put.io to download pirated books from shadow libraries and failed to disable seeding, thereby distributing copyrighted content to third parties. NVIDIA also allegedly shared 250 million pages of pirated PDFs extracted from Anna’s Archive and LibGen with partners including Adobe, Cohere, and Imbue to build differentiated AI models for the NeMo pipeline.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "76697cda234f",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "summary": "嬴彻科技通过部署数千台前装量产智能重卡，在三年内将商业运营里程从5000万公里增至12亿公里，并预计2026年底实现1万台订单，确立了基于货运原生物理AI（Freight Physical AI）的竞争优势。其技术体系通过车辆感知（Vehicle-aware E2E）、真实场景库（ROSL）及高精仿真（Freight World Model）构建了覆盖车辆物理、场景长尾及安全验证的五重壁垒，在头部快递快运场景保持超90%市占率，验证了货运自动驾驶相较于乘用车智驾在复杂物理约束下的独立技术路径与商业化落地能力。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "tags": [
+        "自动驾驶",
+        "货运",
+        "嬴彻",
+        "物理AI",
+        "行业分析"
+      ],
+      "why_now": "嬴彻10月新增2亿公里且L4轻卡开启试运营，标志货运自动驾驶进入商业复利期。",
+      "why_now_en": "",
+      "summary_en": "Yinche Technology has accumulated 1.2 billion kilometers of commercial autonomous truck driving over three years, a 20x increase, supported by a fleet of thousands of pre-installed heavy trucks with 97% highway network coverage and over 90% market share in top-tier express scenarios. The company employs a \"Freight Physical AI\" architecture that explicitly encodes vehicle physics (payload, trailer dynamics) into end-to-end models, rather than relying on general-purpose passenger car models, to address unique freight complexities like braking distance and cargo stability. By utilizing a Real-world Operation Scenario Library (ROSL) and a specialized Freight World Model, the system ensures sensor-consistent simulation and safety validation tailored to long-haul and complex freight operations.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "aaf2513852ce",
+      "title": "Creating AI Test Agents Using Copilot + Playwright: Building the Future of Autonomous Software Testing",
+      "summary": "该文提出了一种结合GitHub Copilot与Playwright的AI测试代理架构，通过规划、测试生成、执行及结果分析等模块化代理，将传统基于脚本的自动化升级为具备自主决策能力的智能系统。该方案利用大语言模型（LLMs）理解业务需求并生成Playwright TypeScript测试代码，实现了从“验证结账流程”等高阶目标到具体测试用例及代码的自动转化，最终通过CI/CD集成达成测试的自我修复与全生命周期管理。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/qaautomationtherapy/creating-ai-test-agents-using-copilot-playwright-building-the-future-of-autonomous-software-1opd",
+      "tags": [
+        "Copilot",
+        "Playwright",
+        "AI Agent",
+        "软件测试"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "AI Test Agents, powered by GitHub Copilot and Playwright, autonomously manage the full QA lifecycle by generating test cases, executing Playwright scripts, analyzing failures, and self-healing broken automation. Unlike traditional frameworks that follow predefined scripts, these agentic systems interpret business requirements to plan strategies and adapt to quality risks, effectively acting as autonomous quality engineers.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "1ff103515eb5",
+      "title": "Building an AI-Powered Lead Qualification System Using Agentic AI, CRM and Workflow Automation",
+      "summary": "该系统通过结合Agentic AI、CRM平台、REST API及Webhooks，利用智能体分析网站表单、邮件及通话记录等非结构化数据来识别购买意向，相比传统静态评分规则，实现了基于上下文分析的动态客户意图解读。架构上采用分层设计，将AI负责信息解读与后端业务评分引擎分离，确保在引入AI自动化决策的同时保留人工监督与确定性业务规则，以提升销售运营的效率与一致性。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/abdulhaseeb923/building-an-ai-powered-lead-qualification-system-using-agentic-ai-crm-and-workflow-automation-42km",
+      "tags": [
+        "Agentic AI",
+        "CRM",
+        "Workflow Automation",
+        "Lead Qualification"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Developers construct AI-powered lead qualification systems by integrating agentic AI with CRM platforms, REST APIs, and workflow automation to analyze structured and unstructured data, such as unstructured interactions and transcripts, for contextual customer intent. The architecture prioritizes hybrid decision-making that combines deterministic business rules with AI-assisted interpretation, utilizing a defined Ideal Customer Profile (ICP) scoring matrix to validate and route leads efficiently.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "0c18a72a14ba",
+      "title": "Laravel AI SDK: Human Approval and Safe Tool Failures",
+      "summary": "Laravel AI SDK v1.4.0 引入了人类审批机制与故障恢复功能，允许开发者在代码层面为敏感操作（如超过100美元的退款）设置强制审批门禁，防止模型因提示词注入或幻觉导致风险操作；同时，该版本确保工具执行异常时智能体运行不会崩溃，而是向模型反馈错误以便其调整响应，从而提升生产环境的安全性。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/itxshakil/laravel-ai-sdk-human-approval-and-safe-tool-failures-3gpn",
+      "tags": [
+        "Laravel",
+        "AI Agent",
+        "Human-in-the-loop",
+        "代码实现"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "370eb9b882ae",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "summary": "",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Best",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "tags": [
+        "低精度计算",
+        "GPU加速",
+        "矩阵运算",
+        "硬件优化"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "5149a89ab614",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "summary": "",
+      "score": 5,
+      "topic": "AI对行业的冲击",
+      "source": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "tags": [
+        "Simon Willison",
+        "AI趋势",
+        "工程师",
+        "职业影响",
+        "Lenny Podcast"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    }
+  ],
+  "directions": []
+}
