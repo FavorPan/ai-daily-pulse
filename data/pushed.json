@@ -1,118 +1,298 @@
 {
   "pushed": [
     {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-11-30",
-      "title": "mvanhorn/last30days-skill",
+      "url": "https://dev.to/sarbloc/how-i-prompt-codex-to-review-the-code-claude-writes-15j6",
+      "pushed_at": "2026-12-01",
+      "title": "How I prompt Codex to review the code Claude writes",
+      "score": 9
+    },
+    {
+      "url": "https://weights-as-code.pages.dev/",
+      "pushed_at": "2026-12-01",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "score": 9
+    },
+    {
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "pushed_at": "2026-12-01",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
       "score": 8
     },
     {
-      "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
-      "pushed_at": "2026-11-30",
-      "title": "Lessons from AI Shopping Thus Far",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "pushed_at": "2026-12-01",
+      "title": "HKUDS/CLI-Anything",
       "score": 8
     },
     {
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "pushed_at": "2026-11-30",
-      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/jingyaogong/minimind",
+      "pushed_at": "2026-12-01",
+      "title": "jingyaogong/minimind",
       "score": 8
     },
     {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "pushed_at": "2026-11-30",
-      "title": "cathrynlavery/diagram-design",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "pushed_at": "2026-12-01",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "score": 8
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "pushed_at": "2026-12-01",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "score": 8
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "pushed_at": "2026-12-01",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "score": 8
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=2&sn=1cf681a7cd92c7cd12fae28005c898e6",
+      "pushed_at": "2026-12-01",
+      "title": "刚刚，Meta爆改升级Scaling Law",
+      "score": 8
+    },
+    {
+      "url": "http://www.geekpark.net/news/374703",
+      "pushed_at": "2026-12-01",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "score": 8
+    },
+    {
+      "url": "http://www.geekpark.net/news/374698",
+      "pushed_at": "2026-12-01",
+      "title": "全世界的密码学专家，被 AI 吓「应激」了",
+      "score": 8
+    },
+    {
+      "url": "https://scottaaronson.blog/?p=10405",
+      "pushed_at": "2026-12-01",
+      "title": "Now It Can Be Told",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/ValeroisAI/Heimdall2",
+      "pushed_at": "2026-12-01",
+      "title": "Show HN: Bifrost / Heimdall,Reducing LLM's KV Cache and Train on Single 16GB GPU",
+      "score": 8
+    },
+    {
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "pushed_at": "2026-12-01",
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
       "score": 7
     },
     {
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "pushed_at": "2026-11-30",
-      "title": "Tracer-Cloud/opensre",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "pushed_at": "2026-12-01",
+      "title": "The Organizational AI Gap",
       "score": 7
     },
     {
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "pushed_at": "2026-11-30",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "pushed_at": "2026-12-01",
+      "title": "Greater Zurich: A frontier lab for physical AI",
       "score": 7
     },
     {
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "pushed_at": "2026-11-30",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "pushed_at": "2026-12-01",
+      "title": "elementalsouls/Claude-BugHunter",
       "score": 7
     },
     {
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "pushed_at": "2026-11-30",
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "pushed_at": "2026-12-01",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "score": 7
     },
     {
-      "url": "https://dev.to/qaautomationtherapy/creating-ai-test-agents-using-copilot-playwright-building-the-future-of-autonomous-software-1opd",
-      "pushed_at": "2026-11-30",
-      "title": "Creating AI Test Agents Using Copilot + Playwright: Building the Future of Autonomous Software Testing",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "pushed_at": "2026-12-01",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "score": 7
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "pushed_at": "2026-12-01",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "score": 7
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=1&sn=6e6e6fddb0a9665ff9b3a53401f4d9ff",
+      "pushed_at": "2026-12-01",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "score": 7
+    },
+    {
+      "url": "http://www.geekpark.net/news/374731",
+      "pushed_at": "2026-12-01",
+      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+      "score": 7
+    },
+    {
+      "url": "http://www.geekpark.net/news/374702",
+      "pushed_at": "2026-12-01",
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "score": 7
+    },
+    {
+      "url": "https://draftmux.raine.dev/",
+      "pushed_at": "2026-12-01",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "score": 7
+    },
+    {
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "pushed_at": "2026-12-01",
+      "title": "A Visual Guide to Agent Harnesses",
+      "score": 7
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "pushed_at": "2026-12-01",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/mspk97/how-tokenization-shapes-ai-model-input-pipelines-tradeoffs-and-debugging-243m",
+      "pushed_at": "2026-12-01",
+      "title": "How Tokenization Shapes AI Model Input Pipelines: Tradeoffs and Debugging",
       "score": 6
     },
     {
-      "url": "https://dev.to/abdulhaseeb923/building-an-ai-powered-lead-qualification-system-using-agentic-ai-crm-and-workflow-automation-42km",
-      "pushed_at": "2026-11-30",
-      "title": "Building an AI-Powered Lead Qualification System Using Agentic AI, CRM and Workflow Automation",
+      "url": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2",
+      "pushed_at": "2026-12-01",
+      "title": "The AI slowdown, round 2",
       "score": 6
     },
     {
-      "url": "https://dev.to/itxshakil/laravel-ai-sdk-human-approval-and-safe-tool-failures-3gpn",
-      "pushed_at": "2026-11-30",
-      "title": "Laravel AI SDK: Human Approval and Safe Tool Failures",
+      "url": "https://dev.to/azeem_shafeeq/the-most-useful-answer-an-ai-receptionist-can-give-is-i-dont-know-26hl",
+      "pushed_at": "2026-12-01",
+      "title": "The Most Useful Answer an AI Receptionist Can Give Is \"I Don't Know\"",
       "score": 6
     },
     {
-      "url": "https://dev.to/jay_videopudding/make-photo-move-ai-which-kind-of-motion-does-your-photo-actually-need-bn5",
-      "pushed_at": "2026-11-30",
-      "title": "Make Photo Move AI: Which Kind of Motion Does Your Photo Actually Need?",
+      "url": "https://github.com/obra/superpowers",
+      "pushed_at": "2026-12-01",
+      "title": "obra/superpowers",
       "score": 6
     },
     {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-11-30",
-      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "pushed_at": "2026-12-01",
+      "title": "firecrawl/firecrawl",
       "score": 6
     },
     {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-11-30",
-      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "pushed_at": "2026-12-01",
+      "title": "openvinotoolkit/openvino",
       "score": 6
     },
     {
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "pushed_at": "2026-11-30",
-      "title": "zhouxiaoka/autoclip",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "pushed_at": "2026-12-01",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "score": 6
     },
     {
-      "url": "https://arxiv.org/abs/2609.37693",
-      "pushed_at": "2026-11-30",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "pushed_at": "2026-12-01",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
       "score": 6
     },
     {
-      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-      "pushed_at": "2026-11-30",
-      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "pushed_at": "2026-12-01",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "score": 6
+    },
+    {
+      "url": "http://www.geekpark.net/news/374705",
+      "pushed_at": "2026-12-01",
+      "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+      "score": 6
+    },
+    {
+      "url": "http://www.geekpark.net/news/374701",
+      "pushed_at": "2026-12-01",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "score": 6
+    },
+    {
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "pushed_at": "2026-12-01",
+      "title": "AI is Now Smarter than Me",
+      "score": 6
+    },
+    {
+      "url": "https://formalverification.fail/",
+      "pushed_at": "2026-12-01",
+      "title": "What formal verification is in reality",
+      "score": 6
+    },
+    {
+      "url": "https://litmusnvr.com/",
+      "pushed_at": "2026-12-01",
+      "title": "Show HN: Litmus NVR – Local AI NVR that follows people across your cameras",
+      "score": 6
+    },
+    {
+      "url": "https://noxterminal.app/",
+      "pushed_at": "2026-12-01",
+      "title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+      "score": 6
+    },
+    {
+      "url": "https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot",
+      "pushed_at": "2026-12-01",
+      "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+      "score": 6
+    },
+    {
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "pushed_at": "2026-12-01",
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "score": 6
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "pushed_at": "2026-12-01",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
       "score": 5
     },
     {
-      "url": "https://jamesrome.com/trippacket-offline-ai-planner",
-      "pushed_at": "2026-11-30",
-      "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "pushed_at": "2026-12-01",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
       "score": 5
     },
     {
-      "url": "https://github.com/toeverything/AFFiNE",
-      "pushed_at": "2026-11-30",
-      "title": "toeverything/AFFiNE",
-      "score": 4
+      "url": "https://github.com/cursor/plugins",
+      "pushed_at": "2026-12-01",
+      "title": "cursor/plugins",
+      "score": 5
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "pushed_at": "2026-12-01",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "score": 5
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "pushed_at": "2026-12-01",
+      "title": "Google backtracks on controversial AI training policy",
+      "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "pushed_at": "2026-12-01",
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "score": 5
     }
   ]
 }
