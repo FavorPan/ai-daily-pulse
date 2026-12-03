@@ -1,261 +1,303 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/renatoschustdot/tokenizers-are-where-multilingual-models-quietly-fail-fertility-145-on-bosnian-2hld",
-      "pushed_at": "2026-12-02",
-      "title": "Tokenizers are where multilingual models quietly fail: fertility 1.45 on Bosnian",
+      "url": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor",
+      "pushed_at": "2026-12-03",
+      "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
+      "score": 9
+    },
+    {
+      "url": "https://dev.to/gopigugan/how-i-test-an-llm-feature-so-it-doesnt-break-in-production-by-gopi-gugan-4ghc",
+      "pushed_at": "2026-12-03",
+      "title": "How I Test an LLM Feature So It Doesn't Break in Production - By Gopi Gugan",
       "score": 8
     },
     {
-      "url": "https://dev.to/sao2207/receipt-reader-with-vision-3mn3",
-      "pushed_at": "2026-12-02",
-      "title": "Receipt Reader with vision",
+      "url": "https://github.com/jingyaogong/minimind",
+      "pushed_at": "2026-12-03",
+      "title": "jingyaogong/minimind",
       "score": 8
     },
     {
-      "url": "https://dev.to/samyak_vaghela_ff0e1e6dd8/i-built-a-desktop-cat-that-watches-claude-code-and-the-hooks-that-make-it-work-43li",
-      "pushed_at": "2026-12-02",
-      "title": "I built a desktop cat that watches Claude Code (and the hooks that make it work)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "pushed_at": "2026-12-03",
+      "title": "firecrawl/firecrawl",
       "score": 8
-    },
-    {
-      "url": "https://github.com/cursor/plugins",
-      "pushed_at": "2026-12-02",
-      "title": "cursor/plugins",
-      "score": 8
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247958000&idx=3&sn=dd90db1374a3c577dbd1c54a1c32d8b9",
-      "pushed_at": "2026-12-02",
-      "title": "啥？连影视飓风也开始做benchmark了？",
-      "score": 8
-    },
-    {
-      "url": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-02",
-      "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
-      "score": 8
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "pushed_at": "2026-12-02",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
-      "pushed_at": "2026-12-02",
-      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
-      "score": 8
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "pushed_at": "2026-12-02",
-      "title": "ty 1.0",
-      "score": 7
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
-      "pushed_at": "2026-12-02",
-      "title": "Amazon, the open-weight AI lab",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/obra/superpowers",
-      "pushed_at": "2026-12-02",
-      "title": "obra/superpowers",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "pushed_at": "2026-12-02",
-      "title": "HKUDS/CLI-Anything",
-      "score": 7
     },
     {
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-03",
       "title": "cathrynlavery/diagram-design",
-      "score": 7
+      "score": 8
+    },
+    {
+      "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+      "pushed_at": "2026-12-03",
+      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+      "score": 8
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "pushed_at": "2026-12-03",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "score": 8
+    },
+    {
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "pushed_at": "2026-12-03",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "score": 8
+    },
+    {
+      "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-03",
+      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+      "score": 8
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "pushed_at": "2026-12-03",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/Capybara-Consulting/say-my-name",
+      "pushed_at": "2026-12-03",
+      "title": "Show HN: Say My Name – talk to your terminal, you still press Enter",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0",
+      "pushed_at": "2026-12-03",
+      "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
+      "pushed_at": "2026-12-03",
+      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
+      "pushed_at": "2026-12-03",
+      "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
+      "pushed_at": "2026-12-03",
+      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+      "score": 8
     },
     {
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-03",
       "title": "mvanhorn/last30days-skill",
       "score": 7
     },
     {
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "pushed_at": "2026-12-03",
+      "title": "google-labs-code/stitch-skills",
+      "score": 7
+    },
+    {
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-03",
       "title": "Tracer-Cloud/opensre",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "pushed_at": "2026-12-02",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "pushed_at": "2026-12-03",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "pushed_at": "2026-12-02",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "pushed_at": "2026-12-03",
+      "title": "Prelude 9B open European model",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "pushed_at": "2026-12-02",
-      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-03",
+      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
       "score": 7
     },
     {
-      "url": "https://github.com/antflydb/antfly/tree/main/examples/dictation",
-      "pushed_at": "2026-12-02",
-      "title": "Show HN: FOSS macOS Whispr Flow alternative using built-in Apple models",
+      "url": "https://github.com/spk-c/ninfer-all-rtx4090",
+      "pushed_at": "2026-12-03",
+      "title": "Show HN: Running a 27B LLM with 176K context on a single RTX 4090",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-      "pushed_at": "2026-12-02",
-      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+      "pushed_at": "2026-12-03",
+      "title": "A Correctness Approach for Modern Systems Software",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
-      "pushed_at": "2026-12-02",
-      "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+      "url": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
+      "pushed_at": "2026-12-03",
+      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
       "score": 7
     },
     {
-      "url": "https://dev.to/phillosophy/i-built-an-ai-that-can-survive-being-deleted-and-proved-nobody-had-done-it-before-1p6d",
-      "pushed_at": "2026-12-02",
-      "title": "I Built an AI That Can Survive Being Deleted — And Proved Nobody Had Done It Before",
+      "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
+      "pushed_at": "2026-12-03",
+      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "score": 7
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "pushed_at": "2026-12-03",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
       "score": 6
     },
     {
-      "url": "https://github.com/firecrawl/firecrawl",
-      "pushed_at": "2026-12-02",
-      "title": "firecrawl/firecrawl",
+      "url": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+      "pushed_at": "2026-12-03",
+      "title": "Bernie Sanders declares AI a 'national emergency'",
       "score": 6
     },
     {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-12-02",
-      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "pushed_at": "2026-12-03",
+      "title": "openvinotoolkit/openvino",
       "score": 6
     },
     {
       "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-03",
       "title": "mjmirza/app-store-compliance",
       "score": 6
     },
     {
-      "url": "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
-      "pushed_at": "2026-12-02",
-      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+      "url": "https://github.com/cursor/plugins",
+      "pushed_at": "2026-12-03",
+      "title": "cursor/plugins",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "pushed_at": "2026-12-02",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "pushed_at": "2026-12-03",
+      "title": "The most important indicator in AI hasn’t turned red yet",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "pushed_at": "2026-12-02",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://trends.vc/micro-private-equity-5-figure-exits-weekend-rebuilds-buying-users/",
+      "pushed_at": "2026-12-03",
+      "title": "Micro Private Equity: 5-Figure Exits, Weekend Rebuilds, Buying Users",
       "score": 6
     },
     {
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "pushed_at": "2026-12-02",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "pushed_at": "2026-12-03",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
       "score": 6
     },
     {
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "pushed_at": "2026-12-02",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "pushed_at": "2026-12-03",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
       "score": 6
     },
     {
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "pushed_at": "2026-12-02",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "pushed_at": "2026-12-03",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
       "score": 6
     },
     {
-      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
-      "pushed_at": "2026-12-02",
-      "title": "Introducing Laravel Rust",
+      "url": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-03",
+      "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
       "score": 6
     },
     {
-      "url": "https://www.timbreai.net",
-      "pushed_at": "2026-12-02",
-      "title": "Show HN: Timbre – Make your AI agents sound like you",
+      "url": "https://merlin.dev",
+      "pushed_at": "2026-12-03",
+      "title": "Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost)",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
-      "pushed_at": "2026-12-02",
-      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "url": "https://lumiomac.com/",
+      "pushed_at": "2026-12-03",
+      "title": "Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
-      "pushed_at": "2026-12-02",
-      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "pushed_at": "2026-12-03",
+      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
       "score": 6
     },
     {
-      "url": "https://www.nature.com/articles/s41586-026-11370-1",
-      "pushed_at": "2026-12-02",
-      "title": "A general framework for modelling realistic protein evolution in time",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "pushed_at": "2026-12-03",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "score": 6
     },
     {
-      "url": "https://github.com/jingyaogong/minimind",
-      "pushed_at": "2026-12-02",
-      "title": "jingyaogong/minimind",
+      "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+      "pushed_at": "2026-12-03",
+      "title": "Linear 推出 Documents 文档功能",
+      "score": 6
+    },
+    {
+      "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+      "pushed_at": "2026-12-03",
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "score": 6
+    },
+    {
+      "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+      "pushed_at": "2026-12-03",
+      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+      "score": 6
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "pushed_at": "2026-12-03",
+      "title": "Datasette Charts: Datasette Advent Day 2",
       "score": 5
     },
     {
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "pushed_at": "2026-12-02",
-      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "pushed_at": "2026-12-03",
+      "title": "toeverything/AFFiNE",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "pushed_at": "2026-12-02",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "http://www.geekpark.net/news/374844",
+      "pushed_at": "2026-12-03",
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "pushed_at": "2026-12-02",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "http://www.geekpark.net/news/374816",
+      "pushed_at": "2026-12-03",
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
       "score": 5
     },
     {
-      "url": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-02",
-      "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+      "url": "https://kiersys.com/desafio-k-shield.html",
+      "pushed_at": "2026-12-03",
+      "title": "Show HN: Try to pull one record out of our confidential-computing job platform",
       "score": 5
     },
     {
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "pushed_at": "2026-12-02",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "pushed_at": "2026-12-03",
+      "title": "Rex is now available to everyone",
       "score": 5
     },
     {
-      "url": "https://0xruangsak.github.io/financial-document-sorter/demo.html",
-      "pushed_at": "2026-12-02",
-      "title": "Show HN: Clerkbox – Drop a client's document pile, get a shareable vault",
+      "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
+      "pushed_at": "2026-12-03",
+      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
       "score": 5
     }
   ]
