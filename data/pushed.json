@@ -1,304 +1,328 @@
 {
   "pushed": [
     {
-      "url": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor",
-      "pushed_at": "2026-12-03",
-      "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
+      "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+      "pushed_at": "2026-12-04",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
       "score": 9
     },
     {
-      "url": "https://dev.to/gopigugan/how-i-test-an-llm-feature-so-it-doesnt-break-in-production-by-gopi-gugan-4ghc",
-      "pushed_at": "2026-12-03",
-      "title": "How I Test an LLM Feature So It Doesn't Break in Production - By Gopi Gugan",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "pushed_at": "2026-12-04",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
       "score": 8
     },
     {
-      "url": "https://github.com/jingyaogong/minimind",
-      "pushed_at": "2026-12-03",
-      "title": "jingyaogong/minimind",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/firecrawl/firecrawl",
-      "pushed_at": "2026-12-03",
-      "title": "firecrawl/firecrawl",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "pushed_at": "2026-12-03",
-      "title": "cathrynlavery/diagram-design",
-      "score": 8
-    },
-    {
-      "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
-      "pushed_at": "2026-12-03",
-      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "pushed_at": "2026-12-04",
+      "title": "zhouxiaoka/autoclip",
       "score": 8
     },
     {
       "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
       "score": 8
     },
     {
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "pushed_at": "2026-12-03",
-      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-04",
+      "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
       "score": 8
     },
     {
-      "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-03",
-      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+      "url": "https://github.com/WizisCool/oh-my-cpa",
+      "pushed_at": "2026-12-04",
+      "title": "Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)",
       "score": 8
     },
     {
-      "url": "https://www.qbitai.com/2026/12/514531.html",
-      "pushed_at": "2026-12-03",
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+      "pushed_at": "2026-12-04",
+      "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
       "score": 8
     },
     {
-      "url": "https://github.com/Capybara-Consulting/say-my-name",
-      "pushed_at": "2026-12-03",
-      "title": "Show HN: Say My Name – talk to your terminal, you still press Enter",
+      "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "pushed_at": "2026-12-04",
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0",
-      "pushed_at": "2026-12-03",
-      "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+      "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+      "pushed_at": "2026-12-04",
+      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0",
-      "pushed_at": "2026-12-03",
-      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "pushed_at": "2026-12-04",
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8",
-      "pushed_at": "2026-12-03",
-      "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+      "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
+      "pushed_at": "2026-12-04",
+      "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx",
-      "pushed_at": "2026-12-03",
-      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+      "url": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
+      "pushed_at": "2026-12-04",
+      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
       "score": 8
     },
     {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-12-03",
-      "title": "mvanhorn/last30days-skill",
+      "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "pushed_at": "2026-12-04",
+      "title": "AI discoveries trigger Big Tech’s encryption alarm",
+      "score": 7
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "pushed_at": "2026-12-04",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "pushed_at": "2026-12-04",
+      "title": "cathrynlavery/diagram-design",
       "score": 7
     },
     {
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "google-labs-code/stitch-skills",
       "score": 7
     },
     {
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "Tracer-Cloud/opensre",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "pushed_at": "2026-12-03",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "pushed_at": "2026-12-04",
+      "title": "mjmirza/app-store-compliance",
       "score": 7
     },
     {
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "pushed_at": "2026-12-03",
-      "title": "Prelude 9B open European model",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "pushed_at": "2026-12-04",
+      "title": "mvanhorn/last30days-skill",
       "score": 7
     },
     {
-      "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-03",
-      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "pushed_at": "2026-12-04",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
       "score": 7
     },
     {
-      "url": "https://github.com/spk-c/ninfer-all-rtx4090",
-      "pushed_at": "2026-12-03",
-      "title": "Show HN: Running a 27B LLM with 176K context on a single RTX 4090",
+      "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-04",
+      "title": "AI 已经能「开盒」所有人",
       "score": 7
     },
     {
-      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
-      "pushed_at": "2026-12-03",
-      "title": "A Correctness Approach for Modern Systems Software",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "pushed_at": "2026-12-04",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68",
-      "pushed_at": "2026-12-03",
-      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "pushed_at": "2026-12-04",
+      "title": "How far behind are open-weight models?",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
-      "pushed_at": "2026-12-03",
-      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "pushed_at": "2026-12-04",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
       "score": 7
     },
     {
-      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "pushed_at": "2026-12-03",
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "pushed_at": "2026-12-04",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "score": 7
+    },
+    {
+      "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+      "pushed_at": "2026-12-04",
+      "title": "Linear 推出 Documents 文档功能",
+      "score": 7
+    },
+    {
+      "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
+      "pushed_at": "2026-12-04",
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/silviutech/agentes-llm-un-contrato-de-leasing-para-emails-161d",
+      "pushed_at": "2026-12-04",
+      "title": "Agentes LLM: un contrato de leasing para emails",
       "score": 6
     },
     {
-      "url": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
-      "pushed_at": "2026-12-03",
-      "title": "Bernie Sanders declares AI a 'national emergency'",
+      "url": "https://dev.to/guiadeti/ia-generativa-pode-criar-divida-intelectual-ao-reduzir-o-esforco-de-compreensao-197j",
+      "pushed_at": "2026-12-04",
+      "title": "IA generativa pode criar dívida intelectual ao reduzir o esforço de compreensão",
       "score": 6
     },
     {
       "url": "https://github.com/openvinotoolkit/openvino",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "openvinotoolkit/openvino",
       "score": 6
     },
     {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-12-03",
-      "title": "mjmirza/app-store-compliance",
-      "score": 6
-    },
-    {
       "url": "https://github.com/cursor/plugins",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "cursor/plugins",
       "score": 6
     },
     {
+      "url": "https://github.com/jingyaogong/minimind",
+      "pushed_at": "2026-12-04",
+      "title": "jingyaogong/minimind",
+      "score": 6
+    },
+    {
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "The most important indicator in AI hasn’t turned red yet",
       "score": 6
     },
     {
-      "url": "https://trends.vc/micro-private-equity-5-figure-exits-weekend-rebuilds-buying-users/",
-      "pushed_at": "2026-12-03",
-      "title": "Micro Private Equity: 5-Figure Exits, Weekend Rebuilds, Buying Users",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "pushed_at": "2026-12-04",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
       "score": 6
     },
     {
       "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "Dew’s new web browser is an Arc alternative with AI agents",
       "score": 6
     },
     {
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "pushed_at": "2026-12-03",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+      "pushed_at": "2026-12-04",
+      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
       "score": 6
     },
     {
-      "url": "https://www.qbitai.com/2026/12/514545.html",
-      "pushed_at": "2026-12-03",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746868&idx=1&sn=2f990d8abeb9a10093514b0f019f8b2c",
+      "pushed_at": "2026-12-04",
+      "title": "鸿蒙破1亿台后，华为登上全球顶级盛会！这一次，中国开始制定规则",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-03",
-      "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746868&idx=2&sn=a0ac188928aff40238afcf8460f323aa",
+      "pushed_at": "2026-12-04",
+      "title": "中国纯血AI已闭环！「国芯训国模」太火了，国产算力「喂」出超强大脑",
       "score": 6
     },
     {
-      "url": "https://merlin.dev",
-      "pushed_at": "2026-12-03",
-      "title": "Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost)",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "pushed_at": "2026-12-04",
+      "title": "I quit big tech to build with AI",
       "score": 6
     },
     {
-      "url": "https://lumiomac.com/",
-      "pushed_at": "2026-12-03",
-      "title": "Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "pushed_at": "2026-12-04",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
       "score": 6
     },
     {
-      "url": "https://www.nature.com/articles/d41586-026-03876-5",
-      "pushed_at": "2026-12-03",
-      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "pushed_at": "2026-12-04",
+      "title": "Cloudflare will be fully post-quantum in 2027",
       "score": 6
     },
     {
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "pushed_at": "2026-12-03",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://github.com/oliver-zehentleitner/maity",
+      "pushed_at": "2026-12-04",
+      "title": "Show HN: Maity – Control center and sandboxed runner for coding agent fleets",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-      "pushed_at": "2026-12-03",
-      "title": "Linear 推出 Documents 文档功能",
+      "url": "https://rex.mindmeld360.com/blog/review-pull-requests-from-your-session",
+      "pushed_at": "2026-12-04",
+      "title": "Show HN: Semantic Function Diffs and Voice Chat About Your Diff",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1",
-      "pushed_at": "2026-12-03",
-      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "pushed_at": "2026-12-04",
+      "title": "Rex is now available to everyone",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
-      "pushed_at": "2026-12-03",
-      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+      "url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
+      "pushed_at": "2026-12-04",
+      "title": "Your phone is a Kubernetes node",
       "score": 6
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "pushed_at": "2026-12-03",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "score": 5
     },
     {
       "url": "https://github.com/toeverything/AFFiNE",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "title": "toeverything/AFFiNE",
       "score": 5
     },
     {
-      "url": "http://www.geekpark.net/news/374844",
-      "pushed_at": "2026-12-03",
-      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "url": "https://www.marketingaiinstitute.com/blog/roose-agi-maicon-2026",
+      "pushed_at": "2026-12-04",
+      "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
       "score": 5
     },
     {
-      "url": "http://www.geekpark.net/news/374816",
-      "pushed_at": "2026-12-03",
-      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "url": "http://www.geekpark.net/news/374873",
+      "pushed_at": "2026-12-04",
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "score": 5
     },
     {
-      "url": "https://kiersys.com/desafio-k-shield.html",
-      "pushed_at": "2026-12-03",
-      "title": "Show HN: Try to pull one record out of our confidential-computing job platform",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "pushed_at": "2026-12-04",
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
       "score": 5
     },
     {
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "pushed_at": "2026-12-03",
-      "title": "Rex is now available to everyone",
+      "url": "https://inferencejungle.com/",
+      "pushed_at": "2026-12-04",
+      "title": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
       "score": 5
     },
     {
-      "url": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs",
-      "pushed_at": "2026-12-03",
-      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+      "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "pushed_at": "2026-12-04",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
       "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+      "pushed_at": "2026-12-04",
+      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+      "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0",
+      "pushed_at": "2026-12-04",
+      "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+      "score": 5
+    },
+    {
+      "url": "https://github.com/firecrawl/firecrawl",
+      "pushed_at": "2026-12-04",
+      "title": "firecrawl/firecrawl",
+      "score": 4
     }
   ]
 }
