@@ -1,238 +1,142 @@
 {
   "pushed": [
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746868&idx=3&sn=c11d6f5399ebd4fe48e9d2daffa97779",
-      "pushed_at": "2026-12-05",
-      "title": "用解码节律识别AI生成视频：19个检测器全部涨点，平均10%",
-      "score": 9
-    },
-    {
-      "url": "https://github.com/arsentev-ai/arsguard",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
-      "score": 9
-    },
-    {
-      "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "pushed_at": "2026-12-05",
-      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-      "score": 9
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
-      "pushed_at": "2026-12-05",
-      "title": "AI discoveries trigger Big Tech’s encryption alarm",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "pushed_at": "2026-12-06",
+      "title": "FreeHand",
       "score": 8
     },
     {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "pushed_at": "2026-12-05",
-      "title": "cathrynlavery/diagram-design",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "pushed_at": "2026-12-06",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "score": 8
     },
     {
-      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-      "pushed_at": "2026-12-05",
-      "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "pushed_at": "2026-12-06",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
       "score": 8
     },
     {
-      "url": "https://github.com/JonnaMat/magic-machine",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: Hypothesis-Driven Autoresearch for DL Research",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "pushed_at": "2026-12-05",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/rel8ble/how-to-get-uk-sold-house-prices-land-registry-for-any-postcode-as-comparables-with-python-4j2d",
-      "pushed_at": "2026-12-05",
-      "title": "How to get UK sold house prices (Land Registry) for any postcode as comparables, with Python",
-      "score": 7
-    },
-    {
-      "url": "https://dev.to/llm9to5/getting-a-cloudflare-worker-x402-api-into-the-cdp-bazaar-a-30-line-ed25519-jwt-no-sdk-p9e",
-      "pushed_at": "2026-12-05",
-      "title": "Getting a Cloudflare Worker x402 API into the CDP Bazaar: a 30-line Ed25519 JWT, no SDK",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "pushed_at": "2026-12-05",
-      "title": "HKUDS/CLI-Anything",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/jingyaogong/minimind",
-      "pushed_at": "2026-12-05",
-      "title": "jingyaogong/minimind",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/obra/superpowers",
-      "pushed_at": "2026-12-05",
-      "title": "obra/superpowers",
-      "score": 7
-    },
-    {
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "pushed_at": "2026-12-05",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://dev.to/vakeeshmoorthy/a-checklist-before-you-give-an-agent-a-shell-2bbl",
+      "pushed_at": "2026-12-06",
+      "title": "A checklist before you give an agent a shell",
       "score": 7
     },
     {
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-06",
       "title": "mvanhorn/last30days-skill",
       "score": 7
     },
     {
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-06",
       "title": "google-labs-code/stitch-skills",
       "score": 7
     },
     {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-12-05",
-      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "pushed_at": "2026-12-06",
+      "title": "Tracer-Cloud/opensre",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "pushed_at": "2026-12-05",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "pushed_at": "2026-12-06",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "score": 7
     },
     {
-      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-      "pushed_at": "2026-12-05",
-      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "pushed_at": "2026-12-06",
+      "title": "Your Attention Costs $100k",
       "score": 7
     },
     {
-      "url": "http://www.geekpark.net/news/374930",
-      "pushed_at": "2026-12-05",
-      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "pushed_at": "2026-12-06",
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
       "score": 7
     },
     {
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "pushed_at": "2026-12-05",
-      "title": "Intellectual Debt After Generative AI",
+      "url": "https://sspai.com/post/120053",
+      "pushed_at": "2026-12-06",
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
       "score": 7
     },
     {
-      "url": "https://ferrow.ai/",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: Ferrow – a local-first Markdown vault with reversible AI agents",
+      "url": "https://github.com/gabrieljoel/apple-journal-import",
+      "pushed_at": "2026-12-06",
+      "title": "Show HN: Importing into Apple Journal by writing to its Core Data store",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "pushed_at": "2026-12-05",
-      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-      "score": 7
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "pushed_at": "2026-12-06",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "score": 6
     },
     {
-      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "pushed_at": "2026-12-05",
-      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-      "score": 7
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "pushed_at": "2026-12-06",
+      "title": "datasette-llm 0.2a0",
+      "score": 6
     },
     {
-      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "pushed_at": "2026-12-05",
-      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "pushed_at": "2026-12-05",
-      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264",
+      "pushed_at": "2026-12-06",
+      "title": "I turned a spare Android phone into a remote app agent, with a Cloudflare Worker that sleeps when idle",
       "score": 6
     },
     {
       "url": "https://github.com/openvinotoolkit/openvino",
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-06",
       "title": "openvinotoolkit/openvino",
       "score": 6
     },
     {
-      "url": "https://github.com/firecrawl/firecrawl",
-      "pushed_at": "2026-12-05",
-      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "pushed_at": "2026-12-06",
+      "title": "mjmirza/app-store-compliance",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "pushed_at": "2026-12-05",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "pushed_at": "2026-12-06",
+      "title": "zhouxiaoka/autoclip",
       "score": 6
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746868&idx=1&sn=2f990d8abeb9a10093514b0f019f8b2c",
-      "pushed_at": "2026-12-05",
-      "title": "鸿蒙破1亿台后，华为登上全球顶级盛会！这一次，中国开始制定规则",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "pushed_at": "2026-12-06",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "score": 6
     },
     {
-      "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: I built the world's strongest classical chess engine",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "pushed_at": "2026-12-06",
+      "title": "California to require businesses to provide customers with human support",
       "score": 6
     },
     {
-      "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "pushed_at": "2026-12-05",
-      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "pushed_at": "2026-12-06",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "pushed_at": "2026-12-05",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "pushed_at": "2026-12-06",
+      "title": "toeverything/AFFiNE",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "pushed_at": "2026-12-05",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+      "pushed_at": "2026-12-06",
+      "title": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
       "score": 5
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746868&idx=2&sn=a0ac188928aff40238afcf8460f323aa",
-      "pushed_at": "2026-12-05",
-      "title": "中国纯血AI已闭环！「国芯训国模」太火了，国产算力「喂」出超强大脑",
-      "score": 5
-    },
-    {
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "pushed_at": "2026-12-05",
-      "title": "Avoiding embarrassment is getting expensive",
-      "score": 5
-    },
-    {
-      "url": "https://genas.io/",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: Genas – Dated, Base-anchored records of public A2A agent cards",
-      "score": 5
-    },
-    {
-      "url": "https://attempts.ai/openai-fine-tuning-migration/",
-      "pushed_at": "2026-12-05",
-      "title": "Show HN: Convert your OpenAI fine-tuning file before the Dec 15 cutoff",
-      "score": 5
-    },
-    {
-      "url": "https://github.com/cursor/plugins",
-      "pushed_at": "2026-12-05",
-      "title": "cursor/plugins",
-      "score": 4
     }
   ]
 }
