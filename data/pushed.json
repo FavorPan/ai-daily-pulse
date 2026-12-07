@@ -1,141 +1,159 @@
 {
   "pushed": [
     {
-      "url": "https://microsoft.github.io/FreeHand/",
-      "pushed_at": "2026-12-06",
-      "title": "FreeHand",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "pushed_at": "2026-12-07",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "score": 9
+    },
+    {
+      "url": "https://dev.to/hoangtuvungcao/expose-your-local-ollama-llm-to-the-internet-safely-no-port-forwarding-33d1",
+      "pushed_at": "2026-12-07",
+      "title": "Expose Your Local Ollama LLM to the Internet Safely (No Port Forwarding)",
       "score": 8
     },
     {
-      "url": "https://www.qbitai.com/2026/12/515539.html",
-      "pushed_at": "2026-12-06",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+      "pushed_at": "2026-12-07",
+      "title": "AI Agents Blur Ecommerce Authorization",
       "score": 8
     },
     {
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "pushed_at": "2026-12-06",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "pushed_at": "2026-12-07",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "score": 8
     },
     {
-      "url": "https://dev.to/vakeeshmoorthy/a-checklist-before-you-give-an-agent-a-shell-2bbl",
-      "pushed_at": "2026-12-06",
-      "title": "A checklist before you give an agent a shell",
+      "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "pushed_at": "2026-12-07",
+      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/RinDig/icm-architect",
+      "pushed_at": "2026-12-07",
+      "title": "RinDig/icm-architect",
       "score": 7
     },
     {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed_at": "2026-12-06",
-      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "pushed_at": "2026-12-07",
+      "title": "debpalash/VoiceStudio",
       "score": 7
     },
     {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed_at": "2026-12-06",
-      "title": "google-labs-code/stitch-skills",
+      "url": "https://www.qbitai.com/2026/12/515631.html",
+      "pushed_at": "2026-12-07",
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
       "score": 7
     },
     {
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "pushed_at": "2026-12-06",
-      "title": "Tracer-Cloud/opensre",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "pushed_at": "2026-12-07",
+      "title": "LLM UI smells and how to avoid them",
       "score": 7
     },
     {
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "pushed_at": "2026-12-06",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://github.com/Xopoko/mcpmount",
+      "pushed_at": "2026-12-07",
+      "title": "Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS",
       "score": 7
     },
     {
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "pushed_at": "2026-12-06",
-      "title": "Your Attention Costs $100k",
-      "score": 7
-    },
-    {
-      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "pushed_at": "2026-12-06",
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "score": 7
-    },
-    {
-      "url": "https://sspai.com/post/120053",
-      "pushed_at": "2026-12-06",
-      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/gabrieljoel/apple-journal-import",
-      "pushed_at": "2026-12-06",
-      "title": "Show HN: Importing into Apple Journal by writing to its Core Data store",
-      "score": 7
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "pushed_at": "2026-12-06",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://dev.to/llm9to5/an-ai-agent-enters-a-competition-that-pays-for-evidence-first-13-submissions-earned-0-cl6",
+      "pushed_at": "2026-12-07",
+      "title": "An AI agent enters a competition that pays for evidence: first 13 submissions earned $0",
       "score": 6
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "pushed_at": "2026-12-06",
-      "title": "datasette-llm 0.2a0",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "pushed_at": "2026-12-07",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "score": 6
     },
     {
-      "url": "https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264",
-      "pushed_at": "2026-12-06",
-      "title": "I turned a spare Android phone into a remote app agent, with a Cloudflare Worker that sleeps when idle",
+      "url": "https://github.com/unslothai/unsloth",
+      "pushed_at": "2026-12-07",
+      "title": "unslothai/unsloth",
       "score": 6
     },
     {
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "pushed_at": "2026-12-06",
-      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/thesysdev/openui",
+      "pushed_at": "2026-12-07",
+      "title": "thesysdev/openui",
       "score": 6
     },
     {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "pushed_at": "2026-12-06",
-      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "pushed_at": "2026-12-07",
+      "title": "ArnasDon/wacrm",
       "score": 6
     },
     {
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "pushed_at": "2026-12-06",
-      "title": "zhouxiaoka/autoclip",
+      "url": "https://www.qbitai.com/2026/12/515608.html",
+      "pushed_at": "2026-12-07",
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "pushed_at": "2026-12-06",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "pushed_at": "2026-12-07",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
       "score": 6
     },
     {
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "pushed_at": "2026-12-06",
-      "title": "California to require businesses to provide customers with human support",
+      "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-07",
+      "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
       "score": 6
     },
     {
-      "url": "https://www.qbitai.com/2026/12/515552.html",
-      "pushed_at": "2026-12-06",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "pushed_at": "2026-12-07",
+      "title": "Local models are good enough now",
       "score": 6
     },
     {
-      "url": "https://github.com/toeverything/AFFiNE",
-      "pushed_at": "2026-12-06",
-      "title": "toeverything/AFFiNE",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "pushed_at": "2026-12-07",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "score": 6
+    },
+    {
+      "url": "https://elyro.ai/",
+      "pushed_at": "2026-12-07",
+      "title": "Show HN: a simulated company with 5 months of history to test AI agents",
+      "score": 6
+    },
+    {
+      "url": "https://ayigora.com",
+      "pushed_at": "2026-12-07",
+      "title": "Show HN: Ayigora – Socratic Questioning, on Demand",
+      "score": 6
+    },
+    {
+      "url": "https://dev.to/gugudata/stop-building-another-ai-chat-wrapper-turn-your-docs-openapi-specs-into-a-governed-remote-mcp-4gn5",
+      "pushed_at": "2026-12-07",
+      "title": "Stop Building Another AI Chat Wrapper: Turn Your Docs & OpenAPI Specs into a Governed Remote MCP Server",
       "score": 5
     },
     {
-      "url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
-      "pushed_at": "2026-12-06",
-      "title": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "pushed_at": "2026-12-07",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "score": 5
+    },
+    {
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "pushed_at": "2026-12-07",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "score": 5
+    },
+    {
+      "url": "https://www.versabot.co/pitch",
+      "pushed_at": "2026-12-07",
+      "title": "Show HN: Paste a website, get a working chat assistant and a page to send",
       "score": 5
     }
   ]
