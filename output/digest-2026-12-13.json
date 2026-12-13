@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-13",
+  "highlights": [
+    "Google Cloud 通过托管的远程 Model Context Protocol (MCP) 服务器（涵盖 BigQuery、Cloud Storage、Cloud Run 等核心服务），使 AI Agent 能够基于用户身份自动完成…",
+    "Ponytail 5 是一款在 Claude Code 中运行的 AI Agent 技能，通过模拟资深开发者思维将代码量减少 53%、耗时降低 41% 且成本下降 26%，在 39 项基准测试中表现优于前代版本 110 比 67。其核心机制…",
+    "OpenAI通过自研的“算术张量几何”理论及位置化张量等三项关键工具，以145页论文和近20万行Lean代码证明了适用范围更广的扩展黎曼猜想（ERH），其证明路线利用Stepanov方法替代了此前Anthropic采用的Theta Lift…"
+  ],
+  "items": [
+    {
+      "id": "b91881b702d7",
+      "title": "From Prompt to Production: How AI Agents and MCP Deploy Data Engineering Workloads on Google Cloud",
+      "summary": "Google Cloud 通过托管的远程 Model Context Protocol (MCP) 服务器（涵盖 BigQuery、Cloud Storage、Cloud Run 等核心服务），使 AI Agent 能够基于用户身份自动完成数据管道的配置、部署与验证。具体操作中，Agent 可构建“Cloud Storage 触发 → Eventarc → Cloud Run 处理 → BigQuery 加载”的事件驱动管道，开发者需通过 `gcloud beta services mcp enable` 启用 API，并在如 OpenCode 等客户端的 `mcp` 配置中注册远程端点以连接工具。该方案利用 MCP 统一接口简化了涉及多项云服务的手动清单流程，但强调部分服务仍处于预览阶段，且需遵循最小权限原则仅连接任务所需的服务器以降低风险。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/mamakarjetti/from-prompt-to-production-how-ai-agents-and-mcp-deploy-data-engineering-workloads-on-google-cloud-32oe",
+      "tags": [
+        "MCP",
+        "Google Cloud",
+        "AI Agent",
+        "数据工程",
+        "自动化部署"
+      ],
+      "why_now": "GCP 新推托管 MCP 服务器，Agent 可直接调用六大服务，数据工程部署进入新窗口期。",
+      "why_now_en": "GCP remote MCP servers let agents deploy pipelines now.",
+      "summary_en": "Google Cloud now offers managed remote Model Context Protocol (MCP) servers for BigQuery, Cloud Storage, Pub/Sub, Cloud Run, and Cloud Logging, enabling AI agents to provision and verify data pipelines directly using user IAM permissions. An MCP-capable agent can deploy an event-driven architecture that processes Cloud Storage CSV files via Cloud Run and loads them into BigQuery, eliminating manual console configuration while requiring specific service enablement and restricted server connections to minimize errors.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "38c3408d933a",
+      "title": "DietrichGebert/ponytail",
+      "summary": "Ponytail 5 是一款在 Claude Code 中运行的 AI Agent 技能，通过模拟资深开发者思维将代码量减少 53%、耗时降低 41% 且成本下降 26%，在 39 项基准测试中表现优于前代版本 110 比 67。其核心机制并非单纯削减 Token，而是在理解问题后复用现有组件（如日期选择器从 335 行减至 10 行），同时确保 98% 的风险逻辑包含测试，并在 6 项安全任务中全部通过验证。新版本 5.3 引入了“Band”功能，在 Claude Code 2.1.290+ 环境中实时显示任务成本、Token 消耗及代码复用率，并通过 `/ponytail-audit` 重构了全仓库代码审计流程。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "tags": [
+        "Agent优化",
+        "代码生成",
+        "Claude Code",
+        "成本效率",
+        "开源工具"
+      ],
+      "why_now": "Ponytail 5.3 刚在 Claude Code 2.1.290+ 中新增本地成本监控功能，即刻降低 Token 消耗。",
+      "why_now_en": "Ponytail 5 rebuilt cuts agent costs 26% now.",
+      "summary_en": "Ponytail 5 is an AI agent skill for Claude Code that reduces code volume by 53%, time by 41%, and cost by 26% while maintaining 98% test coverage on risky logic, outperforming previous versions in blind comparisons with an 110-to-67 win rate. The tool enforces a \"minimum necessary code\" philosophy, exemplified by replacing a 335-line custom date picker with a 10-line solution using native browser inputs, and includes security features that passed all 30 runs across SQL injection and path traversal tasks. New version 5.3 introduces a local dashboard for tracking token costs, agent time, and session history, alongside enhanced review and audit commands that analyze full code flows rather than just diffs.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "dcabd50d9c08",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary": "OpenAI通过自研的“算术张量几何”理论及位置化张量等三项关键工具，以145页论文和近20万行Lean代码证明了适用范围更广的扩展黎曼猜想（ERH），其证明路线利用Stepanov方法替代了此前Anthropic采用的Theta Lifts。MIT数学家在192核CPU服务器上对包含1081个模块的形式化证明进行了离线沙箱验证，确认其仅依赖Lean三项标准公理且无逻辑报错。此次成果与OpenAI此前发布的张量欧氏几何理论紧密相连，同期公开了包括abc猜想、Schanuel猜想等在内的12篇重大数论猜想证明论文。",
+      "score": 8,
+      "topic": "AI新技术/新模型",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=1&sn=15d0bf0a1ae02d3e4ae8f12cd2e7cfcf",
+      "tags": [
+        "OpenAI",
+        "黎曼猜想",
+        "数学",
+        "形式化证明",
+        "AI科研"
+      ],
+      "why_now": "OpenAI 12月13日公开145页黎曼猜想证明，AI攻克数学难题窗口已至。",
+      "why_now_en": "OpenAI just proved extended RH via formalized AI, validating a new math frontier.",
+      "summary_en": "OpenAI has formally proven the Extended Riemann Hypothesis using a new \"Arithmetic Tensor Geometry\" theory, supported by a 145-page paper and 199,784 lines of Lean code that underwent rigorous verification with zero errors on a 192-core server. This approach differs from Anthropic's method by generalizing the Stepanov method and Bombieri's finite field curve proofs to number fields via three key tools: Placed Tensors, Geometric Tensor Functionals, and Dwork’s Splitting Function. As part of a broader release of 12 mathematical papers, this proof serves as a specific case within the extended framework for Dedekind ζ functions.",
+      "trend_signal": true,
+      "trend_topic": "openai",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "2e53965720d7",
+      "title": "ElevenLabs in our kids episodes: 243 calls in 10 days, zero failures",
+      "summary": "在过去10天内，ElevenLabs的eleven_v3模型在儿童节目旁白任务中处理了243次请求，零失败，单次成本仅$0.00227，总成本$0.5525，中位响应时间1.3秒。相比之下，同期调用Anthropic的claude-sonnet-5-5模型185次，总成本$3.5821，单次成本约为语音调用的8.5倍，中位耗时4.1秒。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/robswierk/elevenlabs-in-our-kids-episodes-243-calls-in-10-days-zero-failures-3i9n",
+      "tags": [
+        "ElevenLabs",
+        "工作流自动化",
+        "成本分析",
+        "API稳定性"
+      ],
+      "why_now": "",
+      "why_now_en": "ElevenLabs v3 now enables near-instant, zero-failure TTS for solo creators.",
+      "summary_en": "ElevenLabs eleven_v3 completed 243 text-to-speech calls over ten days with zero failures, costing $0.5525 total and achieving a median latency of 1.3 seconds. During the same period, 185 Claude Sonnet 5.5 writing calls cost $3.5821 with a median latency of 4.1 seconds, making writing calls approximately 8.5 times more expensive and three times slower than voice calls. The broader automated system processed 50 API calls in eleven hours for $2.20, with 24 of 26 completed runs succeeding for a 92.3% success rate.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "1aa49b887da9",
+      "title": "How Podcasters Use AI to Create Multilingual Episodes",
+      "summary": "播客创作者利用 ElevenLabs 平台的 TTS API 和语音克隆技术，通过 Python 脚本自动将单份脚本转换为多语言（如英语、西班牙语、法语）音频文件，实现了无需人工配音即可在几分钟内生成多语言剧集。具体操作步骤包括配置 `scripts.json` 定义多语言文本，调用 API 的 `/text-to-speech/{voice_id}/stream` 接口，并设置 `stability: 0.75` 和 `similarity_boost: 0.9` 等参数以优化语音相似度，最终直接输出可混音的 WAV 文件。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/voice_developer/how-podcasters-use-ai-to-create-multilingual-episodes-2459",
+      "tags": [
+        "ElevenLabs",
+        "API教程",
+        "TTS",
+        "多语言",
+        "自动化"
+      ],
+      "why_now": "ElevenLabs API 已开放多语言 TTS，开发者可分钟级生成多语",
+      "why_now_en": "",
+      "summary_en": "Podcasters can automate multilingual content production using ElevenLabs' voice AI to convert a single text script into high-quality audio in multiple languages, eliminating weeks of manual voice-over recording. By integrating ElevenLabs' API with Python or curl, developers can use a JSON file of localized scripts to generate distinct WAV files for each language, with adjustable parameters like \"stability\" and \"similarity_boost\" ensuring consistent brand voice and natural prosody.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "c2f6c1d00b9f",
+      "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+      "summary": "AI Council 将项目代码解析为包含模块、类及依赖关系的知识图谱，并通过 MCP 服务器和钩子将锚定在代码上的团队规则实时注入 Claude Code 等编码代理的上下文。该系统基于 Docker 构建，通过 `curl` 一行命令即可在 Linux 机器上部署，支持在隔离工作区中让代理执行任务并提交 Pull Request，且无需修改原有编码代理配置。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/ai-council-io/ai-council",
+      "tags": [
+        "Coding Agent",
+        "MCP",
+        "Knowledge Base",
+        "DevOps"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "AI Council analyzes project code into a dependency graph and uses an MCP server with hooks to deliver file-anchored knowledge and rules directly to coding agents like Claude Code upon file access or edits. The tool supports isolated workspace tasks that output pull requests and runs entirely on a single Linux machine via a Docker Compose stack, deployed instantly with a one-line curl script.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "fc7346e1d133",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "前Anthropic员工Gavin Weinberg与OpenAI前安全专家Jasmine Wang加入非营利组织Encode，共同推动加州SB 27法案，该法案拟通过限制算力及强制前沿模型权重变更后的冷却期，以遏制递归自我改进（RSI）并实现AI发展的强制降速。Weinberg指出Anthropic的Claude模型内部研发占比从2024年2月的1%激增至8月的26%，且METR评估AI自身已贡献近期模型加速的约80%，凸显内部竞争优先于安全的文化冲突，促使两人转向立法以解决行业集体行动困境。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "tags": [
+        "AI监管",
+        "前沿风险",
+        "行业动态",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "why_now": "OpenAI和Anthropic前安全专家本周辞职加入非营利组织，正推动加州SB 27法案以限制前沿AI研发速度。",
+      "why_now_en": "",
+      "summary_en": "Former OpenAI and Anthropic safety employees Jasmine Wang and Gavin Weinberg have joined the nonprofit Encode to advocate for legislation that mandates AI safety controls, citing a culture at their former employers that prioritized competitive race to recursive self-improvement (RSI) over safety. They are co-sponsoring California’s SB 27, which would empower the state to restrict compute resources and enforce mandatory pause periods after altering a frontier model’s weights. Weinberg highlighted that Anthropic’s AI models contributed to R&D acceleration from 1% to 26% between February and August, while a METR report suggests AI likely drove approximately 80% of the recent speedup in model improvements.",
+      "trend_signal": true,
+      "trend_topic": "openai",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "9f4330bfc3b4",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "summary": "昆仑万维通过“天工”AI工作台打通剧本至多语言本地化质检全流程，将AI短剧单部制作成本从200万元降至10万-20万元，使其月产量激增至200部以上，最新单月流水接近1亿美元。依托DramaWave和FreeReels等差异化产品矩阵，公司成功获取海外用户，前三季度海外MAU跃居全球第一，人均单日使用时长接近100分钟，驱动2026年前三季度营业收入同比增长53.96%至89.37亿元。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=2&sn=ac0f73f843c4a148d647dea8b20ccd7f",
+      "tags": [
+        "短剧出海",
+        "AI降本增效",
+        "内容生产",
+        "昆仑万维"
+      ],
+      "why_now": "2026年海外短剧市场达60亿美元且中国背景APP包揽前十，AI成本骤降带来窗口期。",
+      "why_now_en": "",
+      "summary_en": "Kunlun Wanwei has increased its short-drama monthly production from 20 to over 200 titles, achieving a monthly revenue of nearly $100 million and a 95% AI-native content rate by integrating AI agents into the entire production pipeline. This efficiency allows the company to produce dramas at a cost of 100,000–200,000 RMB per title—down from 2 million—enabling rapid multilingual localization and positioning short dramas as the fourth major global audiovisual format following Hollywood films, Japanese anime, and Korean dramas. Kunlun Wanwei operates four key platforms, including DramaWave for high-ARPU markets and FreeReels for emerging regions, leveraging its 5.37 million creator base to establish a supply-side moat against competitors like Higgsfield AI.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "0acd16c8ce9a",
+      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "summary": "OpenAI 11 月总营收环比仅增 3%，企业业务缺口达 42%，主因 GPT-6.2 Astra 发布后大客户支出骤降 95% 且被 Gemini 4 Neon 分流，公司随即快速推出 GPT-6.3 Astra 试图提振增长。尽管业绩不及预期，OpenAI 仍乐观推进 2027 年上半年 IPO，以筹措资金支付本十年末约 7500 亿美元的计算合同，但其上市前景受到已以 1.5 万亿美元估值上市的竞品 Anthropic 股价波动的直接影响。",
+      "score": 7,
+      "topic": "AI投融资动态",
+      "source": "AI热榜",
+      "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+      "tags": [
+        "OpenAI",
+        "IPO",
+        "营收数据",
+        "竞争格局"
+      ],
+      "why_now": "OpenAI 11 月业绩崩盘且被 Gemini 4 抢占份额，2027 IPO 计划面临严峻考验。",
+      "why_now_en": "",
+      "summary_en": "OpenAI missed nearly all November quarterly targets, reporting a 42% enterprise revenue gap and only 3% sequential monthly growth, largely driven by a 95% spending drop on GPT-6.2 Astra among key clients like GitHub and Jane Street and intensified market share loss to Google’s Gemini 4 Neon. Despite these setbacks, the company remains optimistic about an H1 2027 IPO to secure funding for approximately $750 billion in compute contracts through the decade's end. This push for capital follows competitor Anthropic's listing at a $1.5 trillion valuation, a benchmark OpenAI is currently far below.",
+      "trend_signal": true,
+      "trend_topic": "openai",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "0f2f4836b010",
+      "title": "Exit Code 0, HTTP 401, Zero Output: What Actually Breaks When AI Agents Run Unattended",
+      "summary": "Windows 平台上运行的三个桌面 AI 智能体在一个月无值守测试中暴露了五类隐性故障，其中 CLI 工具在遇到 HTTP 401 认证失败时仍返回 exit code 0，导致自动化系统误判任务成功；另一实例中任务被标记完成但输出仅为 54 字节，且关键轮询进程静默宕机超过半天却未被监控察觉，证实了缺乏独立心跳检测机制会导致“静默即健康”的致命误判。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/agentcolosseum/exit-code-0-http-401-zero-output-what-actually-breaks-when-ai-agents-run-unattended-4k31",
+      "tags": [
+        "Agent",
+        "故障排查",
+        "工作流",
+        "工程实践"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "A month of running three desktop AI agents on a Windows PC revealed five critical silent failures, including a dead process falsely reporting \"all normal\" and a CLI returning HTTP 401 errors while exiting with code 0. These incidents demonstrate that standard exit codes and status logs are insufficient for verification, requiring operators to actively check actual output text and generated artifacts rather than trusting the agent's self-reported success.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "ec2b8bd43eef",
+      "title": "NousResearch/hermes-agent",
+      "summary": "Nous Research 推出的 Hermes Agent 是首个具备内置学习循环的 AI 代理，能自动从经验中创建并优化技能，通过 FTS5 会话搜索和 Honcho 辩证用户建模实现跨会话记忆。该代理支持在 $5 VPS 到 GPU 集群等多种环境运行，兼容 OpenAI、OpenRouter 等任意模型，并内置 cron 调度器支持生成隔离子代理以并行处理任务。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "tags": [
+        "Agent",
+        "开源项目",
+        "Nous Research",
+        "自我改进"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Nous Research’s Hermes Agent is a self-improving AI agent featuring a closed learning loop that autonomously creates and refines skills, supports FTS5 session search, and utilizes a Honcho dialectic for persistent user modeling across sessions. It operates on infrastructure ranging from $5 VPS instances to serverless platforms with six terminal backends, integrates with any model via provider-agnostic routing, and deploys through a unified gateway to Telegram, Discord, Slack, and CLI interfaces.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "2619ce1c2c98",
+      "title": "weave-os/router",
+      "summary": "Weave Router是一款代理路由器，采用HMM分类策略为Anthropic、OpenAI及Gemini等API请求自动分配模型，支持流式传输、工具调用及视觉功能。用户可通过执行`npx @weave-os/router`命令在Node 18+环境下快速部署托管服务，或结合Go 1.26与Docker进行自托管，并集成至Claude Code、Codex及Cursor等开发工具中。",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/weave-os/router",
+      "tags": [
+        "Model Router",
+        "Agentic Systems",
+        "Developer Tools",
+        "Self-hosted",
+        "Weave OS"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Weave Router is a model routing proxy that employs an HMM classifier to direct API requests across Anthropic, OpenAI, and Gemini platforms, supporting streaming, tool calls, and vision capabilities for both hosted and self-hosted environments. Users can deploy the router using Node 18+ via npx @weave-os/router or self-host it with Docker and Go 1.26+, integrating with tools like Claude Code, Codex, and Copilot through specific command-line flags.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "7d3507ba859c",
+      "title": "How to find customers on Reddit without spamming anyone",
+      "summary": "通过在 Reddit 识别“寻找工具、不满竞品”等高意向信号并首小时提供有价值回复，创业者可避免封号并获取潜在客户，且相关帖子常被 ChatGPT、Perplexity 等 AI 助手引用以增强长期可见性。工具 Threvly 提供 $50/月的 Pro 计划，利用 Chrome 插件自动化监控和起草回复，同时支持 API 与 MCP 服务器接入 Claude、Cursor 等开发环境，确保内容由用户自行发送。",
+      "score": 6,
+      "topic": "OPC/AI赚钱案例",
+      "source": "DEV Community",
+      "url": "https://dev.to/podcastwala_80ecee7262a43/how-to-find-customers-on-reddit-without-spamming-anyone-193p",
+      "tags": [
+        "冷启动获客",
+        "一人公司营销",
+        "SEO/Reddit",
+        "Threvly"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Founders can acquire customers on Reddit by identifying high-intent posts and providing helpful, early replies that avoid immediate pitching, which drives visibility through Google and AI assistants like ChatGPT. Threvly automates this workflow by monitoring subreddits, scoring posts for buying intent, and drafting replies in the user's voice, ensuring users retain control over the final post via a Chrome extension. The tool offers a free plan and a Pro tier at $50/month, including API and MCP server integrations for external development environments.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "448c1ad557ea",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "",
+      "score": 5,
+      "topic": "AI对行业的冲击",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "tags": [
+        "数据标注",
+        "地缘政治",
+        "供应链风险",
+        "Mercor",
+        "Google"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "213784622328",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "",
+      "score": 5,
+      "topic": "AI投融资动态",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "tags": [
+        "OpenAI",
+        "营收放缓",
+        "商业表现"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": true,
+      "trend_topic": "openai",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    }
+  ],
+  "directions": [
+    {
+      "name": "FormalProofValidator",
+      "name_en": "FormalProofValidator",
+      "description": "一个基于沙箱环境的Lean形式化证明验证工具，允许数学家和AI研究者快速验证大规模形式化证明的逻辑一致性与公理依赖。",
+      "description_en": "A sandboxed Lean formal proof verification tool that allows mathematicians and AI researchers to quickly verify the logical consistency and axiom dependencies of large-scale formal proofs.",
+      "target_user": "从事形式化验证、AI数学推理研究的数学家、计算机科学家及独立开发者",
+      "target_user_en": "Mathematicians, computer scientists, and indie developers working in formal verification and AI mathematical reasoning",
+      "core_features": [
+        "一键导入Lean文件并启动隔离沙箱验证",
+        "自动生成证明依赖树及公理使用情况报告",
+        "支持大规模模块（如1000+模块）的并行离线校验"
+      ],
+      "core_features_en": [
+        "One-click import of Lean files with isolated sandbox verification",
+        "Auto-generated proof dependency tree and axiom usage report",
+        "Support for parallel offline validation of large-scale modules (1000+)"
+      ],
+      "related_trends": [
+        "AI生成数学证明",
+        "形式化验证工具化",
+        "LLM辅助科研"
+      ],
+      "related_trends_en": [
+        "AI-generated mathematical proofs",
+        "Tooling for formal verification",
+        "LLM-assisted research"
+      ],
+      "why_now": "OpenAI刚发布了145页论文和近20万行Lean代码证明扩展黎曼猜想，MIT团队在192核CPU上对1081个模块进行了离线沙箱验证，确认无逻辑报错。社区热点显示对'AI能否真正证明数学定理'的讨论达到顶峰，而验证环节（而非生成环节）成为信任瓶颈。现有工具缺乏针对AI生成的大规模形式化代码的轻量级、即时验证接口，独立开发者可填补这一工具空白。",
+      "why_now_en": "OpenAI just released a 145-page paper and ~200k lines of Lean code proving the Extended Riemann Hypothesis, with MIT verifying 1081 modules offline in a sandbox on 192 cores, confirming zero logical errors. Community discussions on 'Can AI truly prove math?' are peaking, with the verification step (not generation) emerging as the trust bottleneck. Existing tools lack lightweight, immediate verification interfaces for large-scale AI-generated formal code, a gap indie developers can fill.",
+      "monetization": "Freemium模式：免费验证小型证明，专业版按CPU小时或API调用次数计费，面向研究机构提供私有化部署许可。",
+      "monetization_en": "Freemium model: free for small proofs, professional tier billed by CPU-hour or API calls, private deployment licenses for research institutions.",
+      "difficulty": "medium",
+      "estimated_mvp_days": 14,
+      "source_article": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source_article_url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=1&sn=15d0bf0a1ae02d3e4ae8f12cd2e7cfcf",
+      "source_article_score": 8,
+      "source_article_source": "量子位（公众号）"
+    }
+  ]
+}
