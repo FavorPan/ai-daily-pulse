@@ -1,111 +1,183 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/mamakarjetti/from-prompt-to-production-how-ai-agents-and-mcp-deploy-data-engineering-workloads-on-google-cloud-32oe",
-      "pushed_at": "2026-12-13",
-      "title": "From Prompt to Production: How AI Agents and MCP Deploy Data Engineering Workloads on Google Cloud",
+      "url": "https://dev.to/mukesh0141/i-built-a-vector-database-and-rag-engine-from-scratch-in-c-hnsw-kd-tree-brute-force-5fif",
+      "pushed_at": "2026-12-14",
+      "title": "I Built a Vector Database and RAG Engine from Scratch in C++ (HNSW, KD-Tree, Brute Force)",
       "score": 8
     },
     {
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "pushed_at": "2026-12-13",
-      "title": "DietrichGebert/ponytail",
+      "url": "https://dev.to/ryan2027/your-agent-drowns-in-tool-output-context-mode-keeps-the-flood-on-disk-201",
+      "pushed_at": "2026-12-14",
+      "title": "Your agent drowns in tool output. Context Mode keeps the flood on disk",
       "score": 8
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=1&sn=15d0bf0a1ae02d3e4ae8f12cd2e7cfcf",
-      "pushed_at": "2026-12-13",
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://dev.to/hippo0913/agent-harness-installer-regles-sandbox-et-hooks-4noh",
+      "pushed_at": "2026-12-14",
+      "title": "Agent Harness : installer règles, sandbox et Hooks",
       "score": 8
     },
     {
-      "url": "https://dev.to/robswierk/elevenlabs-in-our-kids-episodes-243-calls-in-10-days-zero-failures-3i9n",
-      "pushed_at": "2026-12-13",
-      "title": "ElevenLabs in our kids episodes: 243 calls in 10 days, zero failures",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "pushed_at": "2026-12-14",
+      "title": "KeygraphHQ/shannon",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/koala73/worldmonitor",
+      "pushed_at": "2026-12-14",
+      "title": "koala73/worldmonitor",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "pushed_at": "2026-12-14",
+      "title": "shiyu-coder/Kronos",
+      "score": 8
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "pushed_at": "2026-12-14",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "score": 7
     },
     {
-      "url": "https://dev.to/voice_developer/how-podcasters-use-ai-to-create-multilingual-episodes-2459",
-      "pushed_at": "2026-12-13",
-      "title": "How Podcasters Use AI to Create Multilingual Episodes",
+      "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+      "pushed_at": "2026-12-14",
+      "title": "OpenAI wins back the crowd",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "pushed_at": "2026-12-13",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://dev.to/toolbit_ai/github-copilot-drops-six-models-today-if-your-team-used-claude-fable-5-check-one-admin-policy-4h5n",
+      "pushed_at": "2026-12-14",
+      "title": "GitHub Copilot drops six models today. If your team used Claude Fable 5, check one admin policy first",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=2&sn=ac0f73f843c4a148d647dea8b20ccd7f",
-      "pushed_at": "2026-12-13",
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "url": "https://dev.to/shreyash_sampat_2ee99338a/add-voice-input-to-your-ai-chat-app-with-shadcn-4f4e",
+      "pushed_at": "2026-12-14",
+      "title": "Add voice input to your AI chat app with shadcn",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-      "pushed_at": "2026-12-13",
-      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "pushed_at": "2026-12-14",
+      "title": "AlexsJones/llmfit",
       "score": 7
     },
     {
-      "url": "https://github.com/ai-council-io/ai-council",
-      "pushed_at": "2026-12-13",
-      "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "pushed_at": "2026-12-14",
+      "title": "abhinavxd/libredesk",
       "score": 7
     },
     {
-      "url": "https://dev.to/agentcolosseum/exit-code-0-http-401-zero-output-what-actually-breaks-when-ai-agents-run-unattended-4k31",
-      "pushed_at": "2026-12-13",
-      "title": "Exit Code 0, HTTP 401, Zero Output: What Actually Breaks When AI Agents Run Unattended",
-      "score": 6
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "pushed_at": "2026-12-14",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "score": 7
     },
     {
-      "url": "https://dev.to/podcastwala_80ecee7262a43/how-to-find-customers-on-reddit-without-spamming-anyone-193p",
-      "pushed_at": "2026-12-13",
-      "title": "How to find customers on Reddit without spamming anyone",
+      "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-14",
+      "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+      "score": 7
+    },
+    {
+      "url": "https://getpharon.com/#decoys",
+      "pushed_at": "2026-12-14",
+      "title": "Show HN: Bait and Trick AI agents scanning your website for vulunerabilities",
+      "score": 7
+    },
+    {
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "pushed_at": "2026-12-14",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "score": 7
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "pushed_at": "2026-12-14",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "score": 6
     },
     {
       "url": "https://github.com/NousResearch/hermes-agent",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-14",
       "title": "NousResearch/hermes-agent",
       "score": 6
     },
     {
-      "url": "https://github.com/weave-os/router",
-      "pushed_at": "2026-12-13",
-      "title": "weave-os/router",
+      "url": "https://github.com/antoniaci/blackbird",
+      "pushed_at": "2026-12-14",
+      "title": "antoniaci/blackbird",
       "score": 6
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "pushed_at": "2026-12-13",
-      "title": "datasette-auth-atproto 0.1",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "pushed_at": "2026-12-14",
+      "title": "MervinPraison/PraisonAI",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "pushed_at": "2026-12-14",
+      "title": "Claude users’ biggest request is AI safety",
+      "score": 6
+    },
+    {
+      "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+      "pushed_at": "2026-12-14",
+      "title": "Ecommerce’s Bot Traffic Dilemma",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-14",
+      "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-14",
+      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-14",
+      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/arunpd/quillpress",
+      "pushed_at": "2026-12-14",
+      "title": "Show HN: QuillPress – 3.7MB Swift macOS WordPress Editor (MIT, No Electron)",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "pushed_at": "2026-12-14",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
       "score": 5
     },
     {
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "pushed_at": "2026-12-13",
-      "title": "CopilotKit/OpenBot",
+      "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-14",
+      "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "pushed_at": "2026-12-13",
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://sspai.com/post/120675",
+      "pushed_at": "2026-12-14",
+      "title": "派评 | 近期值得关注的 App",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "pushed_at": "2026-12-13",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "score": 5
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50874144",
-      "pushed_at": "2026-12-13",
-      "title": "Show HN: Monoleaf – Yet Another Markdown Viewer",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "pushed_at": "2026-12-14",
+      "title": "Young viewers are losing interest in AI-made content",
       "score": 5
     }
   ]
