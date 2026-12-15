@@ -1,183 +1,345 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/mukesh0141/i-built-a-vector-database-and-rag-engine-from-scratch-in-c-hnsw-kd-tree-brute-force-5fif",
-      "pushed_at": "2026-12-14",
-      "title": "I Built a Vector Database and RAG Engine from Scratch in C++ (HNSW, KD-Tree, Brute Force)",
+      "url": "https://github.com/inSeas0n/SphereLUT",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
+      "score": 9
+    },
+    {
+      "url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+      "pushed_at": "2026-12-15",
+      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+      "score": 9
+    },
+    {
+      "url": "https://dev.to/aheadkit/name-and-extend-fixed-most-parallel-helpers-the-last-two-needed-a-receipt-3c5f",
+      "pushed_at": "2026-12-15",
+      "title": "Name-and-Extend Fixed Most Parallel Helpers. The Last Two Needed a Receipt.",
       "score": 8
     },
     {
-      "url": "https://dev.to/ryan2027/your-agent-drowns-in-tool-output-context-mode-keeps-the-flood-on-disk-201",
-      "pushed_at": "2026-12-14",
-      "title": "Your agent drowns in tool output. Context Mode keeps the flood on disk",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "pushed_at": "2026-12-15",
+      "title": "Alishahryar1/free-claude-code",
       "score": 8
     },
     {
-      "url": "https://dev.to/hippo0913/agent-harness-installer-regles-sandbox-et-hooks-4noh",
-      "pushed_at": "2026-12-14",
-      "title": "Agent Harness : installer règles, sandbox et Hooks",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "pushed_at": "2026-12-15",
+      "title": "AlexsJones/llmfit",
       "score": 8
     },
     {
       "url": "https://github.com/KeygraphHQ/shannon",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "title": "KeygraphHQ/shannon",
       "score": 8
     },
     {
-      "url": "https://github.com/koala73/worldmonitor",
-      "pushed_at": "2026-12-14",
-      "title": "koala73/worldmonitor",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "pushed_at": "2026-12-15",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "score": 8
     },
     {
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "pushed_at": "2026-12-14",
-      "title": "shiyu-coder/Kronos",
+      "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
       "score": 8
     },
     {
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-15",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/zicojiao/opendive",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: OpenDive – An open-source alternative to OpenAI's Skydive",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/imshivamb/callback",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/vivekparikh-ideas/agentwaf",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+      "pushed_at": "2026-12-15",
+      "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg",
+      "pushed_at": "2026-12-15",
+      "title": "Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion",
+      "score": 8
+    },
+    {
+      "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+      "pushed_at": "2026-12-15",
+      "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "pushed_at": "2026-12-15",
+      "title": "openai/openai-cookbook",
       "score": 7
     },
     {
-      "url": "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
-      "pushed_at": "2026-12-14",
-      "title": "OpenAI wins back the crowd",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "pushed_at": "2026-12-15",
+      "title": "We might be easier to clone than we think",
       "score": 7
     },
     {
-      "url": "https://dev.to/toolbit_ai/github-copilot-drops-six-models-today-if-your-team-used-claude-fable-5-check-one-admin-policy-4h5n",
-      "pushed_at": "2026-12-14",
-      "title": "GitHub Copilot drops six models today. If your team used Claude Fable 5, check one admin policy first",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "pushed_at": "2026-12-15",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "score": 7
     },
     {
-      "url": "https://dev.to/shreyash_sampat_2ee99338a/add-voice-input-to-your-ai-chat-app-with-shadcn-4f4e",
-      "pushed_at": "2026-12-14",
-      "title": "Add voice input to your AI chat app with shadcn",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "pushed_at": "2026-12-15",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "score": 7
     },
     {
-      "url": "https://github.com/AlexsJones/llmfit",
-      "pushed_at": "2026-12-14",
-      "title": "AlexsJones/llmfit",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "pushed_at": "2026-12-15",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "score": 7
     },
     {
-      "url": "https://github.com/abhinavxd/libredesk",
-      "pushed_at": "2026-12-14",
-      "title": "abhinavxd/libredesk",
+      "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
       "score": 7
     },
     {
-      "url": "https://www.qbitai.com/2026/12/516918.html",
-      "pushed_at": "2026-12-14",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
       "score": 7
     },
     {
-      "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-14",
-      "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+      "url": "https://aihot.news/items/jodlw19ijf7gnbksefe77je46",
+      "pushed_at": "2026-12-15",
+      "title": "OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍",
       "score": 7
     },
     {
-      "url": "https://getpharon.com/#decoys",
-      "pushed_at": "2026-12-14",
-      "title": "Show HN: Bait and Trick AI agents scanning your website for vulunerabilities",
+      "url": "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
+      "pushed_at": "2026-12-15",
+      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
       "score": 7
     },
     {
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "pushed_at": "2026-12-14",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "score": 7
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "pushed_at": "2026-12-14",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0",
+      "pushed_at": "2026-12-15",
+      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
       "score": 6
     },
     {
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "pushed_at": "2026-12-14",
-      "title": "NousResearch/hermes-agent",
+      "url": "https://dev.to/debashish_ghosal/what-a-1010-field-test-actually-proves-and-what-it-doesnt-io5",
+      "pushed_at": "2026-12-15",
+      "title": "What a 10/10 Field Test Actually Proves (and What It Doesn't)",
       "score": 6
     },
     {
-      "url": "https://github.com/antoniaci/blackbird",
-      "pushed_at": "2026-12-14",
-      "title": "antoniaci/blackbird",
+      "url": "https://dev.to/aws-builders/car-free-check-can-you-get-there-without-a-car-at-the-hour-you-need-to-2n4f",
+      "pushed_at": "2026-12-15",
+      "title": "Car-Free Check: Can You Get There Without a Car, at the Hour You Need To?",
       "score": 6
     },
     {
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "pushed_at": "2026-12-14",
-      "title": "MervinPraison/PraisonAI",
+      "url": "https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6",
+      "pushed_at": "2026-12-15",
+      "title": "API Testing de punta a punta: Newman + k6 + GitHub Actions, con despliegue automático y gratuito en la nube",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "pushed_at": "2026-12-14",
-      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "pushed_at": "2026-12-15",
+      "title": "Computers and feet",
       "score": 6
     },
     {
-      "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
-      "pushed_at": "2026-12-14",
-      "title": "Ecommerce’s Bot Traffic Dilemma",
+      "url": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "pushed_at": "2026-12-15",
+      "title": "OpenAI's Skydive runs your computer by voice",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-14",
-      "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "pushed_at": "2026-12-15",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-14",
-      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "pushed_at": "2026-12-15",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-14",
-      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "pushed_at": "2026-12-15",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "score": 6
     },
     {
-      "url": "https://github.com/arunpd/quillpress",
-      "pushed_at": "2026-12-14",
-      "title": "Show HN: QuillPress – 3.7MB Swift macOS WordPress Editor (MIT, No Electron)",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "pushed_at": "2026-12-15",
+      "title": "Claude now lets you create widgets on iOS and Android",
       "score": 6
     },
     {
-      "url": "https://www.qbitai.com/2026/12/516805.html",
-      "pushed_at": "2026-12-14",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "《时代》年度人物的事，能叫偷书吗？",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+      "score": 6
+    },
+    {
+      "url": "https://go.dev/blog/llm-era",
+      "pushed_at": "2026-12-15",
+      "title": "Go Contributions in the LLM Era",
+      "score": 6
+    },
+    {
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "pushed_at": "2026-12-15",
+      "title": "Principles of Loop Engineering",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/ds-kimi/keytremor",
+      "pushed_at": "2026-12-15",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "score": 6
+    },
+    {
+      "url": "https://venturenews.fyi?=vnhn",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: venturenews.fyi – Hacker News for funding rounds",
+      "score": 6
+    },
+    {
+      "url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+      "pushed_at": "2026-12-15",
+      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+      "score": 6
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "pushed_at": "2026-12-15",
+      "title": "sqlite-utils 4.4",
       "score": 5
     },
     {
-      "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-14",
-      "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+      "url": "https://github.com/openai/skills",
+      "pushed_at": "2026-12-15",
+      "title": "openai/skills",
       "score": 5
     },
     {
-      "url": "https://sspai.com/post/120675",
-      "pushed_at": "2026-12-14",
-      "title": "派评 | 近期值得关注的 App",
+      "url": "https://tldr.tech/tech/2026-12-15",
+      "pushed_at": "2026-12-15",
+      "title": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟",
       "score": 5
     },
     {
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "pushed_at": "2026-12-14",
-      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "pushed_at": "2026-12-15",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "score": 5
+    },
+    {
+      "url": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-15",
+      "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+      "score": 5
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "pushed_at": "2026-12-15",
+      "title": "How I’m using AI to help biologists reinvent discovery",
+      "score": 5
+    },
+    {
+      "url": "https://taggart-tech.com/edge/",
+      "pushed_at": "2026-12-15",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "score": 5
+    },
+    {
+      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "pushed_at": "2026-12-15",
+      "title": "Big Dumb Networks",
+      "score": 5
+    },
+    {
+      "url": "https://eli5bot.com/",
+      "pushed_at": "2026-12-15",
+      "title": "Show HN: ELI5 bot, know what an agent's PR -actually- does before you approve it",
+      "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+      "pushed_at": "2026-12-15",
+      "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+      "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
+      "pushed_at": "2026-12-15",
+      "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+      "score": 5
+    },
+    {
+      "url": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
+      "pushed_at": "2026-12-15",
+      "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
       "score": 5
     }
   ]
