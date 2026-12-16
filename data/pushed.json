@@ -1,346 +1,238 @@
 {
   "pushed": [
     {
-      "url": "https://github.com/inSeas0n/SphereLUT",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "pushed_at": "2026-12-16",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "score": 9
     },
     {
-      "url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
-      "pushed_at": "2026-12-15",
-      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-      "score": 9
-    },
-    {
-      "url": "https://dev.to/aheadkit/name-and-extend-fixed-most-parallel-helpers-the-last-two-needed-a-receipt-3c5f",
-      "pushed_at": "2026-12-15",
-      "title": "Name-and-Extend Fixed Most Parallel Helpers. The Last Two Needed a Receipt.",
+      "url": "https://github.com/mksglu/context-mode",
+      "pushed_at": "2026-12-16",
+      "title": "mksglu/context-mode",
       "score": 8
     },
     {
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "pushed_at": "2026-12-15",
-      "title": "Alishahryar1/free-claude-code",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "pushed_at": "2026-12-16",
+      "title": "AI agents are running into a busywork problem",
       "score": 8
     },
     {
-      "url": "https://github.com/AlexsJones/llmfit",
-      "pushed_at": "2026-12-15",
-      "title": "AlexsJones/llmfit",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "pushed_at": "2026-12-16",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "score": 8
     },
     {
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "pushed_at": "2026-12-15",
-      "title": "KeygraphHQ/shannon",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "pushed_at": "2026-12-16",
+      "title": "Principles of Loop Engineering",
       "score": 8
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "pushed_at": "2026-12-15",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://aihot.news/items/xevabqh4io2zi61cs88bk24tr",
+      "pushed_at": "2026-12-16",
+      "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
       "score": 8
     },
     {
-      "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+      "url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+      "pushed_at": "2026-12-16",
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
       "score": 8
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "pushed_at": "2026-12-15",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://github.com/ezbz/meshy",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces",
       "score": 8
     },
     {
-      "url": "https://github.com/zicojiao/opendive",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: OpenDive – An open-source alternative to OpenAI's Skydive",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/imshivamb/callback",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/vivekparikh-ideas/agentwaf",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
-      "pushed_at": "2026-12-15",
-      "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg",
-      "pushed_at": "2026-12-15",
-      "title": "Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
-      "pushed_at": "2026-12-15",
-      "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/openai/openai-cookbook",
-      "pushed_at": "2026-12-15",
-      "title": "openai/openai-cookbook",
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "pushed_at": "2026-12-16",
+      "title": "Computers and feet",
       "score": 7
     },
     {
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "pushed_at": "2026-12-15",
-      "title": "We might be easier to clone than we think",
+      "url": "https://dev.to/seenfinity/is-this-model-ready-for-your-coding-agent-qwen-38-27b-is-free-on-voight-during-launch-2mbl",
+      "pushed_at": "2026-12-16",
+      "title": "Is this model ready for your coding agent? Qwen 3.8 27B is free on Voight during launch",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "pushed_at": "2026-12-15",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://dev.to/rimsha_kanwal/day-4390-resolving-conversational-follow-up-questions-in-rag-systems-1ik3",
+      "pushed_at": "2026-12-16",
+      "title": "Day 43/90 — Resolving Conversational Follow-Up Questions in RAG Systems",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "pushed_at": "2026-12-15",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://github.com/obra/superpowers",
+      "pushed_at": "2026-12-16",
+      "title": "obra/superpowers",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/mattpocock/skills",
+      "pushed_at": "2026-12-16",
+      "title": "mattpocock/skills",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "pushed_at": "2026-12-16",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "pushed_at": "2026-12-16",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "pushed_at": "2026-12-16",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "score": 7
     },
     {
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "score": 7
     },
     {
-      "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "pushed_at": "2026-12-16",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "pushed_at": "2026-12-16",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "score": 7
     },
     {
       "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/jodlw19ijf7gnbksefe77je46",
-      "pushed_at": "2026-12-15",
-      "title": "OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍",
+      "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+      "pushed_at": "2026-12-16",
+      "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
-      "pushed_at": "2026-12-15",
-      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+      "url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+      "pushed_at": "2026-12-16",
+      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
       "score": 7
     },
     {
-      "url": "https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0",
-      "pushed_at": "2026-12-15",
-      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/debashish_ghosal/what-a-1010-field-test-actually-proves-and-what-it-doesnt-io5",
-      "pushed_at": "2026-12-15",
-      "title": "What a 10/10 Field Test Actually Proves (and What It Doesn't)",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/aws-builders/car-free-check-can-you-get-there-without-a-car-at-the-hour-you-need-to-2n4f",
-      "pushed_at": "2026-12-15",
-      "title": "Car-Free Check: Can You Get There Without a Car, at the Hour You Need To?",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6",
-      "pushed_at": "2026-12-15",
-      "title": "API Testing de punta a punta: Newman + k6 + GitHub Actions, con despliegue automático y gratuito en la nube",
-      "score": 6
-    },
-    {
-      "url": "https://www.bensbites.com/p/computers-and-feet",
-      "pushed_at": "2026-12-15",
-      "title": "Computers and feet",
-      "score": 6
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
-      "pushed_at": "2026-12-15",
-      "title": "OpenAI's Skydive runs your computer by voice",
-      "score": 6
+      "url": "https://github.com/bzdvdn/reactifact",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
+      "score": 7
     },
     {
       "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "pushed_at": "2026-12-15",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://dev.to/izgorodin/how-are-you-actually-reviewing-ai-generated-code-for-architectural-correctness-2b7h",
+      "pushed_at": "2026-12-16",
+      "title": "How are you actually reviewing AI-generated code for architectural correctness?",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "pushed_at": "2026-12-15",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "pushed_at": "2026-12-16",
+      "title": "shiyu-coder/Kronos",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "pushed_at": "2026-12-16",
+      "title": "danieldaeschle/rusty-teams",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "pushed_at": "2026-12-16",
+      "title": "Will a cuter robot get physical AI into homes faster?",
       "score": 6
     },
     {
       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "title": "Claude now lets you create widgets on iOS and Android",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "pushed_at": "2026-12-16",
+      "title": "OpenPilot 1.0",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+      "url": "https://scalix.world/desktop",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+      "url": "https://ichinaski.com/blog/chordwave-and-chordsheet/",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: Free client-side browser tools for transcribing music",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+      "url": "https://tranhoangtu-it.github.io/mcp-shield/",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "《时代》年度人物的事，能叫偷书吗？",
+      "url": "https://github.com/yazinsai/localgpt",
+      "pushed_at": "2026-12-16",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
-      "score": 6
-    },
-    {
-      "url": "https://go.dev/blog/llm-era",
-      "pushed_at": "2026-12-15",
-      "title": "Go Contributions in the LLM Era",
-      "score": 6
-    },
-    {
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "pushed_at": "2026-12-15",
-      "title": "Principles of Loop Engineering",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/ds-kimi/keytremor",
-      "pushed_at": "2026-12-15",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "score": 6
-    },
-    {
-      "url": "https://venturenews.fyi?=vnhn",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: venturenews.fyi – Hacker News for funding rounds",
-      "score": 6
-    },
-    {
-      "url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
-      "pushed_at": "2026-12-15",
-      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
-      "score": 6
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "pushed_at": "2026-12-15",
-      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "pushed_at": "2026-12-16",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "score": 5
     },
     {
-      "url": "https://github.com/openai/skills",
-      "pushed_at": "2026-12-15",
-      "title": "openai/skills",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "pushed_at": "2026-12-16",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
       "score": 5
     },
     {
-      "url": "https://tldr.tech/tech/2026-12-15",
-      "pushed_at": "2026-12-15",
-      "title": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "pushed_at": "2026-12-16",
+      "title": "Gemini Decision 2",
       "score": 5
     },
     {
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "pushed_at": "2026-12-15",
-      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://joeyh.name/blog/entry/the_one_ring/",
+      "pushed_at": "2026-12-16",
+      "title": "The one ring",
       "score": 5
     },
     {
-      "url": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-15",
-      "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
-      "score": 5
-    },
-    {
-      "url": "https://www.nature.com/articles/d41586-026-04040-9",
-      "pushed_at": "2026-12-15",
-      "title": "How I’m using AI to help biologists reinvent discovery",
-      "score": 5
-    },
-    {
-      "url": "https://taggart-tech.com/edge/",
-      "pushed_at": "2026-12-15",
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "score": 5
-    },
-    {
-      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
-      "pushed_at": "2026-12-15",
-      "title": "Big Dumb Networks",
-      "score": 5
-    },
-    {
-      "url": "https://eli5bot.com/",
-      "pushed_at": "2026-12-15",
-      "title": "Show HN: ELI5 bot, know what an agent's PR -actually- does before you approve it",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
-      "pushed_at": "2026-12-15",
-      "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
-      "pushed_at": "2026-12-15",
-      "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
-      "pushed_at": "2026-12-15",
-      "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
-      "score": 5
+      "url": "https://github.com/openai/plugins",
+      "pushed_at": "2026-12-16",
+      "title": "openai/plugins",
+      "score": 4
     }
   ]
 }
