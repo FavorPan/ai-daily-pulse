@@ -1,232 +1,160 @@
 {
   "pushed": [
     {
-      "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-19",
-      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "score": 9
-    },
-    {
-      "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-19",
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "score": 9
-    },
-    {
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
-      "pushed_at": "2026-12-19",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "pushed_at": "2026-12-20",
+      "title": "Leonxlnx/cinetic",
       "score": 8
     },
     {
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "pushed_at": "2026-12-19",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pushed_at": "2026-12-20",
+      "title": "shanraisshan/claude-code-best-practice",
       "score": 8
     },
     {
-      "url": "https://dev.to/aihubmix/gemini-helium-vs-gemini-4-neon-how-many-retries-erase-the-savings-23fe",
-      "pushed_at": "2026-12-19",
-      "title": "Gemini Helium vs Gemini 4 Neon: how many retries erase the savings?",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
+      "pushed_at": "2026-12-20",
+      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
       "score": 8
     },
     {
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "pushed_at": "2026-12-19",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2",
+      "pushed_at": "2026-12-20",
+      "title": "Grok“土豆姐”神级提示词，狂省40% Token",
       "score": 8
     },
     {
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "pushed_at": "2026-12-19",
-      "title": "My first hardware project in Shenzhen",
-      "score": 8
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "pushed_at": "2026-12-19",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "score": 8
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "pushed_at": "2026-12-19",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "score": 8
-    },
-    {
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "pushed_at": "2026-12-19",
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "score": 7
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-      "pushed_at": "2026-12-19",
-      "title": "Claude digs up biology’s hidden secrets",
+      "url": "https://dev.to/luka_3f773b010e03a19a242a/keeping-distinct-character-voices-across-80000-words-with-llms-195g",
+      "pushed_at": "2026-12-20",
+      "title": "Keeping Distinct Character Voices Across 80,000 Words With LLMs",
       "score": 7
     },
     {
       "url": "https://github.com/mattpocock/skills",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "title": "mattpocock/skills",
       "score": 7
     },
     {
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pushed_at": "2026-12-19",
-      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "pushed_at": "2026-12-20",
+      "title": "google-gemini/gemini-skills",
       "score": 7
     },
     {
-      "url": "https://github.com/Zaneris/passenger",
-      "pushed_at": "2026-12-19",
-      "title": "Zaneris/passenger",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=1&sn=6fe969db7411ce73b37d04e710476cb8",
+      "pushed_at": "2026-12-20",
+      "title": "万万没想到，剪映是GPT-6.3 Astra的最大受益应用啊",
       "score": 7
     },
     {
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "pushed_at": "2026-12-19",
-      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/the-shop/mitnc",
+      "pushed_at": "2026-12-20",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "score": 7
     },
     {
-      "url": "https://github.com/obra/superpowers",
-      "pushed_at": "2026-12-19",
-      "title": "obra/superpowers",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "pushed_at": "2026-12-20",
+      "title": "Don't pay Claude API rates",
       "score": 7
     },
     {
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "pushed_at": "2026-12-19",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+      "pushed_at": "2026-12-20",
+      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "pushed_at": "2026-12-19",
-      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://aiplandiff.com/",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
-      "pushed_at": "2026-12-19",
-      "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+      "url": "https://github.com/punnerud/rattle",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Rattle now self-hosts natively on Apple Silicon (no Docker/Rosetta)",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
       "score": 7
     },
     {
       "url": "https://github.com/openai/plugins",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-20",
       "title": "openai/plugins",
       "score": 6
     },
     {
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "pushed_at": "2026-12-19",
-      "title": "google-gemini/gemini-skills",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750205&idx=3&sn=9c97007149ea571376371001ffe88e02",
+      "pushed_at": "2026-12-20",
+      "title": "强化学习不靠奖励、不筛选答案！CMU：完整学习曲线能从历史数据中恢复！",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "pushed_at": "2026-12-19",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a",
+      "pushed_at": "2026-12-20",
+      "title": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
       "score": 6
     },
     {
-      "url": "https://github.com/anthropics/rattle",
-      "pushed_at": "2026-12-19",
-      "title": "Anthropic's Rattle Language",
+      "url": "https://douwe.com/projects/llm_mapping",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
       "score": 6
     },
     {
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "pushed_at": "2026-12-19",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://github.com/GavinRay97/cargo-antt",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
       "score": 6
     },
     {
-      "url": "https://github.com/grandimam/fang",
-      "pushed_at": "2026-12-19",
-      "title": "Show HN: Nobody asked for it, but I built it nevertherless",
+      "url": "https://github.com/saadfikri/rattle-mac",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
       "score": 6
     },
     {
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "pushed_at": "2026-12-19",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "score": 6
-    },
-    {
-      "url": "https://bloodynora.ai/",
-      "pushed_at": "2026-12-19",
-      "title": "Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck",
-      "score": 6
-    },
-    {
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "pushed_at": "2026-12-19",
-      "title": "The irony behind Anna's Archive shutdown",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "pushed_at": "2026-12-19",
-      "title": "danieldaeschle/rusty-teams",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "pushed_at": "2026-12-20",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "score": 5
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "pushed_at": "2026-12-19",
-      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "pushed_at": "2026-12-20",
+      "title": "Quoting Maciej Cegłowski",
       "score": 5
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "pushed_at": "2026-12-19",
-      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "pushed_at": "2026-12-20",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "score": 5
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=1&sn=ece96527d981d0cb243679953277dc40",
-      "pushed_at": "2026-12-19",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "pushed_at": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "score": 5
     },
     {
-      "url": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-19",
-      "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+      "url": "https://github.com/aLexzzz430/lsbmt-miner",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
       "score": 5
     },
     {
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "pushed_at": "2026-12-19",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://github.com/odtboun/app-harness",
+      "pushed_at": "2026-12-20",
+      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
       "score": 5
-    },
-    {
-      "url": "https://agentsplit.net",
-      "pushed_at": "2026-12-19",
-      "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
-      "score": 5
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "pushed_at": "2026-12-19",
-      "title": "Show HN: Assert – A new way to review software",
-      "score": 5
-    },
-    {
-      "url": "https://metarank.co/",
-      "pushed_at": "2026-12-19",
-      "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
-      "score": 5
-    },
-    {
-      "url": "https://github.com/commaai/openpilot",
-      "pushed_at": "2026-12-19",
-      "title": "commaai/openpilot",
-      "score": 4
     }
   ]
 }

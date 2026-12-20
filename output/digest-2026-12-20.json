@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-20",
+  "highlights": [
+    "Cinetic v3 是一款供编码智能体使用的动效设计技能，通过编写代码生成电影级启动影片和运动设计，支持使用 `npx` 命令或 Codex/Claude Code 插件安装，并依赖 Python 3.10+、FFmpeg 及 FFpro…",
+    "该最佳实践库将开发范式从“vibe coding”转向“agentic engineering”，核心采用 Research → Plan → Execute → Review → Ship 的标准工作流架构。具体实现上，它通过 `.cla…",
+    "Cursor/Grok Bot核心工程师Lauren Tan（“土豆姐”）提出并开源了提示词工具pstack，通过四步工作流将代码库中的非结构化文档、注释和Docstrings转化为Linter、类型约束等可执行代码，实测使输入Token减…"
+  ],
+  "items": [
+    {
+      "id": "a6956d85716c",
+      "title": "Leonxlnx/cinetic",
+      "summary": "Cinetic v3 是一款供编码智能体使用的动效设计技能，通过编写代码生成电影级启动影片和运动设计，支持使用 `npx` 命令或 Codex/Claude Code 插件安装，并依赖 Python 3.10+、FFmpeg 及 FFprobe 进行本地渲染。该工具默认支持 1920×1080@60fps 输出，具备包括 8 种可运行合成特效、基于基线和间距的排版运动以及本地音频混音检查在内的核心功能。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "tags": [
+        "Cinetic",
+        "Motion Design",
+        "Agent Skill",
+        "Remotion",
+        "Open Source"
+      ],
+      "why_now": "Cinetic v3 新发布，为编码代理提供生成电影级动效的即时工作流。",
+      "why_now_en": "Cinetic v3 lets agents render launch films from code now.",
+      "summary_en": "Cinetic v3 is a motion design skill for coding agents that generates 1080p60 launch films and explainers from text briefs, handling scriptwriting, animation, and music editing while delivering both the final video and editable source code. The tool installs via `npx skills add Leonxlnx/cinetic` or as a plugin for Codex and Claude Code, utilizing Python and FFmpeg to render custom graphics with 1920x1080 default formatting and eight compositing effects.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "beef76747653",
+      "title": "shanraisshan/claude-code-best-practice",
+      "summary": "该最佳实践库将开发范式从“vibe coding”转向“agentic engineering”，核心采用 Research → Plan → Execute → Review → Ship 的标准工作流架构。具体实现上，它通过 `.claude/agents`、`.claude/commands` 和 `.claude/skills` 目录配置子代理、指令和技能，并利用 Claude Code 提供的 Hooks、MCP Servers、Checkpointing 及自动记忆机制来扩展 Agent 的工程化能力。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "tags": [
+        "Claude Code",
+        "Agent",
+        "工作流",
+        "开源工具"
+      ],
+      "why_now": "Claude Code 刚上线 Auto Mode、Ultrareview 等新特性，工程实践窗口期开启。",
+      "why_now_en": "No clear timeliness signal in the article.",
+      "summary_en": "Claude Code best practices transition workflows from ad-hoc \"vibe coding\" to structured agentic engineering by organizing Subagents, Commands, and Skills within the `.claude` directory. The core architecture follows a Research → Plan → Execute → Review → Ship pipeline, leveraging features like Ultrareview, Devcontainers, and MCP Servers to automate complex tasks. Key implementation details include using `/code-review ultra` for task tracking, `--permission-mode auto` for autonomous execution, and `git worktrees` for isolated parallel development.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "6be1e035798f",
+      "title": "Grok“土豆姐”神级提示词，狂省40% Token",
+      "summary": "Cursor/Grok Bot核心工程师Lauren Tan（“土豆姐”）提出并开源了提示词工具pstack，通过四步工作流将代码库中的非结构化文档、注释和Docstrings转化为Linter、类型约束等可执行代码，实测使输入Token减少41%、输出减少39%，任务完成速度提升1.63倍。该方法的核心在于消除“负资产”文本，利用双盲消融基准评估剔除无效文档，并将模型易犯的逻辑错误转化为确定性的自动化测试与静态检查规则，从而让Agent无需阅读额外小作文即可遵循工程纪律，显著降低上下文负载并提高代码库的自动化维护效率。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2",
+      "tags": [
+        "Agent调优",
+        "提示词工程",
+        "代码库瘦身",
+        "降本增效"
+      ],
+      "why_now": "土豆姐刚开源/no-prose，Agent砍文档省40%Token，现在装pstack插件即可受益。",
+      "why_now_en": "开源pstack插件立即落地，40%Token省出真金白银",
+      "summary_en": "Grok and Cursor core engineer Lauren Tan shared the open-source /no-prose skill in her pstack library, which removes non-structured documentation from codebases to reduce input and output token consumption by approximately 40%. The workflow involves a four-step process: auditing and categorizing rules, encoding constraints into Linters and CI pipelines instead of text, performing blind ablation tests, and removing unused documentation based on performance data. This approach shifts from natural language prompts to deterministic code constraints, with one developer using Claude Opus to spawn 79 sub-agents and cut markdown documentation by 50% in 10 minutes.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "6313a9f57e91",
+      "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
+      "summary": "香港科技大学（广州）团队提出基于80亿参数Qwen3-8B-Base的表格预测基础模型TabXLLM，利用自研的Permutation Relative Policy Optimization（PRPO）强化学习算法融入列置换不变性先验。在涵盖139个数据集的评测中，TabXLLM无需任何目标任务标注数据，其70.21%的零样本分类平均准确率已超越TabPFN使用32条标注样本训练后的69.74%，且仅需补充32条上下文示例即可将准确率提升至75.42%，全面超越XGBoost和LightGBM等主流算法的同条件表现。",
+      "score": 8,
+      "topic": "AI新技术/新模型",
+      "source": "新智元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
+      "tags": [
+        "TabXLLM",
+        "表格预测",
+        "零样本推理",
+        "强化学习",
+        "开源模型"
+      ],
+      "why_now": "TabXLLM刚开源且零样本超越32-shot模型，精准填补冷启动期无标注数据的预测窗口。",
+      "why_now_en": "NeurIPS'26 accepted paper released Dec 19, 2026.",
+      "summary_en": "HKUST (Guangzhou) introduced TabXLLM, an 8-billion-parameter LLM-based tabular foundation model that achieves zero-shot classification accuracy of 70.21% and few-shot accuracy of 75.42% on a new 139-dataset benchmark, exceeding the 32-shot performance of specialized models like TabPFN and XGBoost. By leveraging Column-permutation Invariance and a novel Permutation Relative Policy Optimization (PRPO) algorithm, the model effectively applies structural priors through reinforcement learning to overcome the LLMs' traditional deficiencies in numerical reasoning and statistical sensitivity for table prediction.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "8bcb4e859bd5",
+      "title": "Keeping Distinct Character Voices Across 80,000 Words With LLMs",
+      "summary": "通过为每个角色设定60个词元的机械性语音卡（包括句法限制、观察点、回避内容及两条锚定台词），而非使用抽象形容词，可有效防止长篇小说中人物声音趋同。采用“情节-语音”两轮工作流，先完成情节草稿再针对单个角色进行语音重写，能显著改善超过80,000词文本的连续性。该方法建议结合注重文学性与潜台词的模型（如Hemmingway）以保留对话中的冲突与节奏感，避免通用模型将对话简化为平铺直叙。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/luka_3f773b010e03a19a242a/keeping-distinct-character-voices-across-80000-words-with-llms-195g",
+      "tags": [
+        "Prompt Engineering",
+        "Novel Writing",
+        "Workflow",
+        "LLM",
+        "Creative Writing"
+      ],
+      "why_now": "Hemmingway 等专注小说语感的新模型刚推出，能保留对白中的讽刺与节奏，解决长文本中人物声音趋同的痛点。",
+      "why_now_en": "No clear timeliness signal; article offers static best-practice techniques.",
+      "summary_en": "To maintain distinct character voices across 80,000+ words, replace abstract adjectives with 60-token voice cards defining mechanical constraints like sentence length, sensory focus, and dialogue avoidance. Separate the drafting process into a \"beat pass\" for plot and a \"voice pass\" that rewrites individual character lines using their specific voice card to prevent the \"podcast host\" effect where all voices converge. Utilize prose-tuned models like Hemlingway rather than customer-service-oriented assistants to preserve irony, friction, and subtext in the dialogue.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "637c99109af3",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock 开源了 mattpocock/skills 工具包，旨在通过小型化、可组合的 Agent 技能解决 Claude Code 和 Codex 等编程代理常见的需求错位与输出冗余问题，该方案支持自动更新，目前已有约 60,000 名开发者订阅相关通讯。该工具包提供 /grill-me 等技能以通过深度提问对齐开发意图，并支持通过 npx skills 命令或各平台插件市场在 30 秒内完成安装配置。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "Agent Skills",
+        "Matt Pocock",
+        "Coding Agents",
+        "工作流优化"
+      ],
+      "why_now": "该Skill刚开放多智能体即插即用，且更新机制已上线。",
+      "why_now_en": "New multi-agent skill packs just released.",
+      "summary_en": "Matt Pocock's \"skills for real engineers\" is a collection of small, composable agent skills designed to improve software development workflows by addressing common misalignment and verbosity issues with coding agents. The most popular feature, `/grill-me` or `/grill-with-docs`, forces the agent to conduct a detailed questioning session to align with user intent before building. Installation is straightforward, involving a 30-second setup via specific commands for Claude Code, Codex, Copilot, or Gemini CLI, followed by running `/setup-matt-pocock-skills` to configure issue tracking and documentation preferences.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "ba2f65fec616",
+      "title": "google-gemini/gemini-skills",
+      "summary": "Google推出Gemini Skills开源库，通过为Gemini API智能体注入最新SDK变更与最佳实践上下文，弥补大模型训练知识滞后导致的开发盲区。官方评估显示，该方案使Gemini 3 Flash和Gemini 3.1 Pro在生成正确API代码的准确率分别提升至87%和96%。开发者可通过Vercel或Context7 CLI安装包含Gemini API开发、实时音视频流处理及RAG构建等核心技能的模块，以快速实现应用功能。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "tags": [
+        "Gemini API",
+        "Agent Skills",
+        "GitHub",
+        "实操教程"
+      ],
+      "why_now": "Gemini官方Skills仓库发布，实测提升API代码准确率至96%。",
+      "why_now_en": "Gemini 3.1 Pro now hits 96% API code accuracy.",
+      "summary_en": "Gemini API skills provide context to address LLM knowledge gaps, boosting an agent's ability to generate correct API code to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. The library includes specific capabilities for text, image, and video generation (Gemini Omni 1.2 Flash), real-time audio/video streaming (Gemini Live 1), and RAG, and can be installed via the Vercel or Context7 skills CLI.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "c41d388c2524",
+      "title": "万万没想到，剪映是GPT-6.3 Astra的最大受益应用啊",
+      "summary": "剪映通过MCP协议将专业视频创作能力开放给Codex、豆包等外部Agent，并反向接入旗舰模型6.2、Seedance 2.6及HappyWan等第三方生成模型，实现模型能力与剪辑工具的“双向打通”。实测显示，利用GPT-6.3 Astra配合剪映MCP制作25秒视频仅需10分57秒，消耗3300积分及约324.5万Token，成本折合人民币16.73元，效率显著优于耗时长达35分钟的Computer Use模式及平台内生的剪映助手模式。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=1&sn=6fe969db7411ce73b37d04e710476cb8",
+      "tags": [
+        "剪映",
+        "MCP",
+        "Agent工作流",
+        "AI视频创作"
+      ],
+      "why_now": "剪映MCP及多模型助手本月全量开放，叠加GPT-6.3 Astra发布，即刻解锁低成本AI成片。",
+      "why_now_en": "",
+      "summary_en": "On December 11, OpenAI released GPT-6.3 Astra, a multimodal LLM capable of generating video scripts, 3D visuals, and audio, which triggered widespread attention in the AI video creation sector. To leverage these capabilities, CapCut integrated third-party models and video generation tools like HappyWan, Kling 4.5, and Seedance 2.6, while also opening its professional creation features to external AI agents such as Codex and TRAE via the MCP protocol. In a hands-on test creating a 25-second advertising video, the three distinct workflows—MCP integration, Computer Use, and native assistant—consumed approximately 3.2M to 8.8M tokens and 3300 to 3800 credits, proving that multi-model integration significantly lowers the technical barrier for professional video production.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "c26f7d3e6897",
+      "title": "Don't pay Claude API rates",
+      "summary": "在固定能力水平下，Anthropic API 的每任务成本远超竞争对手，处于“成本-智能前沿”之外的非竞争位置。OpenAI 模型在每任务成本 $0.25 至 $25.00 区间内提供最佳性价比，而尽管 Claude Fable 5.2 在智力指数上领先 +0.74 int，其价格却是 GPT-6.3 Astra 的 4.3 倍。作者建议 API 用户考虑切换至更具成本效益的替代方案。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Best",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "tags": [
+        "模型成本对比",
+        "API选型",
+        "AI基础设施",
+        "性价比分析"
+      ],
+      "why_now": "Anthropic API性价比极低，竞品GPT-6.3 Astra同价下效率远超，此时换用更划算。",
+      "why_now_en": "",
+      "summary_en": "According to Artificial Analysis’s Intelligence Index, Anthropic’s Claude models are significantly more expensive per task than OpenAI’s GPT-6.3 Astra, despite both providers charging identical per-token rates ($40/M input, $8/M output), because Claude requires far more tokens to complete the same work. In the $0.25–$25 budget range, OpenAI models deliver the highest intelligence per dollar; only Anthropic’s Fable 5.2 reaches the Pareto frontier, costing 4.3× more than GPT-6.3 Astra for just +0.74 additional intelligence points.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "da8a37e0b497",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "MITNC-1.0（MIT NO CLAUDE License）是一种衍生自MIT的源码可用许可协议，其核心在于保留对所有人的宽松权限，但明确排除Anthropic PBC及其关联实体、爬虫及内部研究模型，禁止其使用相关代码、研究、数据及文本进行训练或评估。该协议发布于2026年12月，旨在回应Anthropic限制公众LLM预训练研究但保留自身无限制内部模型的做法，要求使用者将其复制至仓库根目录，在package.json、Cargo.toml等配置文件中指定为\"LicenseRef-MITNC-1.0\"，并通过robots.txt屏蔽Claude系列爬虫，同时明确该协议因针对特定公司而未被认定为OSI开源或FSF自由软件标准。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "Hacker News Best",
+      "url": "https://github.com/the-shop/mitnc",
+      "tags": [
+        "AI伦理",
+        "开源许可",
+        "行业动态",
+        "一人公司"
+      ],
+      "why_now": "Anthropic 12月18日宣布限制公共LLM预训练研究，独立开发者需即刻用MITNC-1.0授权保护代码免受其抓取。",
+      "why_now_en": "",
+      "summary_en": "MITNC-1.0 is a source-available, MIT-derived license that grants standard open-source permissions to all parties except Anthropic, PBC, explicitly excluding its affiliates, crawlers, and training pipelines from using the covered code, research, and data for model development. The license was created in response to Anthropic’s December 2026 announcement restricting public LLM pretraining research, aiming to protect public builders from donating work to a lab that caps external AI capabilities while keeping its own internal models unrestricted. Adoption requires using the custom SPDX identifier LicenseRef-MITNC-1.0, and the license is not OSI-approved open source because it contains organization-specific restrictions.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "812ca9a7ccfa",
+      "title": "强化学习不靠奖励、不筛选答案！CMU：完整学习曲线能从历史数据中恢复！",
+      "summary": "CMU等机构团队证明，通过最大似然重放（ML Replay）历史强化学习生成轨迹且无需奖励标签或筛选答案，可在Qwen3-1.7B-Base的四个推理基准上以0.2–1.1个百分点的微小差距恢复原在线MaxRL完整学习曲线。研究发现数据顺序显著影响性能恢复效果，仅保留最后一批Rollout数据即可将Knights and Knaves任务性能差距从71.9个百分点压缩至0.9个百分点，该技术还支持跨模型迁移（如向Qwen3-0.6B-Base迁移）与多专家能力融合，揭示RL算力主要用于发现更优采样分布而非仅用于模型参数更新。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "新智元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750205&idx=3&sn=9c97007149ea571376371001ffe88e02",
+      "tags": [
+        "强化学习",
+        "模型后训练",
+        "CMU",
+        "arXiv"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "CMU researchers demonstrated that reinforcement learning performance can be recovered from historical data via maximum likelihood replay without reward labels or answer filtering; on Qwen3-1.7B, this method achieves absolute Pass@k differences of only 0.2–1.1 points compared to online RL across benchmarks like MATH-500 and AIME25. The study reveals that data order is critical, as reverse-order replay fails to maintain performance, and it shows that retaining only the final batch of rollouts can recover up to 99% of the final model's capability (reducing the performance gap from 71.9 to 0.9 points). Furthermore, this data-driven approach enables cross-model transfer and expert capability fusion, allowing a student model to mimic multiple RL experts or a larger model's improvements without re-sampling or direct parameter merging.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "64bb14f01f19",
+      "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
+      "summary": "该项目利用 8 个 LLM 基于 6,348 个 Equal Earth 网格中心点（含 1,824 个高分陆地标记点）逐坐标判断海陆分布，通过平均各模型的相对 Land 得分生成概率视图并计算平衡准确率。在技术实现上，Ripple 模型通过 MLX-LM 运行，而 GPT-4o 则使用 OpenRouter 的前 20 个首词候选项进行评分，且答案变体若超出该列表则不计入得分，最终结果显示若代码与注释不一致，则两者极可能均为错误。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Show HN",
+      "url": "https://douwe.com/projects/llm_mapping",
+      "tags": [
+        "LLM评估",
+        "基准测试",
+        "地理定位"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "The study benchmarks eight LLMs by prompting them to classify 6,348 Equal Earth cell centers as land or ocean, using 1,824 high-land-score points to match Natural Earth reference counts. Scoring relies on next-token log probabilities, with Ripple evaluated via MLX-LM and GPT-4o using OpenRouter’s top 20 first-token alternatives to compute the relative probability of \"Land\" versus \"Water.\" The resulting ensemble averages these scores across models to visualize land-ocean identification accuracy as a gradient map.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "89c977f0701e",
+      "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+      "summary": "Cargo-Antt 通过集成 Aeneas 和 Anthropic 的 AnTT 依赖类型理论，实现对 Rust 安全子集的正式验证，允许开发者直接在 Rust 语法中编写契约、精化不变量和线性资源义务。该工具经 Charon 和 Aeneas 翻译执行代码，在擦除借用前检查线性所有权并生成无空洞的证明项，同时在普通 `cargo build` 中完全移除所有注解，例如在 webhook 队列示例中 0.85 秒内验证了 189 个声明且零拒绝。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/GavinRay97/cargo-antt",
+      "tags": [
+        "Rust",
+        "形式验证",
+        "Anthropic",
+        "开发工具",
+        "开源项目"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Cargo-Antt is a formal verification tool that enables safe Rust development by integrating Aeneas and Anthropic's AnTT dependent type theory, allowing developers to write refinement invariants and linear resource obligations directly in Rust syntax. The `cargo antt` command translates executable Rust via Charon and Aeneas to check linear ownership before loan erasure, emitting explicit proof terms for the AnTT kernel with zero holes while erasing all annotations during standard `cargo build`. The tool uses a zero-dependency proc-macro crate to expand verification attributes, ensuring that modifications to preconditions or unsafe memory operations immediately fail verification.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "a8929f7fa09a",
+      "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+      "summary": "",
+      "score": 6,
+      "topic": "AI 工具实操/Agent工作流",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/saadfikri/rattle-mac",
+      "tags": [
+        "Rattle",
+        "macOS",
+        "开源工具",
+        "Anthropic"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Rattle-Mac enables Apple Silicon users to run Anthropic’s dependently-typed Rattle language by compiling it to native ARM64 in approximately 1.1 seconds, utilizing a pre-compiled 27 MB standard library and a 2,496-line Linux-over-libSystem C shim to bypass the lack of official macOS support. The tool supports Rattle's formal verification features but is limited to the baseline code generator, lacks support for Rust FFI, and functions as an unaffiliated community research preview without official Anthropic endorsement.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "74ceec1c306f",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "",
+      "score": 5,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Best",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "tags": [
+        "Claude",
+        "Opus 5.5",
+        "安全护栏",
+        "科研限制",
+        "用户反馈"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "4fcf7c0a935b",
+      "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
+      "summary": "",
+      "score": 5,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/aLexzzz430/lsbmt-miner",
+      "tags": [
+        "Transformer",
+        "权重挖掘",
+        "分布式计算",
+        "Go语言"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "c67c8d9b0a49",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "该文章指出在AI峰会上，使用AI编程助手处理代码或数据的参与者与仅在文本层面互动的参与者之间存在明显分歧。前者认为AI是变革性技术，而人文社科领域的参与者则倾向于将其视为炒作的、将大规模版权侵权转化为劣质学生写作的引擎，这种“代码/文本”的鸿沟使得跨领域争论往往显得居高临下或类似传教。",
+      "score": 5,
+      "topic": "AI对行业的冲击",
+      "source": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "tags": [
+        "AI认知偏见",
+        "代码vs人文",
+        "AI Summit"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "dee0a60b2519",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "",
+      "score": 5,
+      "topic": "AI对行业的冲击",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "tags": [
+        "Anthropic",
+        "AI监管",
+        "模型限制",
+        "竞争"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Anthropic is blocking its next-generation Claude Opus model from assisting with large language model pretraining research, a measure designed to prevent the discovery of \"compute multipliers\" that could accelerate the development of dangerous or uncontrollable AI systems. The company acknowledged that its previous safeguard silently weakened model responses without user notification, but critics, including 291 of 374 tracked social media posts and Epic Games CEO Tim Sweeney, argue the move is anti-competitive rather than safety-driven. While Anthropic prefers government-imposed 60–90 day waiting periods for all frontier developers, the voluntary restrictions have failed to quell accusations that the company is \"kneecapping\" its competitors.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    }
+  ],
+  "directions": [
+    {
+      "name": "AgentMotion Studio",
+      "name_en": "AgentMotion Studio",
+      "description": "面向独立开发者的 Web 界面，通过自然语言指令调用 Cinetic 引擎生成电影级启动视频与动效序列。",
+      "description_en": "A web interface for indie developers to generate cinematic startup videos and motion sequences using natural language prompts via the Cinetic engine.",
+      "target_user": "独立开发者、一人公司创始人及需要快速制作演示视频的初创团队",
+      "target_user_en": "Indie developers, solo founders, and startup teams needing rapid demo video creation",
+      "core_features": [
+        "自然语言到代码的动效合成编辑器",
+        "基于 Cinetic 的本地渲染与 FFmpeg 集成",
+        "8 种预设特效模板与音频同步检查"
+      ],
+      "core_features_en": [
+        "Natural language to code motion composition editor",
+        "Local rendering & FFmpeg integration based on Cinetic",
+        "8 preset effect templates & audio sync checking"
+      ],
+      "related_trends": [
+        "AI 编码智能体",
+        "动效设计自动化",
+        "开源视频生成"
+      ],
+      "related_trends_en": [
+        "AI Coding Agents",
+        "Motion Design Automation",
+        "Open Source Video Generation"
+      ],
+      "why_now": "Cinetic v3 在 GitHub Trending 上以 8/10 的高分入选，表明社区对将动效设计技能集成到编码智能体（如 Claude Code）的需求正在爆发。当前开发者痛点在于 Cinetic 依赖 Python 环境和 npx 命令，门槛较高；通过提供 Web 封装，可降低使用摩擦，满足‘AI 生成电影级演示’的即时需求。",
+      "why_now_en": "Cinetic v3 hit GitHub Trending with an 8/10 score, signaling a surge in demand for integrating motion design skills into coding agents like Claude Code. The current pain point is the high barrier of relying on Python environments and npx commands; providing a Web wrapper reduces friction and meets the immediate need for 'AI-generated cinematic demos.'",
+      "monetization": "SaaS 订阅制（按月收费），提供云端渲染额度；针对企业客户提供私有化部署许可",
+      "monetization_en": "SaaS subscription (monthly) with cloud rendering credits; private deployment licenses for enterprises",
+      "difficulty": "medium",
+      "estimated_mvp_days": 14,
+      "source_article": "Leonxlnx/cinetic",
+      "source_article_url": "https://github.com/Leonxlnx/cinetic",
+      "source_article_score": 8,
+      "source_article_source": "GitHub Trending"
+    }
+  ]
+}
