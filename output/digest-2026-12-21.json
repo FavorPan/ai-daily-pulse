@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-21",
+  "highlights": [
+    "在 macOS 上保持 Claude Code 等 AI 编码代理 7×24 小时运行，需通过 `sudo pmset -a sleep 0` 命令关闭系统休眠，并为代理创建独立用户以隔离文件访问权限。具体操作为编写包含 API 密钥加载与…",
+    "文章指出，随着对话变长，AI编程助手的上下文会变得混乱且不一致，导致其基于过时代码或重复被拒绝的方案，问题根源在于聊天记录混杂了废弃方法、过期代码和临时变通措施。作者建议通过创建独立于聊天记录的 `CONTEXT.md` 文件（包含技术栈、…",
+    "Matt Pocock 推出了一套开源工程技能包（mattpocock/skills），专为解决 AI 编码代理中常见的意图错位和输出冗余问题设计，支持 Claude Code、Codex、GitHub Copilot 及 Gemini C…"
+  ],
+  "items": [
+    {
+      "id": "a9a7bef0cf7c",
+      "title": "Keep an AI coding agent running 24/7 on a Mac (and back after a reboot)",
+      "summary": "在 macOS 上保持 Claude Code 等 AI 编码代理 7×24 小时运行，需通过 `sudo pmset -a sleep 0` 命令关闭系统休眠，并为代理创建独立用户以隔离文件访问权限。具体操作为编写包含 API 密钥加载与日志记录（`tee -a ~/logs/agent.log`）的启动脚本，置于 `tmux` 会话中运行，并在会话内使用 `tmux attach -t agent` 进行重新连接。为确保重启后自动恢复，需部署一个每 300 秒执行一次的 `agent-watchdog.sh` 监控脚本，该脚本通过 `LaunchDaemon` 配置在系统启动时自动运行，检测并重建 tmux 会话。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/macinx/keep-an-ai-coding-agent-running-247-on-a-mac-and-back-after-a-reboot-5ag4",
+      "tags": [
+        "Agent工作流",
+        "macOS",
+        "自动化",
+        "Claude Code"
+      ],
+      "why_now": "文章缺乏新发布API、降价、竞品关服或政策变动等明确时效性信号，属于通用运维技巧分享。",
+      "why_now_en": "No clear timeliness signal",
+      "summary_en": "Configure macOS to prevent sleep using `sudo pmset` and run AI coding agents (e.g., Claude Code) within a `tmux` session as a dedicated user to maintain continuous operation. A LaunchDaemon watchdog script with a 300-second interval automatically relaunches the agent after reboots, since `tmux` sessions do not persist. Security is enforced by scoping API tokens to single projects, isolating work on separate Git branches, and imposing provider spending limits.",
+      "trend_signal": true,
+      "trend_topic": "claude code",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "4984379b7e55",
+      "title": "Your AI Didn't Get Dumber. Your Chat Got Too Long.",
+      "summary": "文章指出，随着对话变长，AI编程助手的上下文会变得混乱且不一致，导致其基于过时代码或重复被拒绝的方案，问题根源在于聊天记录混杂了废弃方法、过期代码和临时变通措施。作者建议通过创建独立于聊天记录的 `CONTEXT.md` 文件（包含技术栈、当前状态及决策记录）来维护单一事实来源，并为每个对话设定清晰的单一任务边界。当对话中出现模型重复已拒方案或引用已替换代码等混乱迹象时，应使用包含当前目标、已应用更改及未决问题的交接模板来开启新会话，从而保持AI输出的准确性。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/katsudo/your-ai-didnt-get-dumber-your-chat-got-too-long-53p3",
+      "tags": [
+        "提示词工程",
+        "上下文管理",
+        "AI辅助编程",
+        "工作流优化"
+      ],
+      "why_now": "无明确时效性信号，输出",
+      "why_now_en": "CONTEXT.md solves session decay now.",
+      "summary_en": "Long AI coding conversations degrade performance because accumulated history creates competing instructions and outdated context; a larger context window does not automatically resolve this inconsistency. Implement a `CONTEXT.md` file outside the chat to maintain a reliable source of truth for project constraints, current state, and decisions, and enforce a one-task boundary per conversation to prevent scope creep. When a session becomes unreliable, execute a structured handoff that explicitly lists verified changes, unresolved issues, and next steps while marking any unverified claims.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "637c99109af3",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock 推出了一套开源工程技能包（mattpocock/skills），专为解决 AI 编码代理中常见的意图错位和输出冗余问题设计，支持 Claude Code、Codex、GitHub Copilot 及 Gemini CLI 等主流代理，安装后通过运行 `/setup-matt-pocock-skills` 即可针对特定仓库进行配置。该工具包提供了 `/grill-me` 和 `/grill-with-docs` 等核心技能，通过结构化提问对齐需求，并强调模块化与可组合性，旨在替代 GSD 或 BMAD 等流程控制工具，让开发者保留更多控制权，目前已有约 60,000 名开发者通过其通讯订阅相关更新。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "Claude Code",
+        "Agent Skills",
+        "开源项目",
+        "工程实践"
+      ],
+      "why_now": "",
+      "why_now_en": "No clear timeliness signal detected; article describes a persistent tooling resource.",
+      "summary_en": "Matt Pocock released \"Skills for Real Engineers,\" a collection of composable, small-scale agent skills intended for practical application development with Claude Code, Codex, and GitHub Copilot, positioned as a control-preserving alternative to process-owning frameworks like GSD and Spec-Kit. Installation is agent-specific, with plugins auto-updating for Claude Code and Codex, while manual commands or `npx skills@latest` are required for Gemini CLI and other agents; all setups conclude by running the `/setup-matt-pocock-skills` command to configure issue tracker integration and documentation locations. The framework targets core agent failure modes—specifically requirements misalignment, which is resolved via the `/grill-me` and `/grill-with-docs` commands—and supports over 60,000 newsletter subscribers tracking its updates.",
+      "trend_signal": true,
+      "trend_topic": "claude code",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "0a67bdce3615",
+      "title": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1%跨到70%",
+      "summary": "Sharpa Robotics 提出以触觉信息为条件的行为先验模型 TacBPM，通过多尺度球体专家策略蒸馏构建潜空间控制接口，在五种几何形状手内旋转任务上成功率从 1% 提升至 70%，显著优于原始动作空间中 PPO 的 1% 成功率；该模型在臂手协同抓取任务中对未见工具在仿真中平均成功率达 96.73%，并基于 20Hz 闭环反馈在 Sharpa W01 灵巧手上成功实现从仿真到实物的零微调迁移。",
+      "score": 8,
+      "topic": "AI新技术/新模型",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=3&sn=f81a97325850b3d2705190cef1db7eec",
+      "tags": [
+        "机器人",
+        "灵巧手",
+        "触觉学习",
+        "具身智能"
+      ],
+      "why_now": "",
+      "why_now_en": "Sharpa 灵巧手开源 TacBPM，接触成功率从1%跃升至70%",
+      "summary_en": "Sharpa Robotics' TacBPM framework introduces a tactile-conditioned behavior prior model for dexterous manipulation, utilizing a latent-space control interface to decouple reusable contact behaviors from task-specific intents. By distilling multi-scale expert policies on spheres into a frozen prior, downstream strategies only predict latent residual actions, achieving a 70% success rate on five complex object shapes and a 96.73% success rate in arm-hand coordination tasks, vastly outperforming baseline PPO methods that achieved only 1% on similar challenges. The system deploys successfully on the Sharpa W01 hand using 20 Hz closed-loop tactile feedback, demonstrating robust zero-shot transfer from simulation to real-world in-hand rotation and grasp-to-any-pose operations without task-specific fine-tuning.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "263d4f6e647c",
+      "title": "I asked an agent to share an HTML page. Where did “7 days” come from?",
+      "summary": "研究团队通过LightPage平台的HTML共享功能发现，编码助手在生成网页链接时会自行引入“7 days”匿名过期机制，并依据用户后续编辑需求切换至支持同URL更新的temp.md服务。在浏览器缓存验证中，48次试验表明Chromium和WebKit在返回同一标签页时均能正确刷新页面，但仅在新建标签页时存在缓存失效风险；测试最终确认通过脚本文件版本化及HTTP no-store指令，在所有36/36次返回访问中均能稳定展示更新后的16:00时间而非旧的18:00。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/lightpagetools/i-asked-an-agent-to-share-an-html-page-where-did-7-days-come-from-3oa4",
+      "tags": [
+        "Agent调试",
+        "HTTP缓存",
+        "LightPage",
+        "浏览器测试"
+      ],
+      "why_now": "",
+      "why_now_en": "None",
+      "summary_en": "An AI agent inexplicably included \"7 days\" in its web search for hosting a static HTML page, leading to the selection of htmldrop, whose anonymous links expire after seven days; the agent later switched to temp.md after the user requested the ability to update content without generating a new link. In a separate test on LightPage, researchers identified that stable URLs could serve stale content in WebKit and Chromium when revisiting links, a failure mode missed by testing only in new tabs; the study conducted 48 trials across four configurations, two return paths, and two browsers using headless Playwright on macOS.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "a6956d85716c",
+      "title": "Leonxlnx/cinetic",
+      "summary": "Cinetic v3 是一款面向编程代理的电影级设计与动态设计技能，允许代理通过生成代码自主完成从脚本编写、动画制作、配乐剪辑到导出检查的全流程，并交付可修改的成品视频与源代码。安装后可在 Codex CLI 或 Claude Code 插件中调用 Studio 模块，支持本地渲染需 Python 3.10+ 及 FFmpeg，默认输出规格为 1920×1080、60fps，并内置 8 种可运行的合成特效与音频匹配功能。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "tags": [
+        "Cinetic",
+        "Agent Skills",
+        "Motion Design",
+        "GitHub"
+      ],
+      "why_now": "",
+      "why_now_en": "Coding agents can now direct cinematic motion design locally in code.",
+      "summary_en": "Cinetic v3 is a motion design skill for coding agents that generates 1080p60 cinematic launch films and product demos from text briefs, delivering both the video and editable source code. Users install it via the `npx skills add Leonxlnx/cinetic` command or specific CLI plugins for Codex and Claude Code, then prompt the agent to write scripts, animate artwork, and export final cuts using a local stack of Python 3.10+, FFmpeg, and Skia.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "e8a7d399fded",
+      "title": "sickn33/agentic-awesome-skills",
+      "summary": "sickn33/agentic-awesome-skills 是一个拥有 3,873+ 可复用技能的库，支持 Claude Code、Codex、Cursor 和 Gemini CLI 等 10+ 工具，每个 SKILL.md 文件为 AI 编码代理提供从 PR 审查到数据库迁移的可重复任务流程。AAS Core（V22.8.0）提供本地目录发现、代理自主选择和方案预览功能，并支持 CLI、MCP 和插件集成，当前版本中应用和恢复功能仍为实验性质。该项目采用 MIT（代码）和 CC BY 4.0（文档）许可证，由社区维护，不隶属于任何公司。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "tags": [
+        "GitHub开源",
+        "Agent Skills",
+        "Claude Code",
+        "工作流"
+      ],
+      "why_now": "",
+      "why_now_en": "3,800+ new reusable agent skills for Claude Code",
+      "summary_en": "",
+      "trend_signal": true,
+      "trend_topic": "工作流",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "affe04fa3a47",
+      "title": "fastrepl/anarlog",
+      "summary": "anarlog是一款开源的本地优先AI会议记录工具，作为Granola的替代品，它通过直接捕获设备音频而非向会议加入机器人来实现无感录音，并将笔记存储于本地SQLite数据库。该软件支持在Apple Silicon Mac上进行实时本地转录，在Windows和Linux（需AVX2指令集）上通过内置Whisper模型进行批量转录，用户也可连接Ollama等本地服务器实现完全私有的AI摘要与交互。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/fastrepl/anarlog",
+      "tags": [
+        "开源项目",
+        "本地化部署",
+        "会议纪要",
+        "隐私保护"
+      ],
+      "why_now": "",
+      "why_now_en": "Granola competitor launches open-source, local-first alternative.",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "5674acf050ad",
+      "title": "Is this a pigeon? (×300)",
+      "summary": "WingDex 是一个基于 LLM 的批量鸟类识别应用，通过读取照片 EXIF 中的时间戳和 GPS 坐标自动将数百张照片聚类为观鸟行程，并调用 OpenAI 的 gpt-4.1-mini（不确定时升级至 gpt-5-mini）结合地理位置信息生成结构化候选列表。该应用由作者利用 GitHub Spark 原型开发，随后迁移至 Cloudflare 平台，实现了 eBird 兼容的清单导入导出功能，解决了传统 Merlin 应用无法高效处理大批量照片识别的痛点，目前由作者承担单张约 0.003 美元的 API 成本供用户免费使用。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Lobsters",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "tags": [
+        "一人公司",
+        "独立开发",
+        "LLM应用",
+        "工作流"
+      ],
+      "why_now": "GitHub Spark退役，倒逼开发者转向独立编码与Cloudflare生态。",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": true,
+      "trend_topic": "工作流",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "0db5fdc0d099",
+      "title": "NVIDIA/physicsnemo",
+      "summary": "NVIDIA PhysicsNeMo 是一个基于 PyTorch 的开源物理机器学习框架，支持在常规网格、网格、点云和图等多种科学表示上进行模型构建与训练。该框架通过 ShardTensor 域并行技术实现单一样本在多个 GPU 上的扩展，并结合 DDP 或 FSDP2 进行大规模分布式训练，适用于从空气动力学、天气预报到半导体封装等复杂科学和工程场景。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "GitHub Trending",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "tags": [
+        "PhysicsNeMo",
+        "开源框架",
+        "PyTorch",
+        "NVIDIA",
+        "科学机器学习"
+      ],
+      "why_now": "",
+      "why_now_en": "NVIDIA open-sources PyTorch-native physics AI framework.",
+      "summary_en": "NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning that provides reusable components and end-to-end training recipes for domains including aerodynamics, weather forecasting, and healthcare. The toolkit supports scaling single high-resolution samples across GPUs via ShardTensor domain parallelism and integrates with complementary tools like PhysicsNeMo Curator for data ETL and the ALCHEMI Toolkit for atomistic simulation workflows.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "3eacb4655aba",
+      "title": "antirez/ds4",
+      "summary": "antirez 发布的 DwarfStar 本地推理引擎专为消费级硬件优化，重点支持在 Mac（Metal）、DGX Spark（CUDA）及 Strix Halo（ROCm）上运行 DeepSeek V4 Flash/PRO、GLM 5.2/5.3 等前沿开源模型。其核心能力在于支持多 GPU 集群及跨机 RDMA 张量并行，例如八块 L40S 显卡可聚合实现约 126 tokens/s 的生成速度，同时通过 SSD 流式技术使 128GB 内存设备也能流畅运行超大模型。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "GitHub Trending",
+      "url": "https://github.com/antirez/ds4",
+      "tags": [
+        "本地推理",
+        "DeepSeek",
+        "开源项目",
+        "antirez"
+      ],
+      "why_now": "",
+      "why_now_en": "antirez's new engine cuts DeepSeek V4 local inference barriers.",
+      "summary_en": "DwarfStar is a specialized local inference engine by antirez optimized to run DeepSeek V4 Flash/PRO, GLM 5.x, and Mistral 5 models on consumer hardware, supporting Apple Metal, NVIDIA CUDA, and ROCm architectures. It employs SSD streaming and aggressive quantization to execute large language models on machines ranging from 64 GB MacBooks to multi-GPU setups, such as an eight-L40S configuration that achieves 126 tokens/s aggregate generation across 16 concurrent sessions. Unlike general-purpose GGUF runners, the project maintains a self-contained codebase specifically tailored for these high-performing open-weight models on personal and workstation-class hardware.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "95cac6c1abff",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "华为盘古团队开源了针对昇腾950和Atlas A3优化的三大核心算子（Indexer、SFA、mHC），通过重写数据搬运逻辑和计算分配，在Atlas A3上实现了2.1至3.53倍的加速比，其中mHC算子相比三段式FP32方案加速达3.53倍。该优化解决了长序列训练中的数据搬运瓶颈，如将Indexer的数据搬运量从64TB降至约2TB，Cube利用率提升至96%，为DeepSeek-V4等主流大模型在国产芯片上的高效部署提供了现成解决方案。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=1&sn=a1ee34fea266470c783d2cbe838fe04c",
+      "tags": [
+        "华为",
+        "昇腾",
+        "开源",
+        "算子优化",
+        "大模型训练"
+      ],
+      "why_now": "盘古刚开源三大核心算子，让昇腾950和A3最高加速3.5倍，填补了国产大模型在新一代算力平台上的优化空白，窗口期仅限当前。",
+      "why_now_en": "openPangu open-sourced optimized operators with 3.5x speedups for Ascend chips.",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "704aed7112d6",
+      "title": "OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明",
+      "summary": "",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "AI热榜",
+      "url": "https://aihot.news/items/boi4fn05liwezqfdwpa68reup",
+      "tags": [
+        "OpenAI",
+        "数学证明",
+        "千禧年难题",
+        "形式化验证",
+        "Birch-Swinnerton-Dyer"
+      ],
+      "why_now": "12月初克雷所表态AI证明需严谨审查，OpenAI新证未同行评审。",
+      "why_now_en": "",
+      "summary_en": "OpenAI claims its internal AI model produced a solution to the weak form of the Birch and Swinnerton-Dyer conjecture, a $1 million Clay Millennium Prize problem unsolved for over 60 years, and released both Lean formalized and natural language proofs on GitHub. Neither version has undergone peer review, and the Clay Mathematics Institute emphasizes that rigorous human understanding and thorough scrutiny remain necessary for the proof to gain wide recognition.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "1502e7ab6d69",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "印度星座占卜应用下载量首次反超社交约会应用，前11个月累计下载量达1.9亿次，同比增长超100%，而约会应用下载量下滑15%至1.71亿次；其中AI驱动的新兴应用Astro99和Reva在第三季度贡献了该品类超50%的下载量增长，Astro99跻身月度活跃用户第四名，且与老牌头部应用Astrotalk、AstroSage等用户重叠率不超过11%，显示AI占卜正吸引增量用户而非仅分流存量用户。",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "tags": [
+        "AI行业应用",
+        "印度市场",
+        "星座应用",
+        "趋势分析"
+      ],
+      "why_now": "Astro99和Reva两款AI占星App单季贡献印度市场过半增量，AI占星刚成现象级增长。",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "6dfc99f3590c",
+      "title": "Show HN: Type any word, see its share of Hacker News titles since 2012",
+      "summary": "",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "Hacker News Show HN",
+      "url": "https://joaotome.com/data-stories/hacker-news-2026/",
+      "tags": [
+        "AI内容治理",
+        "社区数据",
+        "人机交互",
+        "Hacker News"
+      ],
+      "why_now": "HN三月新规封禁AI评论，独立开发者需警惕社区渠道收窄与内容合规风险。",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "2218827a1628",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "summary": "",
+      "score": 7,
+      "topic": "AI对行业的冲击",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "tags": [
+        "Anthropic",
+        "AI安全政策",
+        "预训练限制",
+        "行业争议"
+      ],
+      "why_now": "Anthropic即日起封禁Claude预训练研究，11月已现能力上限，开发者需抢跑锁定旧版工具。",
+      "why_now_en": "",
+      "summary_en": "Starting with its next Opus model, Anthropic will block external users from using Claude for large language model pretraining research—covering core areas like data, tokenizers, architectures, and scaling methods—while keeping its own internal models unrestricted. The company justifies this policy by citing the rapid acceleration of “compute multipliers” (algorithmic improvements that reduce training chip requirements), which AI models can now discover in hours rather than years, posing a risk of an unchecked model improvement loop. Despite criticism from industry figures like Elon Musk and Yann LeCun regarding competitive disadvantages and potential false positives, Anthropic’s stock price rose 12.78% to $155.07, with its market cap breaking the $2 trillion mark.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "e31198c1f048",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "",
+      "score": 7,
+      "topic": "AI投融资动态",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "tags": [
+        "a16z",
+        "Martin Casado",
+        "AI Agent",
+        "退出案例",
+        "AI应用"
+      ],
+      "why_now": "a16z合伙人公开测试AI代理，暴露当前模型在持久任务中上下文易崩的缺陷。",
+      "why_now_en": "Casado's public benchmark exposes persistent AI agent limits just as he rides a $10B exit wave.",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "40dbc6805744",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "summary": "",
+      "score": 7,
+      "topic": "AI 新技术/新模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "tags": [
+        "具身智能",
+        "人形机器人",
+        "递归自我改进",
+        "世界模型"
+      ],
+      "why_now": "优必选刚开放Thinker Cosmos开发者社区，独立开发者可低成本接入具身智能全链路。",
+      "why_now_en": "",
+      "summary_en": "UBTECH's Thinker-RSI framework integrates recursive self-improvement and world-model prediction into humanoid robot control, achieving a 15-20% improvement in task success rates across RoboDojo, RoboColiseum, and DexJoCo benchmarks. By combining a dual-loop self-evolution system with multimodal memory, the architecture reduces context token consumption by 90% and boosts physical navigation success rates from 6% to 44% on the Walker C1 robot. The unified S2-S1-S0 hierarchy further enables coordinated full-body manipulation, lowering average wrist positioning errors from 36.33 cm to 3.41 cm during dynamic movement tasks.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "452fe1df5748",
+      "title": "google/GNM",
+      "summary": "",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "GitHub Trending",
+      "url": "https://github.com/google/GNM",
+      "tags": [
+        "开源",
+        "3D生成",
+        "人体模型",
+        "Google",
+        "Apache 2.0"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Google open-sources the GNM (Generative aNthropometric Model) ecosystem under an Apache 2.0 license, introducing GNM Head as a high-fidelity parametric 3D statistical model that provides disentangled control over human head identity, expression, pose, and internal anatomy such as eyeballs, teeth, and tongue. The release includes GNM Prediction, a monocular inference suite that converts RGB images and video into 3D GNM Head meshes, and supports multi-framework backends including NumPy, JAX, PyTorch, and TensorFlow. Implementation requires Python 3.12+, with optional Mitsuba rendering capabilities that depend on LLVM for 3D mesh and avatar visualization across Linux, macOS, and Windows environments.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "8ca9c47a3828",
+      "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "summary": "",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+      "tags": [
+        "Claude",
+        "OpenAI",
+        "模型限制",
+        "开源模型"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "OpenAI claims to have proved the Birch–Swinnerton-Dyer BSD conjecture, one of the seven Clay Millennium Prize Problems, releasing an 896-page preprint and millions of lines of formalized proof code generated by an internal model. Anthropic is drawing industry backlash after announcing it will restrict Claude's use for large-scale LLM pretraining research starting with the next Opus model, while simultaneously slowing public capability gains to the level of Opus 5.5. ByteDance's Seedance 2.6 video generation model has opened its API, raising the minimum resolution to 720p, removing the 480p draft mode, and supporting 4K output with 10-bit color depth.",
+      "trend_signal": true,
+      "trend_topic": "claude",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "bed0abaca412",
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+      "summary": "Anthropic 宣布下一代 Opus 模型将禁止外部用户利用 Claude 进行涉及训练数据、模型架构、优化器及规模扩展的 AI 预训练研究，触发限制的请求将自动切换至旧版模型处理。该安全政策遭到图灵奖得主杨立昆、Hugging Face CEO Clem Delangue 及埃隆·马斯克等科技人士公开反对，部分开源开发者甚至提议在许可协议中增加禁止 Anthropic 使用其成果的条款。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "AI热榜",
+      "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI安全政策",
+        "行业动态"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Anthropic will ban external users from leveraging its next-generation Opus model for AI pre-training research, routing such requests to older versions while exempting internal studies. The policy, justified by safety concerns, sparked public backlash from tech figures including Yann LeCun, Elon Musk, and Tim Sweeney, as well as open-source developers proposing contractual safeguards against Anthropic using their outputs.",
+      "trend_signal": true,
+      "trend_topic": "claude",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "cc478f145964",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "summary": "赛力斯联合火山引擎研发的物理AI品牌AIROB发布消费级四足机器人Brio，该机器人继承了在问界4S店实战验证的工程能力，具备视觉Re-ID识别、轮足复合全地形自适应及端云协同实时推理功能。基于IDC数据显示的2026年上半年全球四足机器人出货量同比增长92.5%但消费端留存难的市场现状，Brio主打“自主智能”交互，通过动态空间感知与关系记忆解决传统设备无法融入日常生活的痛点，旨在实现从展厅到客厅的场景迁移。",
+      "score": 6,
+      "topic": "AI对行业的冲击",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "tags": [
+        "物理AI",
+        "四足机器人",
+        "赛力斯",
+        "工业落地",
+        "端云协同"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "On December 17, Seres’ physical AI brand AIROB launched the consumer-grade quadruped robot Brio, which applies the \"autonomous intelligence\" validated by their in-house R11 robots in AITO 4S dealerships, enabling the device to actively participate in daily life through multimodal interaction and relationship building. Brio utilizes a wheel-leg composite architecture with adaptive force control for all-terrain navigation, and employs visual Re-ID, voiceprints, and dual-path UWB/visual localization to track owners in crowds, while a cloud-edge collaborative system with Volcano Engine handles complex intent understanding and long-term memory. This release addresses retention challenges in the consumer robotics market, which saw global shipments of over 49,000 quadrupeds in H1 2026, by shifting focus from basic motion control to active, context-aware assistance and autonomous home management.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "df3f1c3407cb",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "summary": "紫东太初团队发布5.0版本多模态大模型，将感知能力从传统视听拓展至波、光、场及分子结构，并对齐国内50多家机器人及机械臂设备，实现通过自然语言操控科研仪器的空间理解与具身交互。该模型在空间理解等9个榜单中8项第一，10B以下开源模型下载量居首，并支撑千亿参数MoE模型在六大学科评测中拿下五项第一。应用方面，ScienceX平台接入3000多个科研工具形成干湿实验闭环，使高能物理伽马探测精度提升2.5倍、低温拉曼光谱采样密度提升10倍，并有望将通用流感疫苗研发周期从10年缩短至3年。",
+      "score": 5,
+      "topic": "AI 新技术 / 新模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "tags": [
+        "多模态大模型",
+        "AI4S",
+        "紫东太初"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Zidongtaichu 5.0-9B, a multimodal large model with over 9 billion parameters, pioneers AI for Science (AI4S) by integrating 3,000+ research tools and aligning with 50+ robotics companies to enable natural-language operation of physical laboratory instruments. The model achieves a 10x improvement in low-temperature Raman spectroscopy sampling density, a 2.5x enhancement in high-energy physics gamma detection precision, and projects a reduction of universal influenza vaccine development cycles from 10 to 3 years. Additionally, the 1,000-billion-parameter MoE variant secures top rankings in five out of six subject benchmarks and leads in eight of nine spatial understanding and embodied intelligence leaderboards for models under 10B parameters.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    }
+  ],
+  "directions": [
+    {
+      "name": "AgentSentry",
+      "name_en": "AgentSentry",
+      "description": "为开发者提供 AI 编码代理的自动保活、故障自愈与隔离运行的桌面管理工具。",
+      "description_en": "A desktop management tool that ensures 24/7 uptime, auto-recovery, and sandboxed execution for AI coding agents.",
+      "target_user": "独立开发者及重度 AI 编码工具（如 Claude Code）使用者",
+      "target_user_en": "Independent developers and heavy users of AI coding tools like Claude Code",
+      "core_features": [
+        "通过 GUI 配置 LaunchDaemon 实现系统重启后的自动恢复",
+        "集成 tmux 隔离会话并内置代理崩溃监控（Watchdog）",
+        "提供可视化的日志追踪与 API 密钥安全管理"
+      ],
+      "core_features_en": [
+        "GUI setup for LaunchDaemon to ensure auto-recovery after system reboots",
+        "Integrated tmux isolation with built-in agent crash monitoring (Watchdog)",
+        "Visual log tracking and secure API key management"
+      ],
+      "related_trends": [
+        "#AI_Agent_Infrastructure",
+        "#MacOS_Automation",
+        "#Developer_Tools"
+      ],
+      "related_trends_en": [
+        "#AI_Agent_Infrastructure",
+        "#MacOS_Automation",
+        "#Developer_Tools"
+      ],
+      "why_now": "DEV Community 上关于“保持 AI 代理 7x24 运行”的高热度文章（RSS 评分 8/10）详细拆解了 `pmset` 防休眠、`tmux` 隔离及自定义 Watchdog 脚本的复杂技术栈。社区数据显示大量开发者正在寻找现成的“交钥匙”方案，以摆脱手动编写系统级守护脚本的门槛，这为单一工具产品的出现创造了需求真空。",
+      "why_now_en": "A highly rated article (8/10) on DEV Community regarding 'keeping AI agents running 24/7' details the complex stack of using `pmset` for sleep prevention, `tmux` for isolation, and custom watchdog scripts. Community data indicates that many developers are actively looking for off-the-shelf 'turnkey' solutions to bypass the barrier of manually writing system-level daemon scripts, creating a demand vacuum for a singular product.",
+      "monetization": "Freemium 订阅模式，基础保活功能免费，高级日志分析与多代理并发隔离功能按月订阅。",
+      "monetization_en": "Freemium subscription: basic uptime features free, advanced log analytics and multi-agent concurrent isolation paid via monthly subscription.",
+      "difficulty": "medium",
+      "estimated_mvp_days": 15,
+      "source_article": "Keep an AI coding agent running 24/7 on a Mac (and back after a reboot)",
+      "source_article_url": "https://dev.to/macinx/keep-an-ai-coding-agent-running-247-on-a-mac-and-back-after-a-reboot-5ag4",
+      "source_article_score": 8,
+      "source_article_source": "DEV Community"
+    }
+  ]
+}
