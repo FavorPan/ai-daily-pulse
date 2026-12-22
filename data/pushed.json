@@ -1,214 +1,334 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/macinx/keep-an-ai-coding-agent-running-247-on-a-mac-and-back-after-a-reboot-5ag4",
-      "pushed_at": "2026-12-21",
-      "title": "Keep an AI coding agent running 24/7 on a Mac (and back after a reboot)",
+      "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-22",
+      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "score": 9
+    },
+    {
+      "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-22",
+      "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "score": 9
+    },
+    {
+      "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-22",
+      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+      "score": 9
+    },
+    {
+      "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-22",
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "score": 9
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "pushed_at": "2026-12-22",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "score": 9
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pushed_at": "2026-12-22",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "score": 8
     },
     {
-      "url": "https://dev.to/katsudo/your-ai-didnt-get-dumber-your-chat-got-too-long-53p3",
-      "pushed_at": "2026-12-21",
-      "title": "Your AI Didn't Get Dumber. Your Chat Got Too Long.",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "pushed_at": "2026-12-22",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
       "score": 8
-    },
-    {
-      "url": "https://github.com/mattpocock/skills",
-      "pushed_at": "2026-12-21",
-      "title": "mattpocock/skills",
-      "score": 8
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=3&sn=f81a97325850b3d2705190cef1db7eec",
-      "pushed_at": "2026-12-21",
-      "title": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1%跨到70%",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/lightpagetools/i-asked-an-agent-to-share-an-html-page-where-did-7-days-come-from-3oa4",
-      "pushed_at": "2026-12-21",
-      "title": "I asked an agent to share an HTML page. Where did “7 days” come from?",
-      "score": 7
     },
     {
       "url": "https://github.com/Leonxlnx/cinetic",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "title": "Leonxlnx/cinetic",
+      "score": 8
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "pushed_at": "2026-12-22",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "score": 8
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "pushed_at": "2026-12-22",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "score": 8
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "pushed_at": "2026-12-22",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "score": 8
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "pushed_at": "2026-12-22",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "score": 8
+    },
+    {
+      "url": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-22",
+      "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+      "score": 8
+    },
+    {
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "pushed_at": "2026-12-22",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/lordamdal/davinci3d",
+      "pushed_at": "2026-12-22",
+      "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "score": 8
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "pushed_at": "2026-12-22",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "score": 8
+    },
+    {
+      "url": "https://sspai.com/post/121210",
+      "pushed_at": "2026-12-22",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "score": 8
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "pushed_at": "2026-12-22",
+      "title": "Quoting Artificial Analysis",
       "score": 7
     },
     {
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "pushed_at": "2026-12-21",
-      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://dev.to/saramkim/how-to-follow-a-reader-word-by-word-in-the-browser-without-transcribing-speech-53k5",
+      "pushed_at": "2026-12-22",
+      "title": "How to follow a reader word by word in the browser without transcribing speech",
       "score": 7
     },
     {
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "pushed_at": "2026-12-21",
-      "title": "NVIDIA/physicsnemo",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/antirez/ds4",
-      "pushed_at": "2026-12-21",
-      "title": "antirez/ds4",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/fastrepl/anarlog",
-      "pushed_at": "2026-12-21",
-      "title": "fastrepl/anarlog",
-      "score": 7
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=1&sn=a1ee34fea266470c783d2cbe838fe04c",
-      "pushed_at": "2026-12-21",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "score": 7
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "pushed_at": "2026-12-21",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "score": 7
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "pushed_at": "2026-12-21",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "score": 7
-    },
-    {
-      "url": "https://johnlian.net/posts/wingdex/",
-      "pushed_at": "2026-12-21",
-      "title": "Is this a pigeon? (×300)",
-      "score": 7
-    },
-    {
-      "url": "https://joaotome.com/data-stories/hacker-news-2026/",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Type any word, see its share of Hacker News titles since 2012",
-      "score": 7
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/518022.html",
-      "pushed_at": "2026-12-21",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "score": 7
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/518018.html",
-      "pushed_at": "2026-12-21",
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "score": 7
-    },
-    {
-      "url": "https://aihot.news/items/boi4fn05liwezqfdwpa68reup",
-      "pushed_at": "2026-12-21",
-      "title": "OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明",
-      "score": 7
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/518015.html",
-      "pushed_at": "2026-12-21",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "pushed_at": "2026-12-22",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
       "score": 7
     },
     {
       "url": "https://github.com/google/GNM",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "title": "google/GNM",
+      "score": 7
+    },
+    {
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "pushed_at": "2026-12-22",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "score": 7
+    },
+    {
+      "url": "https://www.practicalecommerce.com/shopper-location-clouds-seo-ai-answers",
+      "pushed_at": "2026-12-22",
+      "title": "Shopper Location Clouds SEO, AI Answers",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "pushed_at": "2026-12-22",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "pushed_at": "2026-12-22",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "pushed_at": "2026-12-22",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "score": 7
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "pushed_at": "2026-12-22",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/altrace-dev-role/rashomon",
+      "pushed_at": "2026-12-22",
+      "title": "Show HN: Rashomon – Autosteer for Claude Code",
+      "score": 7
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "pushed_at": "2026-12-22",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "score": 7
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "pushed_at": "2026-12-22",
+      "title": "Machines I Built in My Sleep",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-21",
-      "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "url": "https://dev.to/kartikey_attri/playing-my-macs-audio-on-a-phone-what-i-learned-building-a-local-audio-relay-4835",
+      "pushed_at": "2026-12-22",
+      "title": "Playing my Mac's audio on a phone: what I learned building a local audio relay",
       "score": 6
-    },
-    {
-      "url": "https://github.com/nakasyou/skydive-niri-and-not-niri",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Making OpenAI's Skydive Work on Linux",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/simoneamico-ux-dev/allowance",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/jpoehnelt/isitsafeguarded",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Scan Your Website to Declaude",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/tchekov/bonsai-mac",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
-      "score": 6
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/518025.html",
-      "pushed_at": "2026-12-21",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "score": 6
-    },
-    {
-      "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
-      "pushed_at": "2026-12-21",
-      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/lyric_li_3ece3678d9e199cb/why-faces-drift-in-the-to-me-my-x-men-ai-trend-and-how-to-keep-identity-consistent-across-shots-20d",
-      "pushed_at": "2026-12-21",
-      "title": "Why Faces Drift in the To Me My X-Men AI Trend (and How to Keep Identity Consistent Across Shots)",
-      "score": 5
-    },
-    {
-      "url": "https://dev.to/hwpgsd503817/2026-poll-api-wallet-recharge-status-after-checkout-and-safe-tenant-key-decisions-450e",
-      "pushed_at": "2026-12-21",
-      "title": "2026 Poll API Wallet Recharge Status After Checkout (and Safe Tenant Key Decisions)",
-      "score": 5
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=2&sn=c13f2cb81e9ab85dc98e41501a6c493b",
-      "pushed_at": "2026-12-21",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "score": 5
-    },
-    {
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "pushed_at": "2026-12-21",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "score": 5
-    },
-    {
-      "url": "https://github.com/jdechko/gwms",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: Garmin Wireless Music Sync (a.k.a. 'MinAmp)",
-      "score": 5
-    },
-    {
-      "url": "https://abixb.github.io/hindsight/",
-      "pushed_at": "2026-12-21",
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "score": 5
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "pushed_at": "2026-12-21",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "score": 5
     },
     {
       "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-22",
       "title": "HiveForensics-AI/knolo-core",
-      "score": 4
+      "score": 6
+    },
+    {
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "pushed_at": "2026-12-22",
+      "title": "debpalash/VoiceStudio",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/openhackai/OpenHack",
+      "pushed_at": "2026-12-22",
+      "title": "openhackai/OpenHack",
+      "score": 6
+    },
+    {
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "pushed_at": "2026-12-22",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "score": 6
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "pushed_at": "2026-12-22",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "score": 6
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "pushed_at": "2026-12-22",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "pushed_at": "2026-12-22",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "pushed_at": "2026-12-22",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "pushed_at": "2026-12-22",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "score": 6
+    },
+    {
+      "url": "https://openai.com/index/voyager/",
+      "pushed_at": "2026-12-22",
+      "title": "OpenAI Voyager",
+      "score": 6
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "pushed_at": "2026-12-22",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
+      "pushed_at": "2026-12-22",
+      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/kaitoi-labs/taper",
+      "pushed_at": "2026-12-22",
+      "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "pushed_at": "2026-12-22",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518311.html",
+      "pushed_at": "2026-12-22",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "score": 6
+    },
+    {
+      "url": "https://sspai.com/post/121178",
+      "pushed_at": "2026-12-22",
+      "title": "派评 | 近期值得关注的 App",
+      "score": 6
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "pushed_at": "2026-12-22",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "score": 5
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "pushed_at": "2026-12-22",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "score": 5
+    },
+    {
+      "url": "https://commontraces.org/",
+      "pushed_at": "2026-12-22",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 5
+    },
+    {
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "pushed_at": "2026-12-22",
+      "title": "Google Antigravity on Android and iOS",
+      "score": 5
+    },
+    {
+      "url": "https://pi.dev/roam",
+      "pushed_at": "2026-12-22",
+      "title": "Pi Roam",
+      "score": 5
+    },
+    {
+      "url": "https://github.com/Samyrrrrrr990/openleads",
+      "pushed_at": "2026-12-22",
+      "title": "Show HN: OpenLeads the new open-source Apollo alternative, no API keys",
+      "score": 5
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "pushed_at": "2026-12-22",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "score": 5
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "pushed_at": "2026-12-22",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "score": 5
     }
   ]
 }
