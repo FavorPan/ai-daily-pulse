@@ -1,286 +1,262 @@
 {
   "pushed": [
     {
-      "url": "https://dev.to/manhminno/your-auth-check-is-in-the-code-it-still-lets-everyone-in-six-ways-an-api-route-fails-open-15ie",
-      "pushed_at": "2026-12-24",
-      "title": "Your auth check is in the code. It still lets everyone in: six ways an API route fails open",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "pushed_at": "2026-12-25",
+      "title": "Claude Code之父自曝已告别命令行",
+      "score": 9
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "pushed_at": "2026-12-25",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "score": 9
+    },
+    {
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "pushed_at": "2026-12-25",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "score": 8
     },
     {
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "pushed_at": "2026-12-24",
-      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://dev.to/nohosa/physical-world-risk-oracles-for-ai-agents-remote-mcp-servers-for-climate-eudr-earthquakes-52l3",
+      "pushed_at": "2026-12-25",
+      "title": "Physical-World Risk Oracles for AI Agents: Remote MCP Servers for Climate, EUDR & Earthquakes",
       "score": 8
     },
     {
       "url": "https://github.com/NVIDIA/NOCA",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "NVIDIA/NOCA",
       "score": 8
     },
     {
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "pushed_at": "2026-12-24",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "pushed_at": "2026-12-25",
+      "title": "deepseek-ai/3FS",
       "score": 8
     },
     {
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "pushed_at": "2026-12-24",
-      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://www.practicalecommerce.com/writing-product-descriptions-at-scale",
+      "pushed_at": "2026-12-25",
+      "title": "Writing Product Descriptions at Scale",
       "score": 8
     },
     {
-      "url": "https://github.com/marciocadev/trama",
-      "pushed_at": "2026-12-24",
-      "title": "Show HN: Trama – A desktop app to review Claude Code plans as a graph",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
+      "pushed_at": "2026-12-25",
+      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum",
-      "pushed_at": "2026-12-24",
-      "title": "https://x.com/arena/status/2135240297693266172",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "pushed_at": "2026-12-25",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
       "score": 8
     },
     {
-      "url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
-      "pushed_at": "2026-12-24",
-      "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/k5vyqv5h4781g7erglx8hql5y",
-      "pushed_at": "2026-12-24",
-      "title": "Kimi K3.2 Flash (Max) 登顶 Code Arena: WebDev 开源权重榜，总榜第 5",
-      "score": 8
-    },
-    {
-      "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
-      "pushed_at": "2026-12-24",
-      "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/wildbots/someone-pointed-an-ai-hacking-tool-at-a-company-and-let-a-url-scanner-do-the-logins-2d00",
-      "pushed_at": "2026-12-24",
-      "title": "Someone pointed an AI hacking tool at a company and let a URL scanner do the logins",
+      "url": "https://dev.to/frankchu/things-got-mcp-right-by-refusing-to-read-1cbg",
+      "pushed_at": "2026-12-25",
+      "title": "Things got MCP right by refusing to read",
       "score": 7
     },
     {
-      "url": "https://github.com/google/GNM",
-      "pushed_at": "2026-12-24",
-      "title": "google/GNM",
+      "url": "https://latent.space/p/greptile/",
+      "pushed_at": "2026-12-25",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "score": 7
     },
     {
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "pushed_at": "2026-12-24",
-      "title": "HKUDS/Vibe-Trading",
+      "url": "https://dev.to/jay_songletter/how-i-built-a-custom-christmas-song-pipeline-for-songletter-2em1",
+      "pushed_at": "2026-12-25",
+      "title": "How I built a custom Christmas song pipeline for SongLetter",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/yibai2175/auditing-private-staging-remote-mcp-servers-offline-top-4-fixes-from-52-servers-44jb",
+      "pushed_at": "2026-12-25",
+      "title": "Auditing Private & Staging Remote MCP Servers Offline (Top 4 Fixes From 52 Servers)",
       "score": 7
     },
     {
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "Jakubantalik/transitions.dev",
       "score": 7
     },
     {
       "url": "https://github.com/earendil-works/pi",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "earendil-works/pi",
       "score": 7
     },
     {
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "pushed_at": "2026-12-24",
-      "title": "Leonxlnx/cinetic",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
+      "pushed_at": "2026-12-25",
+      "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
       "score": 7
     },
     {
-      "url": "https://hectorrguez.github.io/libredub/",
-      "pushed_at": "2026-12-24",
-      "title": "Show HN: Open-source video dubbing and lip-sync",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "pushed_at": "2026-12-25",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
       "score": 7
     },
     {
-      "url": "https://www.qbitai.com/2026/12/518985.html",
-      "pushed_at": "2026-12-24",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://sspai.com/post/121513",
+      "pushed_at": "2026-12-25",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
       "score": 7
     },
     {
-      "url": "https://www.qbitai.com/2026/12/518946.html",
-      "pushed_at": "2026-12-24",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://transcriptgenerator.app/",
+      "pushed_at": "2026-12-25",
+      "title": "Show HN: Transcript Generator – Zero-storage audio/video and URL to text",
       "score": 7
     },
     {
-      "url": "https://aihot.news/items/dzwow1qz8ndym8spncyee3lek",
-      "pushed_at": "2026-12-24",
-      "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+      "url": "https://github.com/Callix-Tools/callix",
+      "pushed_at": "2026-12-25",
+      "title": "Show HN: Callix – a polyglot code graph built in Rust",
       "score": 7
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "pushed_at": "2026-12-24",
-      "title": "Quoting Boris Cherny",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/stephen487/im-building-a-daw-with-its-own-ai-band-heres-what-10-days-taught-me-3lc3",
-      "pushed_at": "2026-12-24",
-      "title": "I'm building a DAW with its own AI band. Here's what 10 days taught me",
-      "score": 6
-    },
-    {
-      "url": "https://latent.space/p/openai-agentic-modes/",
-      "pushed_at": "2026-12-24",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/deepseek-ai/3FS",
-      "pushed_at": "2026-12-24",
-      "title": "deepseek-ai/3FS",
-      "score": 6
     },
     {
       "url": "https://github.com/google/skills",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "google/skills",
       "score": 6
     },
     {
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "pushed_at": "2026-12-25",
+      "title": "sickn33/agentic-awesome-skills",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "pushed_at": "2026-12-25",
+      "title": "HKUDS/Vibe-Trading",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "pushed_at": "2026-12-25",
+      "title": "Leonxlnx/cinetic",
+      "score": 6
+    },
+    {
       "url": "https://github.com/fastrepl/anarlog",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "fastrepl/anarlog",
       "score": 6
     },
     {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=2&sn=6fb6979f25c9d8e3da7312224ab477e9",
+      "pushed_at": "2026-12-25",
+      "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
+      "score": 6
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=2&sn=112741b187ed3193b9fc2792a96a33ad",
+      "pushed_at": "2026-12-25",
+      "title": "接盘你的年终汇报！WPS养出的这个AI“狠角色”，替打工人扛下所有",
+      "score": 6
+    },
+    {
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "pushed_at": "2026-12-25",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "pushed_at": "2026-12-25",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "pushed_at": "2026-12-25",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "score": 6
+    },
+    {
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "pushed_at": "2026-12-25",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "pushed_at": "2026-12-25",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "score": 6
+    },
+    {
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "pushed_at": "2026-12-25",
+      "title": "Anacron was backdoored, what now",
+      "score": 6
+    },
+    {
+      "url": "https://dev.to/alifar/googles-mueller-suggests-a-single-prompt-value-check-for-affiliate-pages-2g1c",
+      "pushed_at": "2026-12-25",
+      "title": "Google’s Mueller Suggests a Single-Prompt Value Check for Affiliate Pages",
+      "score": 5
+    },
+    {
       "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-25",
       "title": "hacksider/Deep-Live-Cam",
-      "score": 6
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "pushed_at": "2026-12-24",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "score": 6
-    },
-    {
-      "url": "https://trends.vc/ai-betting-tools-trillion-dollar-bets-stolen-wallets-rigged-thermometers/",
-      "pushed_at": "2026-12-24",
-      "title": "AI Betting Tools: Trillion-Dollar Bets, Stolen Wallets, Rigged Thermometers",
-      "score": 6
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751151&idx=3&sn=a19e07f1d26274546478759a72bb606c",
-      "pushed_at": "2026-12-24",
-      "title": "「超球面×特征函数」做通用图像鉴伪！哈工大等用统一模型检测图像伪造",
-      "score": 6
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
-      "pushed_at": "2026-12-24",
-      "title": "黄仁勋复出后首次访谈回应一切",
-      "score": 6
-    },
-    {
-      "url": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-24",
-      "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/memrohq/memro",
-      "pushed_at": "2026-12-24",
-      "title": "Show HN: Memro – Stop Claude Code and Codex overwriting each others work",
-      "score": 6
-    },
-    {
-      "url": "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr",
-      "pushed_at": "2026-12-24",
-      "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
-      "score": 6
-    },
-    {
-      "url": "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
-      "pushed_at": "2026-12-24",
-      "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
-      "score": 6
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "pushed_at": "2026-12-24",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
       "score": 5
     },
     {
-      "url": "https://dev.to/jeff_feldman_7ab3898/the-quiet-days-before-2027-12-mission-control-and-spaces-tricks-for-mac-developers-rectangle-3fh",
-      "pushed_at": "2026-12-24",
-      "title": "The Quiet Days Before 2027: 12 Mission Control and Spaces Tricks for Mac Developers (Rectangle, Loop, AltTab)",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "pushed_at": "2026-12-25",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "score": 5
     },
     {
-      "url": "https://dev.to/eliusn_cedarmorley/verify-a-cloud-backup-before-you-need-it-a-sha-256-manifest-tool-in-python-if3",
-      "pushed_at": "2026-12-24",
-      "title": "Verify a Cloud Backup Before You Need It: A SHA-256 Manifest Tool in Python",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "pushed_at": "2026-12-25",
+      "title": "Why tech made us feel insane this year",
       "score": 5
     },
     {
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "pushed_at": "2026-12-24",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "pushed_at": "2026-12-25",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "pushed_at": "2026-12-24",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751953&idx=1&sn=24c684bd0a37eaf06ac70ffc8095c230",
+      "pushed_at": "2026-12-25",
+      "title": "换帅仅16天！字节大模型原一号位被曝离职",
       "score": 5
     },
     {
-      "url": "https://github.com/Dayyoung/snshero-ep3/",
-      "pushed_at": "2026-12-24",
-      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=3&sn=6c222f47d0f583e1b201a801ab74240c",
+      "pushed_at": "2026-12-25",
+      "title": "人像视频也能“先拍再打光”：逐帧调光+图文指令+跨视频迁移，vivo一个框架搞定了｜NeurIPS'26",
       "score": 5
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "pushed_at": "2026-12-24",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "pushed_at": "2026-12-25",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
       "score": 5
     },
     {
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "pushed_at": "2026-12-24",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://github.com/JayadityaVetsa/PatchProof",
+      "pushed_at": "2026-12-25",
+      "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
       "score": 5
     },
     {
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "pushed_at": "2026-12-24",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
-      "pushed_at": "2026-12-24",
-      "title": "Claude Code Projects 支持项目间互相发消息",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/ii22ay3olud8e8nn4uq883162",
-      "pushed_at": "2026-12-24",
-      "title": "Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作",
-      "score": 5
-    },
-    {
-      "url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
-      "pushed_at": "2026-12-24",
-      "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
-      "score": 5
+      "url": "https://github.com/google/GNM",
+      "pushed_at": "2026-12-25",
+      "title": "google/GNM",
+      "score": 4
     }
   ]
 }
