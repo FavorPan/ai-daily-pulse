@@ -1,262 +1,190 @@
 {
   "pushed": [
     {
-      "url": "https://www.qbitai.com/2026/12/519147.html",
-      "pushed_at": "2026-12-25",
-      "title": "Claude Code之父自曝已告别命令行",
-      "score": 9
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "pushed_at": "2026-12-25",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "score": 9
-    },
-    {
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "pushed_at": "2026-12-25",
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://dev.to/eth_shihao_26864ff19b7b61/modeling-llm-agent-retry-multipliers-prompt-caching-and-gpu-break-even-tco-in-javascript-5fd5",
+      "pushed_at": "2026-12-26",
+      "title": "Modeling LLM Agent Retry Multipliers, Prompt Caching, and GPU Break-Even TCO in JavaScript",
       "score": 8
     },
     {
-      "url": "https://dev.to/nohosa/physical-world-risk-oracles-for-ai-agents-remote-mcp-servers-for-climate-eudr-earthquakes-52l3",
-      "pushed_at": "2026-12-25",
-      "title": "Physical-World Risk Oracles for AI Agents: Remote MCP Servers for Climate, EUDR & Earthquakes",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "pushed_at": "2026-12-26",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 8
+    },
+    {
+      "url": "https://github.com/google-gemini/demolab",
+      "pushed_at": "2026-12-26",
+      "title": "google-gemini/demolab",
       "score": 8
     },
     {
       "url": "https://github.com/NVIDIA/NOCA",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "title": "NVIDIA/NOCA",
       "score": 8
     },
     {
-      "url": "https://github.com/deepseek-ai/3FS",
-      "pushed_at": "2026-12-25",
-      "title": "deepseek-ai/3FS",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=3&sn=91498290e5223ceee0130e0f6478dcb2",
+      "pushed_at": "2026-12-26",
+      "title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
       "score": 8
     },
     {
-      "url": "https://www.practicalecommerce.com/writing-product-descriptions-at-scale",
-      "pushed_at": "2026-12-25",
-      "title": "Writing Product Descriptions at Scale",
+      "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+      "pushed_at": "2026-12-26",
+      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
       "score": 8
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
-      "pushed_at": "2026-12-25",
-      "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
-      "score": 8
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519077.html",
-      "pushed_at": "2026-12-25",
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/frankchu/things-got-mcp-right-by-refusing-to-read-1cbg",
-      "pushed_at": "2026-12-25",
-      "title": "Things got MCP right by refusing to read",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "pushed_at": "2026-12-26",
+      "title": "kalil0321/reverse-api-engineer",
       "score": 7
     },
     {
-      "url": "https://latent.space/p/greptile/",
-      "pushed_at": "2026-12-25",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://dev.to/angetenar/the-kill-switch-drill-five-minutes-that-decide-your-agent-email-incident-57c4",
+      "pushed_at": "2026-12-26",
+      "title": "The Kill Switch Drill: Five Minutes That Decide Your Agent Email Incident",
       "score": 7
     },
     {
-      "url": "https://dev.to/jay_songletter/how-i-built-a-custom-christmas-song-pipeline-for-songletter-2em1",
-      "pushed_at": "2026-12-25",
-      "title": "How I built a custom Christmas song pipeline for SongLetter",
+      "url": "https://github.com/alibaba/open-code-review",
+      "pushed_at": "2026-12-26",
+      "title": "alibaba/open-code-review",
       "score": 7
     },
     {
-      "url": "https://dev.to/yibai2175/auditing-private-staging-remote-mcp-servers-offline-top-4-fixes-from-52-servers-44jb",
-      "pushed_at": "2026-12-25",
-      "title": "Auditing Private & Staging Remote MCP Servers Offline (Top 4 Fixes From 52 Servers)",
+      "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-26",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
       "score": 7
     },
     {
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "pushed_at": "2026-12-25",
-      "title": "Jakubantalik/transitions.dev",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "pushed_at": "2026-12-26",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
       "score": 7
+    },
+    {
+      "url": "https://dev.to/lechakrawarthy/my-audio-file-looked-like-an-api-key-day-2-of-building-shipping-5dff",
+      "pushed_at": "2026-12-26",
+      "title": "My audio file looked like an API key. Day 2 of building [ship]ping",
+      "score": 6
     },
     {
       "url": "https://github.com/earendil-works/pi",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "title": "earendil-works/pi",
-      "score": 7
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
-      "pushed_at": "2026-12-25",
-      "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
-      "score": 7
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519214.html",
-      "pushed_at": "2026-12-25",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "score": 7
-    },
-    {
-      "url": "https://sspai.com/post/121513",
-      "pushed_at": "2026-12-25",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "score": 7
-    },
-    {
-      "url": "https://transcriptgenerator.app/",
-      "pushed_at": "2026-12-25",
-      "title": "Show HN: Transcript Generator – Zero-storage audio/video and URL to text",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/Callix-Tools/callix",
-      "pushed_at": "2026-12-25",
-      "title": "Show HN: Callix – a polyglot code graph built in Rust",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/google/skills",
-      "pushed_at": "2026-12-25",
-      "title": "google/skills",
       "score": 6
     },
     {
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "pushed_at": "2026-12-25",
-      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/stablyai/orca",
+      "pushed_at": "2026-12-26",
+      "title": "stablyai/orca",
       "score": 6
-    },
-    {
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "pushed_at": "2026-12-25",
-      "title": "HKUDS/Vibe-Trading",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "pushed_at": "2026-12-25",
-      "title": "Leonxlnx/cinetic",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/fastrepl/anarlog",
-      "pushed_at": "2026-12-25",
-      "title": "fastrepl/anarlog",
-      "score": 6
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=2&sn=6fb6979f25c9d8e3da7312224ab477e9",
-      "pushed_at": "2026-12-25",
-      "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
-      "score": 6
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=2&sn=112741b187ed3193b9fc2792a96a33ad",
-      "pushed_at": "2026-12-25",
-      "title": "接盘你的年终汇报！WPS养出的这个AI“狠角色”，替打工人扛下所有",
-      "score": 6
-    },
-    {
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "pushed_at": "2026-12-25",
-      "title": "Judge bans Meta glasses in the Netherlands",
-      "score": 6
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "pushed_at": "2026-12-25",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "score": 6
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519293.html",
-      "pushed_at": "2026-12-25",
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "score": 6
-    },
-    {
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "pushed_at": "2026-12-25",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "score": 6
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "pushed_at": "2026-12-25",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "score": 6
-    },
-    {
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "pushed_at": "2026-12-25",
-      "title": "Anacron was backdoored, what now",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/alifar/googles-mueller-suggests-a-single-prompt-value-check-for-affiliate-pages-2g1c",
-      "pushed_at": "2026-12-25",
-      "title": "Google’s Mueller Suggests a Single-Prompt Value Check for Affiliate Pages",
-      "score": 5
     },
     {
       "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-26",
       "title": "hacksider/Deep-Live-Cam",
+      "score": 6
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=1&sn=217b1e5ad015fad2e8c6a7208e1bd2e3",
+      "pushed_at": "2026-12-26",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "score": 6
+    },
+    {
+      "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-26",
+      "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "score": 6
+    },
+    {
+      "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+      "pushed_at": "2026-12-26",
+      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+      "score": 6
+    },
+    {
+      "url": "https://aicrewroom.com",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
+      "score": 6
+    },
+    {
+      "url": "https://headbop-maker.net/",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: Headbop Maker – Animate any drawing or photo into a beat-synced video",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/google/skills",
+      "pushed_at": "2026-12-26",
+      "title": "google/skills",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pushed_at": "2026-12-25",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://github.com/f/prompts.chat",
+      "pushed_at": "2026-12-26",
+      "title": "f/prompts.chat",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "pushed_at": "2026-12-25",
-      "title": "Why tech made us feel insane this year",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "pushed_at": "2026-12-26",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "score": 5
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "pushed_at": "2026-12-25",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pushed_at": "2026-12-26",
+      "title": "2026 was the year AI pace-quitting became a thing",
       "score": 5
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751953&idx=1&sn=24c684bd0a37eaf06ac70ffc8095c230",
-      "pushed_at": "2026-12-25",
-      "title": "换帅仅16天！字节大模型原一号位被曝离职",
+      "url": "https://docs.inference.coop/",
+      "pushed_at": "2026-12-26",
+      "title": "Inference Cooperative",
       "score": 5
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=3&sn=6c222f47d0f583e1b201a801ab74240c",
-      "pushed_at": "2026-12-25",
-      "title": "人像视频也能“先拍再打光”：逐帧调光+图文指令+跨视频迁移，vivo一个框架搞定了｜NeurIPS'26",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "pushed_at": "2026-12-26",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "score": 5
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519232.html",
-      "pushed_at": "2026-12-25",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-26",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
       "score": 5
     },
     {
-      "url": "https://github.com/JayadityaVetsa/PatchProof",
-      "pushed_at": "2026-12-25",
-      "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
+      "url": "https://filingpulse.neuramance.com/",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: FilingPulse – Brier-calibrated SEC 8-K/FINRA MCP server in Rust",
       "score": 5
     },
     {
-      "url": "https://github.com/google/GNM",
-      "pushed_at": "2026-12-25",
-      "title": "google/GNM",
-      "score": 4
+      "url": "https://rickshawbench.com/",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: Which AI builds the best 3D models?",
+      "score": 5
+    },
+    {
+      "url": "https://github.com/blaneart/chatporteur",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+      "score": 5
+    },
+    {
+      "url": "https://shipquest.app/",
+      "pushed_at": "2026-12-26",
+      "title": "Show HN: ShipQuest – Find problems people are willing to pay to solve",
+      "score": 5
     }
   ]
 }
