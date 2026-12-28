@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-28",
+  "highlights": [
+    "2026年自托管DeepSeek或Llama与商用API的盈亏平衡计算受Prefix Prompt Caching（折扣75%-90%）和GPU可持续利用率（约45%）影响巨大，例如1x H100节点月租$2,183可承载约220M tok…",
+    "OpenAI研究工程师翁家翌证实，在禁用神经网络与梯度下降的前提下，由GPT-6.3 Astra生成的仅237行纯代码通过Fisher向量与岭回归在ImageNet上取得66.0%的Top-1准确率，正式击败经典模型AlexNet（56.5…",
+    "Agent Reach是一款免费开源的CLI工具，能让本地AI Agent直接读取并搜索Twitter、Reddit、YouTube、GitHub、Bilibili和小红书等14个渠道的内容，核心优势是无需API费用且登录态仅保留在本机。安…"
+  ],
+  "items": [
+    {
+      "id": "682dff7b1fa4",
+      "title": "Self-Hosting DeepSeek & Llama on H100 vs Cloud APIs in 2026: The Real Breakeven Math",
+      "summary": "2026年自托管DeepSeek或Llama与商用API的盈亏平衡计算受Prefix Prompt Caching（折扣75%-90%）和GPU可持续利用率（约45%）影响巨大，例如1x H100节点月租$2,183可承载约220M tokens/day流量。对于日均5,000请求的早期AI Agent场景，使用DeepSeek V4 Flash的商用API月成本仅$32.29，远低于自托管1x L40S的$840，API方案每月节省$807.71。\n\n**Break-Even Math:**\n- **Cache Savings:** GPT-5 cached input is $0.125/1M, reducing bills by ~17%.\n- **GPU Utilization:** 45% load factor on 1x H100 allows ~220M tokens/day capacity.\n- **Hybrid Routing:** 80/20 hybrid model routing often beats dedicated GPUs for middle traffic bands.",
+      "score": 9,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/stackpulselabs/self-hosting-deepseek-llama-on-h100-vs-cloud-apis-in-2026-the-real-breakeven-math-23cl",
+      "tags": [
+        "H100",
+        "vLLM",
+        "成本分析",
+        "DeepSeek",
+        "Llama",
+        "Self-Hosting"
+      ],
+      "why_now": "2026年Prefix Prompt Caching降价75%以上，彻底改写了自托管与云API的盈亏平衡计算。",
+      "why_now_en": "",
+      "summary_en": "Commercial LLM API pricing now undercuts self-hosting on dedicated H100 clusters for traffic up to 50,000 requests daily, as 75–90% prompt-caching discounts and an effective 45% GPU utilization rate delay the break-even point far longer than standard estimates. For workloads exceeding 50,000 requests per day, self-hosting on an 8× H100 node at $13,200 per month becomes cost-effective for running full 671B FP8 DeepSeek or Llama models, whereas smaller tiers like a single L40S at $840 per month remain inferior to APIs such as DeepSeek V4 Flash ($0.14 per 1M input tokens) until volumes surpass 130,000 requests daily.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "a166e6d943b9",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "summary": "OpenAI研究工程师翁家翌证实，在禁用神经网络与梯度下降的前提下，由GPT-6.3 Astra生成的仅237行纯代码通过Fisher向量与岭回归在ImageNet上取得66.0%的Top-1准确率，正式击败经典模型AlexNet（56.5%），单图推理耗时P95为20.77ms且无需消耗Token。在围棋任务中，约2000行C++自弈程序迭代后对弈开源引擎Pachi胜率高达75%，彻底打破了“复杂任务必须依赖神经网络”的固有认知，展示了纯代码策略在高维视觉与决策任务上的可行性。",
+      "score": 9,
+      "topic": "AI新技术/新模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "tags": [
+        "OpenAI",
+        "纯代码策略",
+        "AGI",
+        "Heuristic Learning"
+      ],
+      "why_now": "翁家翌刚证实纯代码击败神经网络，GPT-6.3 Astra能力跃迁打破半年前瓶颈。",
+      "why_now_en": "",
+      "summary_en": "OpenAI research engineer Jiayi Weng demonstrated that pure code strategies can surpass traditional neural networks on complex tasks without using neural nets or gradient descent. GPT-6.3 Astra generated a 237-line Python program using Fisher vectors and ridge regression that achieved 66.0% Top-1 accuracy on ImageNet-1K, beating the classic AlexNet model (56.5%) and closely approaching ResNet-18 (69.8%). Additionally, a 2,000-line C++ heuristic program developed via pure code iteration achieved a 75% win rate against the open-source Go engine Pachi 500, outperforming the 18.75% win rate obtained when using the LLM directly for move selection.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "b6bb9341088f",
+      "title": "Panniantong/Agent-Reach",
+      "summary": "Agent Reach是一款免费开源的CLI工具，能让本地AI Agent直接读取并搜索Twitter、Reddit、YouTube、GitHub、Bilibili和小红书等14个渠道的内容，核心优势是无需API费用且登录态仅保留在本机。安装时只需向Agent发送指令“帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md”即可一键配置；若不希望维护本地环境，也可使用官方云端版Agent Reach Cloud，它额外支持抖音、TikTok等60多个数据源，通过连接远程MCP地址并授权即可免安装使用。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "tags": [
+        "Agent",
+        "开源工具",
+        "数据抓取",
+        "MCP"
+      ],
+      "why_now": "刚发布免费开源CLI，零API费集成主流Agent",
+      "why_now_en": "",
+      "summary_en": "Agent-Reach is a free, open-source CLI tool that enables AI agents to read and search 14 platforms, including Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu, by integrating via local installation or a cloud-based remote MCP. It offers two tiers: a free MIT-licensed version for local agents that supports read-only access with zero API fees, and a paid Agent Reach Cloud service that provides access to over 60 additional data sources like TikTok and WeChat with usage-based pricing. The tool allows natural language queries for structured data extraction, such as video subtitles and social media discussions, across compatible agents like Claude Code, Cursor, and ChatGPT.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "66b92a445ef3",
+      "title": "sergebulaev/linkedin-skills",
+      "summary": "sergebulaev/linkedin-skills 是一个开源的 Claude 技能包，提供 12 项用于生成人性化 LinkedIn 帖子、评论及制定发布节奏的自动化功能，支持在 Claude Code、Codex 及 OpenClaw 等终端环境中直接调用。安装该工具需配合付费 Claude 计划并启用代码执行权限，通过添加 `sergebulaev/linkedin-skills` 仓库或克隆本地目录即可激活，其中 Windows 用户需注意符号链接配置。该技能包还扩展至 X、Instagram 等多个社交平台，采用“发布前人工审批”机制确保内容符合用户个人语调。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "tags": [
+        "LinkedIn营销",
+        "Claude Code",
+        "开源工具",
+        "内容自动化"
+      ],
+      "why_now": "该文章为GitHub开源插件项目说明，未包含明确的时效性事件或市场窗口信号。",
+      "why_now_en": "",
+      "summary_en": "The linkedin-skills repository provides 12 MIT-licensed Claude Code and Codex skills from Creative Content Crafts that draft LinkedIn posts and comments in the user's voice, removing AI tells and requiring manual approval before publishing. It supports installation across Codex CLI, Claude.ai, Claude Desktop, OpenClaw, and Claude Code, while requiring a paid Claude plan with code execution enabled for the web and desktop interfaces. The same marketing skill engine is also available in matching bundles for X, Instagram, YouTube, TikTok, Threads, and Facebook.",
+      "trend_signal": true,
+      "trend_topic": "claude code",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "a00764589e23",
+      "title": "opendatalab/MinerU",
+      "summary": "MinerU 4.5 在 OmniDocBench 1.6 上取得 95.71 的标准分数，并在 Real5 和 Wild 基准测试中以 95.07 和 91.85 的成绩超越了 PaddleOCR-VL-1.8。其 Basic 版本在保持约 400 MB 模型体积的同时，实现了较 MinerU 2.5 2 至 3 倍的 GPU 解析速度提升，且 ONNX CPU 解析速度比 4.4 版本快 1.3 倍以上。该工具支持将复杂 PDF、图像及办公文档转换为 LLM 就绪的 Markdown 或结构化 JSON，并可通过 `mineru-kit parse` 等 CLI 命令直接实现本地文档解析与转换。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "tags": [
+        "MinerU",
+        "OCR",
+        "DocumentParsing",
+        "AgentWorkflow"
+      ],
+      "why_now": "MinerU 4.5刚发布，小模型速度翻倍且超越PaddleOCR，是Agentic工作流处理文档的新窗口。",
+      "why_now_en": "MinerU 4.5 beats PaddleOCR-VL-1.8 on real-world benchmarks.",
+      "summary_en": "MinerU 4.5 converts complex PDFs and Office documents into LLM-ready Markdown and JSON, scoring 95.71 on OmniDocBench 1.6 and surpassing PaddleOCR-VL-1.8 on real-world benchmarks with automatic skew and perspective rectification. Its Basic tier achieves 93.07 accuracy with a 400 MB model bundle, delivering 2–3× GPU speedups over version 4.4 and reducing the core web UI package from 3.8 MB to 1.1 MB. Users can integrate MinerU into agentic workflows via `mineru-kit parse` commands to extract text, tables, and formulas with precise page citations.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "46f74bb46285",
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "summary": "筷子科技发布基于1000万条真实生产任务构建的ViCoBench评测标准，对包括阿里HappyWan、快手可灵4.5 Preview在内的7款商业AI视频模型进行考核，发现模型在特定场景（如跑鞋保真度、服饰编辑）上存在显著“偏科”，无全能冠军。基于评测结果，筷子科技为各模型制作了行业适配简历，例如MAGI-2在服饰口播任务中机评合格率最高达62%，HappyWan在食品饮料静物展示任务中合格率达58%，旨在通过自动路由将不同模型分配至最适合的岗位以提升生产效率。",
+      "score": 8,
+      "topic": "AI 新技术/新模型",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "tags": [
+        "ViCoBench",
+        "AI视频模型",
+        "模型评测",
+        "筷子科技"
+      ],
+      "why_now": "九天四款新模型密集发布，商业视频赛道进入多模态混战窗口期。",
+      "why_now_en": "7家主流AI视频模型于9天内密集更新，市场窗口已开启。",
+      "summary_en": "Kuaizi Technology released ViCoBench, a commercial video generation evaluation standard derived from 10 million real-world production tasks and 141,470 test cases, which tests seven AI models across 31 dimensions with a 90-point passing threshold. Analysis reveals no single dominant model; for instance, MAGI-2 achieved a 45.8% task success rate in live-action drama scenarios compared to Seedance 2.5's 20%, while Wan 3.0 led in apparel editing with a 55.1% success rate against Seedance 2.5's 24.1%. To optimize production efficiency, the company created \"industry-specific resumes\" for these models and developed an automatic routing system that assigns tasks to the best-suited AI, addressing the industry's need for specialized model capabilities over general rankings.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "460595537776",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Nvidia 旗舰 AI 芯片（如 H100、B300 及 Rubin）对全球 EUV 光刻产能的占用比例预计将从 2023 年的 1% 激增至 2027 年中的 6–9%。这一估算基于 ASML 扫描机数量、芯片逻辑 die 与 HBM 所需的曝光次数以及晶圆良率，并假设 2027 年 Nvidia 收入同比增长 75% 且 Rubin 芯片占比达 50–82%。该数据揭示了 Nvidia 高端算力生产对全球最稀缺的光刻工艺资源的巨大依赖及其逐年扩大的产能挤占效应。",
+      "score": 8,
+      "topic": "AI对行业的冲击",
+      "source": "Hacker News Best",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "tags": [
+        "半导体供应链",
+        "EUV光刻",
+        "Nvidia",
+        "产能分析"
+      ],
+      "why_now": "Nvidia芯片将占全球EUV产能6–9%，制造瓶颈已成现实。",
+      "why_now_en": "EUV capacity bottleneck tightens as Nvidia's share hits 9%",
+      "summary_en": "Nvidia's AI chips are projected to consume 6–9% of the world's total EUV lithography capacity by mid-2027, a stark increase from just 1% in 2023, driven by rising demand for logic dies and high-bandwidth memory (HBM). This estimate factors in Nvidia's guidance of approximately 75% revenue growth for fiscal year 2028 and assumes that the B300 and Rubin chips will account for 2027 compute revenue, with Rubin comprising 50–82% of units sold. The analysis accounts for manufacturing complexities, including defect rates and packaging yields, while projecting that EUV scanner throughput will rise from 420,000–566,000 exposures in 2025 to 463,000–630,000 in 2027.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "7bf649f85d85",
+      "title": "When two Claude Code agents edit the same file, osFoundry's base-hash check loses nothing and stops 4.6 times as often as a three-way merge",
+      "summary": "osFoundry 在沙箱应用代理工作时采用基于 SHA-256 哈希的 base-hash 检查机制，虽然该策略在 400 轮模拟中因任何文件变更均触发拦截而比三方合并多 4.6 次（115 次对 25 次）中断操作，但它彻底避免了覆盖式写入导致的 214 行数据静默丢失。该机制通过对比磁盘当前哈希与沙箱初始哈希来确保一致性，虽然更严格且无需保留完整起始内容，但其主要优势在于能安全处理 JSON、图像等非文本文件，防止三方合并产生的无法解析结果。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/bbt_c84feb0f535/when-two-claude-code-agents-edit-the-same-file-osfoundrys-base-hash-check-loses-nothing-and-stops-2g8c",
+      "tags": [
+        "Claude Code",
+        "多Agent协作",
+        "文件冲突处理",
+        "osFoundry",
+        "Base-hash check"
+      ],
+      "why_now": "osFoundry采用SHA-256哈希检查，将冲突中断频率降低至三方合并的22%，解决多智能体协作覆盖问题。",
+      "why_now_en": "Claude Code agent conflicts are silently losing work.",
+      "summary_en": "In a 400-round simulation of two concurrent agents, a base-hash check prevented the silent loss of 214 lines of code but triggered 113 interrupts, whereas a three-way `git merge-file` resolved 78.3% of conflicts automatically, interrupting only 25 times—4.6 times less often than the hash check. The base-hash rule, implemented by osFoundry for non-text files and sandboxed agent work, requires only a SHA-256 hash rather than full base content to validate writes, making it essential for binary or non-line-mergeable data where a false \"clean\" merge could result in corrupted output.",
+      "trend_signal": true,
+      "trend_topic": "claude code",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "bbb6be3b5330",
+      "title": "Claude Code ใช้งานครบโควตาแล้ว? เปลี่ยนไปใช้ Codex ทำงานต่อได้เลย",
+      "summary": "该文章介绍了在 Claude Code 达到使用配额限制后，如何无缝切换至 OpenAI 的 Codex 继续开发工作流。操作核心在于先通过 `git status`、`git diff` 等命令检查仓库的 staged 与 unstaged 状态，并手动阅读 untracked 文件以厘清代码现状；随后在 Codex CLI 中输入具体的 Read-only inspection Prompt（如\"We're fixing the item lookup...\"），要求模型在仅具备读取权限的前提下分析 `objects.py` 与测试文件，定位缺失 ID 返回 404 的逻辑缺陷并给出修复建议，从而在不额外消耗 Claude 额度的情况下推进任务。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/thanawat_wonchai/claude-code-aichngaankhrbokhwtaaaelw-epliiynaipaich-codex-thamngaantaidely-3n55",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Git工作流",
+        "Agent协作"
+      ],
+      "why_now": "Claude Code配额已耗尽，可立即用Codex接手，利用Git检查续写。",
+      "why_now_en": "Codex CLI now seamlessly continues interrupted Claude Code sessions.",
+      "summary_en": "This workflow seamlessly hands off interrupted Claude Code work to OpenAI's Codex CLI by inspecting git status and diff outputs, explicitly separating staged signature changes from unstaged implementation details. The process utilizes a specific read-only inspection prompt that instructs Codex to identify untracked test files and verify specific API behavior, such as ensuring missing IDs correctly return a 404 status instead of a hardcoded 200. This method prevents Codex from modifying the broader codebase or introducing unrelated fixes, forcing a reproducible failure state before allowing any corrective actions.",
+      "trend_signal": true,
+      "trend_topic": "claude code",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "f24acf4da159",
+      "title": "google-gemini/demolab",
+      "summary": "谷歌 Gemini 团队开源了 DemoLab 库，收录了包括 deep-research、gemini-frontend-design 等在内的一套可复用编码代理技能，用于指导生成高质量应用与演示。其核心成果显示，deep-research 技能在盲测中输出满意度超过 90%，gemini-frontend-design 的偏好率分别为 67%（无技能对照）和 75%（第三方技能对照），而 research-visuals 在对比测试中取得了 97.5% 的胜率。开发者可通过 `npx skills add` 或 `npx ctx7 skills install` 命令，在主流 AI 编程助手中直接安装这些特定技能或完整插件包。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/google-gemini/demolab",
+      "tags": [
+        "Gemini",
+        "Agent Skills",
+        "GitHub",
+        "Frontend Design"
+      ],
+      "why_now": "Google开源Gemini DemoLab，提供官方技能包，可一键安装提升编码代理效率。",
+      "why_now_en": "Google released official coding skills that boost Gemini 4 output quality.",
+      "summary_en": "Google's Gemini DemoLab repository provides four reusable agent skills—deep-research, gemini-frontend-design, nano-banana-parallax, and research-visuals—to enhance AI coding agents' capabilities in research synthesis, web design, and 2.5D parallax storytelling. Performance metrics indicate that the deep-research skill outperforms unaided models over 90% of the time, while gemini-frontend-design achieves a 75% win rate against third-party design skills and research-visuals yields a 97.5% win rate in multimodal evaluations. These skills are installable via the Vercel or Context7 CLIs using commands such as `npx skills add google-gemini/demolab --skill [skill-name]`.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "29f89b369e4a",
+      "title": "lusor-ai/lusor",
+      "summary": "Lusor是一款云端真机部署工具，允许通过Claude、ChatGPT等AI代理或@lusor/sdk直接驱动真实的iPhone和Android设备，其2026年11月9日的生产版本在AndroidWorld基准测试中取得116/116的高分，平均任务耗时48.2秒，总模型成本仅为2.95美元。用户可通过npx lusor-ai在本地通过Wi-Fi、USB或模拟器连接设备执行确定性phone.*脚本，无需账户即可使用，而云端Android真机服务则需支付每月40美元。",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/lusor-ai/lusor",
+      "tags": [
+        "移动Agent",
+        "真机测试",
+        "自动化",
+        "CLI工具",
+        "MCP"
+      ],
+      "why_now": "AndroidWorld 基准于2026年11月9日发布新版Lusor，该版本以48.2秒中位耗时和$2.95总成本实现116/116满分，标志着云真机自动化达到生产级可靠性与成本临界点。",
+      "why_now_en": "iOS 27 lets iPhone pair to agents without a computer.",
+      "summary_en": "Lusor enables AI agents (Claude, ChatGPT, Cursor) to drive real iPhone and Android apps in the cloud or locally via the `npx lusor-ai` CLI, distinguishing itself from iOS Simulators by interacting with live consumer apps rather than self-compiled test builds. The 11 November 2026 production build scored 116/116 on the AndroidWorld benchmark with a 48.2-second median task time and $2.95 total model cost, while hosted Cloud Android devices are available at $40/month. Setup is initiated by pasting a single prompt into supported coding agents to connect a local phone via ADB or WebDriverAgent, or by accessing the remote MCP endpoint at `https://mcp.lusor.ai/mcp`.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "f177707212f0",
+      "title": "NVFP4 vs FP8: should you quantize LLM inference to 4-bit on Blackwell GPUs?",
+      "summary": "NVFP4 作为 NVIDIA Blackwell 架构专属的 4 位量化格式，其文件体积约为 FP8 的 1.7 倍（即 NVFP4 比 FP8 小 1.7 倍），实测 Llama 3.3 70B 模型从 FP8 的 72.66 GB 降至 NVFP4 的 42.71 GB；在 Nodus 平台上，单张 B200 GPU 运行 NVFP4 格式的成本为每百万输出 token $0.24，优于双 H100 运行 FP8 格式的 $0.35，但精度损耗从 FP8 的最多 1.0 分扩大至 2.7 分。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "DEV Community",
+      "url": "https://dev.to/viswaretas_kotra/nvfp4-vs-fp8-should-you-quantize-llm-inference-to-4-bit-on-blackwell-gpus-2fo3",
+      "tags": [
+        "NVFP4",
+        "LLM推理",
+        "GPU硬件",
+        "成本优化",
+        "Blackwell"
+      ],
+      "why_now": "B200价格与NVFP4吞吐成本已公布，窗口期适合独立开发者切入。",
+      "why_now_en": "RTX PRO 6000's $1.35/hr rate enables $0.24/1M token Llama 70B inference.",
+      "summary_en": "NVFP4, a 4-bit floating-point format exclusive to NVIDIA's Blackwell GPUs (B200, B300, RTX PRO 6000), reduces memory usage by 1.7x compared to FP8, allowing Llama 3.3 70B to run at $0.24 per 1M output tokens on a B200 versus $0.35 on two H100s. However, this cost efficiency comes with a trade-off in accuracy, with NVFP4 showing up to 2.7 points of performance loss compared to FP8’s maximum 1.0-point loss, making NVFP4 viable only when the 4-bit model passes evaluation on Blackwell hardware.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "9b502245fa15",
+      "title": "把VLA当工具，具身大脑如何下令？南洋理工双系统协作指南",
+      "summary": "南洋理工等机构在LIBERO等基准上训练评估453个策略，证实给预训练VLA直接后训练补充L3记忆或L4预测上下文可提升成功率最高达57.0个百分点，而临时提示仅提升3.1个百分点。实验揭示VLA内部架构导致其无法在内部完成跨时间推理，且冗余或格式改变的文字会严重拖累性能，例如删除画面状态描述会导致平均成功率下降22.7个百分点。在真实闭环测试中，利用Qwen3.5-9B/27B规划器配合带错训练的策略比喂给完美答案更有效，因为规划器在连续任务中易出现进度误记导致后续判断持续出错。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "新智元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=3&sn=384cef0e22fdaf922cec98e57aa8d904",
+      "tags": [
+        "具身智能",
+        "VLA",
+        "跨层接口",
+        "南洋理工",
+        "机器人"
+      ],
+      "why_now": "论文刚公开453个策略的系统实验，为VLA分层接口设计划定当前可用边界。",
+      "why_now_en": "π0.5独家跨时域推理，VLA双系统协作新范式",
+      "summary_en": "Nanyang Technological University researchers conducted 453 controlled experiments across six VLA model families to determine optimal cross-layer context strategies for robot manipulation. They found that providing L3 historical memory and L4 action predictions significantly outperforms static scene descriptions, with direct displacement commands yielding an 80.9% success rate compared to 22.2% for simple historical cues. Training VLA systems with realistic, erroneous planner context proved more effective for robustness than using perfect simulator-generated answers, reducing dependency on specific input formats.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "9ff6bad4b407",
+      "title": "中国队重磅出手，硬刚OpenAI GPT-Ada！物理智能RSI时刻来了",
+      "summary": "赛索德智能推出的Agentic RSI平台通过零样本泛化与递归自我进化，实现物理智能的端侧部署，在RoboTwin 2.0基准中达成94.80%成功率，并超越人类驾驶基准在NAVSIM v1中获得95.84分PDMS。该系统最快一天即可完成部署，消除实时云端API调用，使10万次任务执行可节省7.5万至15万美元成本，将传统月级调试周期压缩至一天内，确立可验证经验作为物理智能新竞争壁垒。",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "新智元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=1&sn=f08280329b5112f535727928cbdd6263",
+      "tags": [
+        "机器人",
+        "物理智能",
+        "RSI",
+        "赛索德"
+      ],
+      "why_now": "OpenAI发布GPT-Ada引发物理智能竞赛，端侧零成本方案正打开小批量自动化窗口。",
+      "why_now_en": "Edge AI now beats cloud latency for robots",
+      "summary_en": "Synthoid.ai's Agentic RSI platform achieves a 94.80% zero-shot success rate on RoboTwin 2.0, surpassing 39 competing models, and a 95.84 PDMS on NAVSIM v1, exceeding human driving benchmarks by 1.04 points. The system utilizes a local 4-billion-parameter vision-language model to execute 438-step robotic tasks with zero cloud API calls, reducing deployment time to one day and eliminating per-action inference costs. It enables recursive self-evolution through policy, skill, and meta-level optimization, allowing strategies to adapt to physical environments and cross-domain tasks like autonomous driving without modifying base model weights.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "e2f40d81fce7",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "summary": "",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "tags": [
+        "GPT-6.3 Astra",
+        "Claude 5.6",
+        "AI视频生成",
+        "订阅制",
+        "Blender",
+        "Python"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "12838592ff6d",
+      "title": "Show HN: Benchmarking VLMs, APIs, Pipelines against small OCR models",
+      "summary": "",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Show HN",
+      "url": "https://ilsilfverskiold.github.io/ocr-engine-evaluation/",
+      "tags": [
+        "OCR",
+        "Benchmark",
+        "VLM",
+        "Pipeline"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "0bef9fdaa3f7",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "summary": "",
+      "score": 6,
+      "topic": "AI对行业的冲击",
+      "source": "少数派",
+      "url": "https://sspai.com/post/121734",
+      "tags": [
+        "AI安全",
+        "金融攻击",
+        "企业风控"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "7fa2829dd282",
+      "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
+      "summary": "",
+      "score": 6,
+      "topic": "AI投融资动态",
+      "source": "新智元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
+      "tags": [
+        "Anthropic",
+        "营收增速",
+        "算力成本",
+        "B2B估值",
+        "解禁风险"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "7daf4610eadb",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "summary": "",
+      "score": 5,
+      "topic": "AI对行业的冲击",
+      "source": "Hacker News Best",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "tags": [
+        "医疗AI",
+        "肠癌筛查",
+        "机器学习",
+        "微生物组学"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "Researchers at the University of Geneva developed a machine learning tool that detects 90% of colorectal cancer cases using stool samples by analyzing bacterial subspecies rather than individual species or strains. The study, published in *Cell Host & Microbe*, created the first comprehensive catalog of human gut microbiota subspecies, offering a less invasive and more accessible screening alternative to colonoscopy for a disease that is the second leading cause of cancer death worldwide.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "25bee4460822",
+      "title": "Lemon Squeezy Shutting Down in 2027: Exact Fee Math Comparing Paddle, Creem, Stripe Tax & Polar ($500–$100k MRR)",
+      "summary": "",
+      "score": 5,
+      "topic": "OPC/AI赚钱案例",
+      "source": "DEV Community",
+      "url": "https://dev.to/stackpulselabs/lemon-squeezy-shutting-down-in-2027-exact-fee-math-comparing-paddle-creem-stripe-tax-polar-5a6n",
+      "tags": [
+        "Lemon Squeezy",
+        "支付替代方案",
+        "一人公司",
+        "成本优化"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    }
+  ],
+  "directions": [
+    {
+      "name": "LinkedIn 个人品牌 AI 副驾",
+      "name_en": "LinkedIn Personal Brand AI Copilot",
+      "description": "基于 Claude 技能包的自动化工具，生成符合个人语调的 LinkedIn 帖子并自动规划发布节奏，支持多平台同步。",
+      "description_en": "An automation tool based on Claude skills that generates LinkedIn posts matching your personal tone and plans posting schedules, supporting multi-platform sync.",
+      "target_user": "希望建立个人品牌但缺乏时间或写作技巧的 B2B 销售、自由职业者和初创创始人。",
+      "target_user_en": "B2B sales reps, freelancers, and startup founders who want to build a personal brand but lack time or writing skills.",
+      "core_features": [
+        "根据用户历史数据训练的独特语调，生成人性化 LinkedIn 帖子与评论",
+        "自动制定周度内容发布日历并提醒",
+        "一键分发至 LinkedIn、X 和 Instagram（需人工审批）"
+      ],
+      "core_features_en": [
+        "Generates humanized LinkedIn posts and comments based on a unique tone trained from user history",
+        "Automatically creates weekly content publishing calendars with reminders",
+        "One-click distribution to LinkedIn, X, and Instagram (with human approval)"
+      ],
+      "related_trends": [
+        "Claude Code 生态扩张",
+        "个人品牌自动化",
+        "开源 AI 营销工具"
+      ],
+      "related_trends_en": [
+        "Claude Code Ecosystem Expansion",
+        "Personal Brand Automation",
+        "Open-source AI Marketing Tools"
+      ],
+      "why_now": "sergebulaev/linkedin-skills 在 GitHub Trending 上获得 8/10 的高分，且 Claude Code 作为跨源热点（3 个源报道）正在加速落地。社区讨论显示，开发者不仅关注代码生成，更迫切希望利用 Claude 解决高杠杆率的营销痛点（如 LinkedIn 内容生产）。现有的开源技能包验证了技术可行性，但缺乏面向非技术创作者的封装产品，这是一个巨大的市场空白。",
+      "why_now_en": "sergebulaev/linkedin-skills scored a high 8/10 on GitHub Trending, and Claude Code is accelerating adoption as a cross-source hot topic (reported in 3 sources). Community discussions indicate that developers are not only focused on code generation but are also urgently looking to leverage Claude for high-leverage marketing pain points (such as LinkedIn content production). The existing open-source skill pack validates technical feasibility but lacks an encapsulated product for non-technical creators, representing a significant market gap.",
+      "monetization": "SaaS 订阅制：基础版按月收费（限制帖子数量），专业版按年收费（包含多平台分发及高级语调训练功能）。",
+      "monetization_en": "SaaS subscription: Basic plan charged monthly (limited post count), Professional plan charged annually (includes multi-platform distribution and advanced tone training features).",
+      "difficulty": "medium",
+      "estimated_mvp_days": 14,
+      "source_article": "sergebulaev/linkedin-skills",
+      "source_article_url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_article_score": 8,
+      "source_article_source": "GitHub Trending"
+    }
+  ]
+}

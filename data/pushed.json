@@ -1,124 +1,184 @@
 {
   "pushed": [
     {
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "pushed_at": "2026-12-27",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://dev.to/stackpulselabs/self-hosting-deepseek-llama-on-h100-vs-cloud-apis-in-2026-the-real-breakeven-math-23cl",
+      "pushed_at": "2026-12-28",
+      "title": "Self-Hosting DeepSeek & Llama on H100 vs Cloud APIs in 2026: The Real Breakeven Math",
       "score": 9
     },
     {
-      "url": "https://github.com/alibaba/open-code-review",
-      "pushed_at": "2026-12-27",
-      "title": "alibaba/open-code-review",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "pushed_at": "2026-12-28",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "score": 9
+    },
+    {
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "pushed_at": "2026-12-28",
+      "title": "Panniantong/Agent-Reach",
       "score": 8
     },
     {
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "pushed_at": "2026-12-27",
-      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "pushed_at": "2026-12-28",
+      "title": "sergebulaev/linkedin-skills",
       "score": 8
     },
     {
-      "url": "https://dev.to/silasfletcher5857/inspecting-channel-presence-in-collaborative-apps-authorization-and-reconnect-control-3g9",
-      "pushed_at": "2026-12-27",
-      "title": "Inspecting Channel Presence in Collaborative Apps: Authorization and Reconnect Control",
+      "url": "https://github.com/opendatalab/MinerU",
+      "pushed_at": "2026-12-28",
+      "title": "opendatalab/MinerU",
+      "score": 8
+    },
+    {
+      "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-28",
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "score": 8
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "pushed_at": "2026-12-28",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "score": 8
+    },
+    {
+      "url": "https://dev.to/viswaretas_kotra/nvfp4-vs-fp8-should-you-quantize-llm-inference-to-4-bit-on-blackwell-gpus-2fo3",
+      "pushed_at": "2026-12-28",
+      "title": "NVFP4 vs FP8: should you quantize LLM inference to 4-bit on Blackwell GPUs?",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/bbt_c84feb0f535/when-two-claude-code-agents-edit-the-same-file-osfoundrys-base-hash-check-loses-nothing-and-stops-2g8c",
+      "pushed_at": "2026-12-28",
+      "title": "When two Claude Code agents edit the same file, osFoundry's base-hash check loses nothing and stops 4.6 times as often as a three-way merge",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/thanawat_wonchai/claude-code-aichngaankhrbokhwtaaaelw-epliiynaipaich-codex-thamngaantaidely-3n55",
+      "pushed_at": "2026-12-28",
+      "title": "Claude Code ใช้งานครบโควตาแล้ว? เปลี่ยนไปใช้ Codex ทำงานต่อได้เลย",
       "score": 7
     },
     {
       "url": "https://github.com/google-gemini/demolab",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-28",
       "title": "google-gemini/demolab",
       "score": 7
     },
     {
-      "url": "https://github.com/mlflow/mlflow",
-      "pushed_at": "2026-12-27",
-      "title": "mlflow/mlflow",
+      "url": "https://github.com/lusor-ai/lusor",
+      "pushed_at": "2026-12-28",
+      "title": "lusor-ai/lusor",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=1&sn=d1488d691fb6b0623f313a9bd344d5da",
-      "pushed_at": "2026-12-27",
-      "title": "正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=3&sn=384cef0e22fdaf922cec98e57aa8d904",
+      "pushed_at": "2026-12-28",
+      "title": "把VLA当工具，具身大脑如何下令？南洋理工双系统协作指南",
       "score": 7
     },
     {
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "pushed_at": "2026-12-27",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=1&sn=f08280329b5112f535727928cbdd6263",
+      "pushed_at": "2026-12-28",
+      "title": "中国队重磅出手，硬刚OpenAI GPT-Ada！物理智能RSI时刻来了",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=2&sn=9ea5d6f4950dfc15b428c8b8c8596e6f",
-      "pushed_at": "2026-12-27",
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://versyx.digital/versyxdesk/",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=3&sn=29d72d4dabfb4217b5244f6eae6b552e",
-      "pushed_at": "2026-12-27",
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://hellotxt.org/",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: Hello.txt stop waving in the dark and let agents & people find you",
       "score": 7
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "pushed_at": "2026-12-27",
-      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://github.com/yannabadie/agentrules-mcp-guard",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/bzucker4/cold-clone-companions",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: Four Claude Code plugins for checking Node.js project setup docs",
+      "score": 7
+    },
+    {
+      "url": "https://github.com/Thysrael/Horizon",
+      "pushed_at": "2026-12-28",
+      "title": "Thysrael/Horizon",
       "score": 6
     },
     {
-      "url": "https://dev.to/solhorizon/how-i-built-a-local-first-windows-solana-dex-scanner-in-net-10-wpf-with-slsa-provenance-3obe",
-      "pushed_at": "2026-12-27",
-      "title": "How I Built a Local-First Windows Solana DEX Scanner in .NET 10 & WPF (With SLSA Provenance)",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "pushed_at": "2026-12-28",
+      "title": "0x0funky/agent-sprite-forge",
       "score": 6
     },
     {
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "pushed_at": "2026-12-27",
-      "title": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/HeyPuter/everything",
+      "pushed_at": "2026-12-28",
+      "title": "HeyPuter/everything",
       "score": 6
     },
     {
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "pushed_at": "2026-12-27",
-      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
+      "pushed_at": "2026-12-28",
+      "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
       "score": 6
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=3&sn=594335c5628f0d3edf3128f58e545121",
-      "pushed_at": "2026-12-27",
-      "title": "48小时7项突破！从新材料到人造太阳，科学AI迈向自主科研",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "pushed_at": "2026-12-28",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
       "score": 6
     },
     {
-      "url": "https://hillraisers.milespember.com/",
-      "pushed_at": "2026-12-27",
-      "title": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
+      "url": "https://sspai.com/post/121734",
+      "pushed_at": "2026-12-28",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
       "score": 6
     },
     {
-      "url": "https://github.com/addisonhuddy/kite",
-      "pushed_at": "2026-12-27",
-      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "url": "https://ilsilfverskiold.github.io/ocr-engine-evaluation/",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: Benchmarking VLMs, APIs, Pipelines against small OCR models",
       "score": 6
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "pushed_at": "2026-12-27",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://dev.to/jiao_huang/a-lightweight-test-harness-for-ai-answer-quality-3jed",
+      "pushed_at": "2026-12-28",
+      "title": "A Lightweight Test Harness for AI Answer Quality",
       "score": 5
     },
     {
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "pushed_at": "2026-12-27",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://dev.to/stackpulselabs/lemon-squeezy-shutting-down-in-2027-exact-fee-math-comparing-paddle-creem-stripe-tax-polar-5a6n",
+      "pushed_at": "2026-12-28",
+      "title": "Lemon Squeezy Shutting Down in 2027: Exact Fee Math Comparing Paddle, Creem, Stripe Tax & Polar ($500–$100k MRR)",
       "score": 5
     },
     {
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "pushed_at": "2026-12-27",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 4
+      "url": "https://github.com/openai/whisper",
+      "pushed_at": "2026-12-28",
+      "title": "openai/whisper",
+      "score": 5
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "pushed_at": "2026-12-28",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "score": 5
+    },
+    {
+      "url": "https://alfanick.github.io/FreeRDP/Web/",
+      "pushed_at": "2026-12-28",
+      "title": "Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away",
+      "score": 5
     }
   ]
 }
