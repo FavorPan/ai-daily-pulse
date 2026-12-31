@@ -1,207 +1,213 @@
 {
   "pushed": [
     {
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "pushed_at": "2026-12-30",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=2&sn=3991b38b8fc53912c85a291ef0ebcfae",
+      "pushed_at": "2026-12-31",
+      "title": "翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”",
       "score": 9
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd",
-      "pushed_at": "2026-12-30",
-      "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
+      "url": "https://sspai.com/post/121983",
+      "pushed_at": "2026-12-31",
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
       "score": 9
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0",
-      "pushed_at": "2026-12-30",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "score": 9
+      "url": "https://dev.to/eigenlabs/the-prompt-ai-parse-sandwich-10-patterns-from-30-n8n-ai-workflows-46o2",
+      "pushed_at": "2026-12-31",
+      "title": "The prompt-AI-parse sandwich: 10 patterns from 30 n8n AI workflows",
+      "score": 8
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230",
-      "pushed_at": "2026-12-30",
-      "title": "OpenAI要开始卖芯片了",
-      "score": 9
+      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-31",
+      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "score": 8
+    },
+    {
+      "url": "https://wordspies.com/research.html",
+      "pushed_at": "2026-12-31",
+      "title": "Show HN: Benchmarking Frontier LLMs over Time Using Logic Games",
+      "score": 8
+    },
+    {
+      "url": "http://www.geekpark.net/news/376182",
+      "pushed_at": "2026-12-31",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "score": 8
+    },
+    {
+      "url": "http://www.geekpark.net/news/376172",
+      "pushed_at": "2026-12-31",
+      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+      "score": 8
+    },
+    {
+      "url": "https://dev.to/bbt-hi/claude-ke-sheddyuul-kie-kaam-aur-apnii-ddeddlaain-ek-hii-osfoundry-kailenddr-men-kaise-rkhen-43lm",
+      "pushed_at": "2026-12-31",
+      "title": "Claude के शेड्यूल किए काम और अपनी डेडलाइन एक ही osFoundry कैलेंडर में कैसे रखें",
+      "score": 7
+    },
+    {
+      "url": "https://dev.to/jtech_notes/my-ai-agent-sounded-sure-and-was-wrong-three-cross-checks-before-i-trust-it-5070",
+      "pushed_at": "2026-12-31",
+      "title": "My AI Agent Sounded Sure and Was Wrong: Three Cross-Checks Before I Trust It",
+      "score": 7
+    },
+    {
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "pushed_at": "2026-12-31",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "score": 7
     },
     {
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "title": "0x0funky/agent-sprite-forge",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/lusor-ai/lusor",
-      "pushed_at": "2026-12-30",
-      "title": "lusor-ai/lusor",
-      "score": 8
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
-      "pushed_at": "2026-12-30",
-      "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
-      "score": 8
-    },
-    {
-      "url": "https://dev.to/miller_8/why-1m-token-tables-lie-estimating-real-monthly-llm-api-costs-with-caching-36",
-      "pushed_at": "2026-12-30",
-      "title": "Why $/1M Token Tables Lie: Estimating Real Monthly LLM API Costs (With Caching)",
       "score": 7
     },
     {
-      "url": "https://dev.to/jay_songletter/building-the-pipeline-behind-a-song-as-a-gift-questionnaire-to-mp3-and-a-private-gift-page-590f",
-      "pushed_at": "2026-12-30",
-      "title": "Building the pipeline behind a song as a gift: questionnaire to MP3 and a private gift page",
-      "score": 7
-    },
-    {
-      "url": "https://latent.space/p/ainews-declaude/",
-      "pushed_at": "2026-12-30",
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-      "score": 7
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs",
-      "pushed_at": "2026-12-30",
-      "title": "AI’s year of math breakthroughs",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/NVIDIA/warp",
-      "pushed_at": "2026-12-30",
-      "title": "NVIDIA/warp",
+      "url": "https://github.com/Thysrael/Horizon",
+      "pushed_at": "2026-12-31",
+      "title": "Thysrael/Horizon",
       "score": 7
     },
     {
       "url": "https://github.com/thisnick/agent-wechat",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "title": "thisnick/agent-wechat",
       "score": 7
     },
     {
-      "url": "https://trends.vc/how-did-one-blogger-write-346-posts-most-in-under-10-minutes/",
-      "pushed_at": "2026-12-30",
-      "title": "✍️ How Did One Blogger Write 346 Posts, Most in Under 10 Minutes?",
+      "url": "https://github.com/shinyobjectz/raea",
+      "pushed_at": "2026-12-31",
+      "title": "shinyobjectz/raea",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
-      "pushed_at": "2026-12-30",
-      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=3&sn=5b38bd998cd96b80b7f1a36b55fbf227",
+      "pushed_at": "2026-12-31",
+      "title": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=3&sn=6adb45a9510129d60bdefacc88fbf863",
-      "pushed_at": "2026-12-30",
-      "title": "会答题、能预测，机器人还是做不成？18家高校联合发布RoboQuiz1.0",
+      "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+      "pushed_at": "2026-12-31",
+      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
       "score": 7
     },
     {
-      "url": "https://www.qbitai.com/2026/12/520014.html",
-      "pushed_at": "2026-12-30",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "pushed_at": "2026-12-31",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
       "score": 7
     },
     {
-      "url": "https://github.com/sprikel/sprikel-game-craft",
-      "pushed_at": "2026-12-30",
-      "title": "Show HN: Sprikel-Game-Craft – Zero-dep 2D normals, 2.5D stacks and 44.1kHz SFX",
+      "url": "https://github.com/kodareef5/ry",
+      "pushed_at": "2026-12-31",
+      "title": "Show HN: Ry – Diet Pi, a single-file coding agent in Rust",
       "score": 7
     },
     {
-      "url": "https://latent.space/p/dailygram/",
-      "pushed_at": "2026-12-30",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "pushed_at": "2026-12-31",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "score": 7
+    },
+    {
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
+      "pushed_at": "2026-12-31",
+      "title": "Grading our 2026 AI predictions",
+      "score": 6
+    },
+    {
+      "url": "https://dev.to/jay_songletter/building-a-happy-birthday-song-with-name-the-pipeline-behind-songletters-personalized-song-eno",
+      "pushed_at": "2026-12-31",
+      "title": "Building a happy birthday song with name: the pipeline behind SongLetter's personalized song generator",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/infiniflow/ragflow",
+      "pushed_at": "2026-12-31",
+      "title": "infiniflow/ragflow",
       "score": 6
     },
     {
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "title": "BitterSecurity/Decepticon",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "pushed_at": "2026-12-30",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=1&sn=ff7b8d7dd3cbdc2882dbbf8fb8609901",
+      "pushed_at": "2026-12-31",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
       "score": 6
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "pushed_at": "2026-12-30",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://trends.vc/ai-dm-setters-lying-bots-fan-lawsuits-onlyfans-ghostwriters/",
+      "pushed_at": "2026-12-31",
+      "title": "AI DM Setters: Lying Bots, Fan Lawsuits, OnlyFans Ghostwriters",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-30",
-      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c",
+      "pushed_at": "2026-12-31",
+      "title": "OpenAI金融组Leader：人大附校友",
       "score": 6
     },
     {
-      "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2026-12-30",
-      "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=2&sn=6f22b0ab2918515b6f4d3dac2850d4ae",
+      "pushed_at": "2026-12-31",
+      "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
       "score": 6
     },
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "pushed_at": "2026-12-30",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "pushed_at": "2026-12-31",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "score": 6
     },
     {
-      "url": "https://github.com/mishafyi/OpenFigma-MCP",
-      "pushed_at": "2026-12-30",
-      "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "url": "https://github.com/minimaxir/qoolr",
+      "pushed_at": "2026-12-31",
+      "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
       "score": 6
     },
     {
-      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
-      "pushed_at": "2026-12-30",
-      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "pushed_at": "2026-12-31",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
       "score": 6
     },
     {
-      "url": "https://dev.to/austin_430/we-had-to-delete-a-sentence-from-our-18-language-privacy-notice-1bdj",
-      "pushed_at": "2026-12-30",
-      "title": "We had to delete a sentence from our 18-language privacy notice",
+      "url": "http://www.geekpark.net/news/376183",
+      "pushed_at": "2026-12-31",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "score": 6
+    },
+    {
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "pushed_at": "2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "score": 6
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "pushed_at": "2026-12-31",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
       "score": 5
     },
     {
-      "url": "https://dev.to/qusou/how-to-search-727k-public-telegram-channels-and-groups-without-login-2026-guide-3g5f",
-      "pushed_at": "2026-12-30",
-      "title": "How to Search 727K+ Public Telegram Channels and Groups Without Login (2026 Guide)",
+      "url": "https://nudgeui.com/",
+      "pushed_at": "2026-12-31",
+      "title": "Show HN: Nudge is a design panel for your (web) codebase",
       "score": 5
     },
     {
-      "url": "https://github.com/Thysrael/Horizon",
-      "pushed_at": "2026-12-30",
-      "title": "Thysrael/Horizon",
-      "score": 5
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "pushed_at": "2026-12-30",
-      "title": "Datasette video advent calendar retrospective",
-      "score": 5
-    },
-    {
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "pushed_at": "2026-12-30",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 5
-    },
-    {
-      "url": "https://github.com/hexaquarks/didakt",
-      "pushed_at": "2026-12-30",
-      "title": "Show HN: Didakt – Search papers and read PDFs in your terminal",
-      "score": 5
-    },
-    {
-      "url": "https://lite-xl.com/playground/",
-      "pushed_at": "2026-12-30",
-      "title": "Lite XL compiled into WebAssembly",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "pushed_at": "2026-12-31",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
       "score": 5
     }
   ]
