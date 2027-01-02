@@ -1,261 +1,153 @@
 {
   "pushed": [
     {
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "pushed_at": "2027-01-01",
-      "title": "Grok 5 and River-1-Base",
-      "score": 9
+      "url": "https://dev.to/deepak_bagada_f7dd47d64ee/build-a-read-only-github-triage-mcp-server-in-typescript-1572",
+      "pushed_at": "2027-01-02",
+      "title": "Build a Read-Only GitHub Triage MCP Server in TypeScript",
+      "score": 8
     },
     {
-      "url": "https://latent.space/p/ainews-grok-5/",
-      "pushed_at": "2027-01-01",
-      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://dev.to/euk_ela_a3e7ed01aa3f7314e/4gb-of-vram-a-35b-model-no-quantization-how-amafloat-04-compresses-weights-losslessly-2j9",
+      "pushed_at": "2027-01-02",
+      "title": "4GB of VRAM, a 35B Model, No Quantization: How AmaFloat 0.4 Compresses Weights Losslessly",
       "score": 8
     },
     {
       "url": "https://github.com/mattpocock/skills",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "title": "mattpocock/skills",
       "score": 8
     },
     {
-      "url": "https://github.com/pbakaus/impeccable",
-      "pushed_at": "2027-01-01",
-      "title": "pbakaus/impeccable",
+      "url": "https://github.com/opendatalab/MinerU",
+      "pushed_at": "2027-01-02",
+      "title": "opendatalab/MinerU",
       "score": 8
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=3&sn=91ab83f2d96017c77305d9f12d840bc7",
-      "pushed_at": "2027-01-01",
-      "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036",
+      "pushed_at": "2027-01-02",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
       "score": 8
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=2&sn=03d1351f0a03712605e76615bec970cf",
-      "pushed_at": "2027-01-01",
-      "title": "不愧是国模生图第一！实测阿里Qwen-Image-3.5",
-      "score": 8
-    },
-    {
-      "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2027-01-01",
-      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
-      "score": 8
-    },
-    {
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "pushed_at": "2027-01-01",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "score": 8
-    },
-    {
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "pushed_at": "2027-01-01",
-      "title": "BitterSecurity/Decepticon",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pushed_at": "2027-01-02",
+      "title": "2026 in LLMs: The year of tools in a loop",
       "score": 7
     },
     {
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "pushed_at": "2027-01-01",
-      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/shinyobjectz/raea",
+      "pushed_at": "2027-01-02",
+      "title": "shinyobjectz/raea",
       "score": 7
     },
     {
-      "url": "https://github.com/obra/superpowers",
-      "pushed_at": "2027-01-01",
-      "title": "obra/superpowers",
+      "url": "https://faironce.com/app/promptscrub/",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: PromptScrub – Local browser secret/PII scrubber with 1-click unmask",
       "score": 7
     },
     {
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "pushed_at": "2027-01-01",
-      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/mrdulasolutions/VisionX",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: Vision X",
       "score": 7
     },
     {
-      "url": "https://dev.to/muhammad_rauf_94e46dca55a/california-ab-853-starts-jan-1-2027-c2pa-provenance-open-weight-model-hosting-explained-2bnm",
-      "pushed_at": "2027-01-01",
-      "title": "California AB 853 Starts Jan 1, 2027: C2PA Provenance & Open-Weight Model Hosting Explained",
+      "url": "https://github.com/Water-Run/yaca",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: Yaca–lightweight, portable GUI agent for legacy Windows",
       "score": 7
     },
     {
-      "url": "https://www.practicalecommerce.com/3-approaches-to-ai-inbox-optimization",
-      "pushed_at": "2027-01-01",
-      "title": "3 Approaches to AI Inbox Optimization",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "pushed_at": "2027-01-02",
+      "title": "Agents Don’t Hallucinate",
       "score": 7
     },
     {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=3&sn=56a9f9deb9f3d8dffb973c8c1de6ebe2",
-      "pushed_at": "2027-01-01",
-      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
-      "score": 7
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=2&sn=7e7c8a841b3d4f8d2fbab8c27b1b89e1",
-      "pushed_at": "2027-01-01",
-      "title": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
-      "score": 7
-    },
-    {
-      "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2027-01-01",
-      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-      "score": 7
-    },
-    {
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "pushed_at": "2027-01-01",
-      "title": "Performance Prompts",
-      "score": 7
-    },
-    {
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "pushed_at": "2027-01-01",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "score": 7
-    },
-    {
-      "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
-      "pushed_at": "2027-01-01",
-      "title": "Show HN: ZeroBloc MCP: Offline textures, sprites, audio, vision QA for web games",
-      "score": 7
-    },
-    {
-      "url": "https://cozec.github.io/silentdiff/",
-      "pushed_at": "2027-01-01",
-      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-      "score": 7
-    },
-    {
-      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
-      "pushed_at": "2027-01-01",
-      "title": "The Rundown's 2026 year in review",
+      "url": "https://dev.to/aneeshgdel/why-masking-csv-files-independently-can-break-your-data-28i5",
+      "pushed_at": "2027-01-02",
+      "title": "Why masking CSV files independently can break your data",
       "score": 6
     },
     {
-      "url": "https://github.com/cursor/plugins",
-      "pushed_at": "2027-01-01",
-      "title": "cursor/plugins",
+      "url": "https://dev.to/bananafestdestiny/does-cold-email-work-for-a-new-shopify-app-we-emailed-226-shops-and-three-people-answered-3hn5",
+      "pushed_at": "2027-01-02",
+      "title": "Does cold email work for a new Shopify app? We emailed 226 shops and three people answered",
       "score": 6
     },
     {
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "title": "0x0funky/agent-sprite-forge",
       "score": 6
     },
     {
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "pushed_at": "2027-01-01",
-      "title": "OpenBMB/VoxCPM",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "pushed_at": "2027-01-02",
+      "title": "KeygraphHQ/shannon",
       "score": 6
     },
     {
-      "url": "https://github.com/infiniflow/ragflow",
-      "pushed_at": "2027-01-01",
-      "title": "infiniflow/ragflow",
+      "url": "https://github.com/soxoj/maigret",
+      "pushed_at": "2027-01-02",
+      "title": "soxoj/maigret",
       "score": 6
     },
     {
-      "url": "https://github.com/opendatalab/MinerU",
-      "pushed_at": "2027-01-01",
-      "title": "opendatalab/MinerU",
+      "url": "http://www.geekpark.net/news/376246",
+      "pushed_at": "2027-01-02",
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+      "score": 6
+    },
+    {
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "pushed_at": "2027-01-02",
+      "title": "TRELLIS.3",
+      "score": 6
+    },
+    {
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "pushed_at": "2027-01-02",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/71902",
+      "pushed_at": "2027-01-02",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/cheah505-cyber/AgentCarry",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents",
+      "score": 6
+    },
+    {
+      "url": "https://jigsaw.town",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through",
+      "score": 6
+    },
+    {
+      "url": "https://michaeltesch.com/blog/eigenkleid/",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+      "score": 6
+    },
+    {
+      "url": "https://github.com/Data-Hippo/agent-app-hub",
+      "pushed_at": "2027-01-02",
+      "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
       "score": 6
     },
     {
       "url": "https://github.com/firecrawl/firecrawl",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "title": "firecrawl/firecrawl",
-      "score": 6
-    },
-    {
-      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-      "pushed_at": "2027-01-01",
-      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/agentsindexorg/project-management-mcp-servers-compared-atlassian-linear-notion-mondaycom-todoist-zapier-and-17fe",
-      "pushed_at": "2027-01-01",
-      "title": "Project Management MCP Servers Compared: Atlassian, Linear, Notion, monday.com, Todoist, Zapier and Make",
-      "score": 6
-    },
-    {
-      "url": "https://dev.to/techlab_7968/member-added-model-missing-in-the-client-a-three-field-triage-3je8",
-      "pushed_at": "2027-01-01",
-      "title": "Member Added, Model Missing in the Client: A Three-Field Triage",
-      "score": 6
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "pushed_at": "2027-01-01",
-      "title": "AI is coming up with math that even experts find strange",
-      "score": 6
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "pushed_at": "2027-01-01",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "score": 6
-    },
-    {
-      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2027-01-01",
-      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
-      "score": 6
-    },
-    {
-      "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
-      "pushed_at": "2027-01-01",
-      "title": "荷兰拒绝 AI 眼镜",
-      "score": 6
-    },
-    {
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "pushed_at": "2027-01-01",
-      "title": "Claude Sift Beacon Evidence",
-      "score": 6
-    },
-    {
-      "url": "https://river.ai/river-1-base",
-      "pushed_at": "2027-01-01",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "score": 6
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=51139658",
-      "pushed_at": "2027-01-01",
-      "title": "Show HN: Opus 5.6 My GitHub page is now an open-world game",
-      "score": 6
-    },
-    {
-      "url": "https://axelhj.github.io/site/index.html",
-      "pushed_at": "2027-01-01",
-      "title": "Show HN: Peace-keeping at speed (Vulkan procedural world, C++)",
-      "score": 6
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
-      "pushed_at": "2027-01-01",
-      "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
-      "score": 5
-    },
-    {
-      "url": "https://dev.to/sreejithsureshkumar7sketch/my-2026-archive-building-real-apps-as-a-student-in-chennai-9a1",
-      "pushed_at": "2027-01-01",
-      "title": "My 2026 Archive: Building Real Apps as a Student in Chennai",
-      "score": 5
-    },
-    {
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "pushed_at": "2027-01-01",
-      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-      "score": 5
-    },
-    {
-      "url": "https://zyghost.com/articles/expert-witness.html",
-      "pushed_at": "2027-01-01",
-      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
       "score": 5
     }
   ]

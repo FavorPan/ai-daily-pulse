@@ -1,0 +1,385 @@
+{
+  "date": "2027-01-02",
+  "highlights": [
+    "该指南演示了使用 TypeScript、@modelcontextprotocol/sdk 和 Zod 构建仅读 GitHub 分诊 MCP 服务器，通过硬编码仓库白名单和速率限制防护，仅暴露 list_open_issues 等 4 个工…",
+    "Matt Pocock 开源了其日常使用的 AI 代理工程技能集，支持 Claude Code、Codex、GitHub Copilot 及 Gemini CLI 等主流工具，通过 30 秒安装流程（如执行 `claude plugin i…"
+  ],
+  "items": [
+    {
+      "id": "99867058a72f",
+      "title": "Build a Read-Only GitHub Triage MCP Server in TypeScript",
+      "summary": "该指南演示了使用 TypeScript、@modelcontextprotocol/sdk 和 Zod 构建仅读 GitHub 分诊 MCP 服务器，通过硬编码仓库白名单和速率限制防护，仅暴露 list_open_issues 等 4 个工具以避免全权限令牌带来的提示注入风险，从而消除对 merge_pull_request 等写操作的依赖。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/deepak_bagada_f7dd47d64ee/build-a-read-only-github-triage-mcp-server-in-typescript-1572",
+      "tags": [
+        "MCP",
+        "GitHub",
+        "TypeScript",
+        "Agent开发",
+        "安全最佳实践"
+      ],
+      "why_now": "2026年底Claude Code等主流AI代理普遍强制采用只读MCP边界，安全规范已成落地刚需。",
+      "why_now_en": "",
+      "summary_en": "Build a read-only GitHub triage MCP server in TypeScript using the `@modelcontextprotocol/sdk` and Zod, exposing only four tools (`list_open_issues`, `get_issue_detail`, `get_pr_diff`, `get_pr_checks`) to enforce least-privilege access and mitigate prompt-injection risks from untrusted inputs. The implementation wraps GitHub REST API calls with a hardcoded repository allowlist, strict GET-only enforcement, and explicit checks for `x-ratelimit-remaining` and `retry-after` headers to prevent 403/429 crashes. Structuring the server with a single `src/index.ts` entry point and a lightweight `fetch`-based wrapper in `src/github.ts` avoids heavy dependencies while truncating large diffs to optimize the context window.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "637c99109af3",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock 开源了其日常使用的 AI 代理工程技能集，支持 Claude Code、Codex、GitHub Copilot 及 Gemini CLI 等主流工具，通过 30 秒安装流程（如执行 `claude plugin install` 命令）快速部署。该方案旨在解决 AI 代理常见的意图错位与输出冗长问题，核心能力在于提供 `/grill-me` 等可组合技能，迫使代理在编码前通过深度提问对齐用户需求，且与 GSD 等框架不同，这些技能保持轻量、独立于特定模型，允许用户手动修改以适应不同场景。",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "开源工具",
+        "Agent工作流",
+        "工程实践",
+        "Matt Pocock"
+      ],
+      "why_now": "Matt Pocock刚发布开源AI编程Skills，30秒即可集成，精准解决AI智能体“跑偏”和“啰嗦”痛点。",
+      "why_now_en": "",
+      "summary_en": "Matt Pocock’s open-source `mattpocock/skills` collection provides composable, model-agnostic agent skills designed to fix common AI coding failures by aligning user intent via `/grill-me` commands and reducing agent verbosity. The toolkit supports Claude Code, Codex, GitHub Copilot, Gemini CLI, and others through specific plugin installers or the `npx skills@latest add` CLI for manual file copying, allowing developers to maintain editable local copies of the engineering and productivity workflows.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "a00764589e23",
+      "title": "opendatalab/MinerU",
+      "summary": "",
+      "score": 8,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "tags": [
+        "开源工具",
+        "文档解析",
+        "Agent集成",
+        "MinerU"
+      ],
+      "why_now": "MinerU 4.5 刚发布，核心包瘦身至1.1MB且解析速度提升3倍，是构建文档Agent的免费利器。",
+      "why_now_en": "",
+      "summary_en": "MinerU 4.5 transforms complex documents (PDFs, Office, EPUB, LaTeX) into LLM-ready Markdown and JSON, achieving a 95.71 score on OmniDocBench 1.6 while handling ultra-tall and distorted scans. Its Basic tier outperforms the previous MinerU 2.5 with half the model size (~400 MB) and 2–3× faster GPU parsing speeds, supporting local conversion of Apple iWork and WPS Office files without intermediate PDF conversion. The release also introduces a leaner 1.1 MB core package, multilingual full-text search, and a specific AI Agent Skill for automated document parsing and citation.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "b2abdab2be3d",
+      "title": "4GB of VRAM, a 35B Model, No Quantization: How AmaFloat 0.4 Compresses Weights Losslessly",
+      "summary": "AmaFloat 0.4 利用哈夫曼编码无损压缩权重，将 Qwen4-35B-A3B 模型体积从 113.6 GB 缩减至 76.3 GB（压缩率约 67%），使其能在仅 4 GB 显存的 RTX 3050 笔记本上以约 7 tokens/s 的速度运行，但需配合 MoE 专家按需加载机制并将 76 GB 权重存储于磁盘、16 GB 内存作为基准。该方案与量化不同，保持了数值精确性，实际性能提升更显著于模型体量接近显存上限的场景，例如 Llama-3.1-8B 的解码速度从 5.3 tok/s 跃升至 79.4 tok/s。",
+      "score": 8,
+      "topic": "AI新技术/新模型",
+      "source": "DEV Community",
+      "url": "https://dev.to/euk_ela_a3e7ed01aa3f7314e/4gb-of-vram-a-35b-model-no-quantization-how-amafloat-04-compresses-weights-losslessly-2j9",
+      "tags": [
+        "AmaFloat",
+        "无损压缩",
+        "MoE",
+        "边缘推理",
+        "开源"
+      ],
+      "why_now": "AmaFloat 0.4.1 于1月1日发布，让4GB显存笔记本无损运行35B模型，窗口期短。",
+      "why_now_en": "",
+      "summary_en": "AmaFloat 0.4 losslessly compresses Qwen4-35B-A3B's BF16 weights from 113.6 GB to 76.3 GB—achieving a ~33% memory reduction via Huffman-coded exponents—enabling 4 GB VRAM operation on an RTX 3050 at 7 tok/s when combined with on-demand MoE expert loading. Its compression also boosts speed on near-fit models, such as accelerating Llama-3.1-8B from 5.3 to 79.4 tok/s, though it strictly requires a ~76 GB disk and 16 GB RAM baseline, and end-to-end losslessness at 35B scale remains independently unverified.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "88617c6c6b72",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "summary": "蚂蚁开源的语音模型LLaDA3.0-Live实现了全双工交互，总参数7.9B、激活1.3B，其正常接话、打断暂停、插话续聊三项平均延迟全部低于1秒，在AAIndex全双工对话动态评测中以94.3分拿下开源第一，超越闭源GPT-Realtime（93.9分）。该模型核心采用扩散与自回归双轨并行的自投机解码架构，使每次前向计算生成Token数从1个提升至2.63个，前向计算减少约62%，端到端吞吐量达426.33 TPS，为最强基线Step-Audio2-mini的5.21倍；同时支持9种方言、8种情绪及与桌面智能体Agent-Venus联动的语音操控电脑能力，方言指令遵循成功率58.4%，为GPT-Realtime-2的两倍多。",
+      "score": 8,
+      "topic": "AI新技术/新模型",
+      "source": "量子位（公众号）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036",
+      "tags": [
+        "开源模型",
+        "全双工语音",
+        "蚂蚁集团",
+        "低延迟交互"
+      ],
+      "why_now": "蚂蚁刚开源全双工语音模型LLaDA3.0-Live，延迟破1秒且开源第一。",
+      "why_now_en": "",
+      "summary_en": "Ant Group has open-sourced LLaDA3.0-Live, a 7.9B-parameter dual-farce full-duplex voice model that achieves an average interaction latency of under one second, significantly outpacing competitors like GPT-Live. By integrating a diffusion-driven self-speculative decoding architecture, the model boosts token generation efficiency by 2.63 times while maintaining a top-tier AAIndex full-duplex dialogue score of 94.3. The system supports nine dialects and eight emotional tones, and when paired with the Agent-Venus desktop agent, it enables users to control computer tasks in real-time via voice commands.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "63f784d06acc",
+      "title": "shinyobjectz/raea",
+      "summary": "",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "GitHub Trending",
+      "url": "https://github.com/shinyobjectz/raea",
+      "tags": [
+        "开源项目",
+        "视频生成",
+        "TypeScript",
+        "GPU渲染",
+        "Agent工作流"
+      ],
+      "why_now": "开源渲染引擎刚发布，零门槛让AI在本地GPU快速生成广告视频。",
+      "why_now_en": "",
+      "summary_en": "raea is a free, open-source TypeScript engine that leverages local GPU power to generate videos, motion graphics, and 3D games, enabling AI agents to perform rapid editing tasks—such as rendering 180 frames in 0.8 seconds—without external accounts. It optimizes marketing production by sharing rendered assets across multiple ad variations, reducing the rendering workload from 12,084 to 2,062 frames, and allows users to export final files directly to MP4 or deploy interactive web pages and playable games using Solid and Three.js.",
+      "trend_signal": true,
+      "trend_topic": "开源项目",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "96d76d979076",
+      "title": "Show HN: PromptScrub – Local browser secret/PII scrubber with 1-click unmask",
+      "summary": "",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Show HN",
+      "url": "https://faironce.com/app/promptscrub/",
+      "tags": [
+        "本地隐私",
+        "数据安全",
+        "开源项目",
+        "Show HN"
+      ],
+      "why_now": "缺乏时效性信号。",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": true,
+      "trend_topic": "开源项目",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "1013d9ccf712",
+      "title": "Show HN: Vision X",
+      "summary": "",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/mrdulasolutions/VisionX",
+      "tags": [
+        "VisionX",
+        "AI Coding Agent",
+        "Hardware Integration",
+        "MCP",
+        "Workflow"
+      ],
+      "why_now": "刚上线Show HN，支持多设备接入任意AI编码代理。",
+      "why_now_en": "Meta Ray-Ban and Oakley HSTN support just launched.",
+      "summary_en": "VisionX is an open-source Node.js tool that converts smartphones and smart glasses into real-time vision and audio input for AI coding agents, supporting platforms like Meta Ray-Ban and Claude Code. It operates via a local hub on port 18790 that routes camera frames and voice transcription to integrated LLMs, MCP tools, and CLI agents, using QR code pairing for instant setup. The project includes automated installation scripts and portable agent skills to deploy the workflow within existing coding environments.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "f892aa303bf2",
+      "title": "Show HN: Yaca–lightweight, portable GUI agent for legacy Windows",
+      "summary": "",
+      "score": 7,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "Hacker News Show HN",
+      "url": "https://github.com/Water-Run/yaca",
+      "tags": [
+        "coding-agent",
+        "legacy-windows",
+        "portable",
+        "show-hn",
+        "open-source"
+      ],
+      "why_now": "新发布的yaca专为老旧Windows系统（支持至Win 2000）设计，7.2MB便携单文件填补了低端维护市场空白。",
+      "why_now_en": "A 7.2 MB agent running on Windows 2000 opens a legacy systems market.",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "48c651256a39",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "",
+      "score": 7,
+      "topic": "AI新技术/新模型",
+      "source": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "tags": [
+        "LLM趋势",
+        "Agent",
+        "模型对比",
+        "年度总结"
+      ],
+      "why_now": "刚发布的想象级模型让“脑中有形即可构建”，个体开发者窗口期已至。",
+      "why_now_en": "",
+      "summary_en": "2026 marked the maturation of \"agent-class\" LLMs, with the November 2025 releases of GPT-5.1 and Claude Opus 4.5 establishing the baseline for reliable daily software engineering, followed by June 2026's \"goal-class\" models like Claude Fable 5 that could achieve objectives through brute-force tool loops. The year concluded with the emergence of \"imagination-class\" models, specifically Anthropic's Claude Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 Neon, which possess the capability to build virtually any imaginable software. This technological trajectory enabled a trillion-dollar Anthropic IPO, transformed software development to the point where 95% of code is AI-written, and triggered breakthroughs in mathematics and cryptography while simultaneously flooding the world with new vulnerabilities.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "71794e082557",
+      "title": "Agents Don’t Hallucinate",
+      "summary": "",
+      "score": 7,
+      "topic": "AI 新技术 / 新模型",
+      "source": "Lobsters",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "tags": [
+        "In-context Learning",
+        "Agent",
+        "LLM Capabilities"
+      ],
+      "why_now": "文章发布于2027年1月1日，展示模型已能从未知编译器二进制直接逆向生成文档与代码，当前是构建“零幻觉”Agent工具链的最佳窗口期。",
+      "why_now_en": "New LLM capabilities let agents reverse-engineer novel languages in minutes, unlocking rapid agent tooling builds.",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "ea32220a3b9c",
+      "title": "Why masking CSV files independently can break your data",
+      "summary": "",
+      "score": 6,
+      "topic": "AI工具实操/Agent工作流",
+      "source": "DEV Community",
+      "url": "https://dev.to/aneeshgdel/why-masking-csv-files-independently-can-break-your-data-28i5",
+      "tags": [
+        "数据安全",
+        "开源项目",
+        "浏览器本地计算",
+        "数据脱敏",
+        "Web Workers"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": true,
+      "trend_topic": "开源项目",
+      "trend_source_count": 3,
+      "trend_confidence": "medium"
+    },
+    {
+      "id": "fd4899d7fc4e",
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+      "summary": "马斯克称 Grok 5 几乎每天都在进化，在 Artificial Analysis 智能指数中得分 60，较 Grok 4.7 提升 25 分，表现超过所有公开发布的前沿模型；特斯拉发布 Optimus 第三代人形机器人，可自主完成踢足球、搬沙发等任务，预计明年年底向外部公司交付；美国 FCC 批准英伟达投资的 Starcloud 建设最多 8.8 万颗 AI 算力卫星的太空数据中心，Starcloud 已于 2026 年 8 月完成 2.5 亿美元融资。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/376246",
+      "tags": [
+        "Grok 5",
+        "特斯拉",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "xAI's Grok 5 model has advanced rapidly, achieving a 60-point score on the Artificial Analysis index (up 26 points from Grok 4.7) and reportedly outperforming all public frontier models on SpaceX and Tesla engineering benchmarks. Meanwhile, a security audit revealed that ChatGPT's desktop app was inadvertently uploading local code and API keys to OpenAI servers despite data-collection toggles being off, a bug stemming from a 2026 update that has since been disabled. In the automotive sector, BYD secured the 2026 sales champion title with 4.6058 million units, while Leapo surpassed 1 million global deliveries and NIO delivered 404,451 vehicles.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "40df58faa15b",
+      "title": "TRELLIS.3",
+      "summary": "TRELLIS.3 是一款 38.8 亿参数、无需 VAE 的统一 3D 流匹配模型，通过直接在显式几何上操作，将 3D 网格划分为 16³ 体素块并利用 S³ 单位球上的位移场实现几何生成与编辑。该模型解耦了训练与流程设计，允许智能体在推理时自由组合 2D 条件与 3D 区域操作，相比 TRELLIS.2、Pixal3D 等现有方案，支持在同一权重下完成全物体生成、局部细化及独立部件创建，并在 210 组 2048³ 案例中实现了与现有基线的视觉对齐对比。",
+      "score": 6,
+      "topic": "AI新技术/新模型",
+      "source": "Hacker News Best",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "tags": [
+        "3D生成",
+        "TRELLIS.3",
+        "Agent工作流",
+        "显式几何"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "TRELLIS.3 is a 3.88B-parameter VAE-free sparse Transformer model that generates 3D geometry via explicit surface displacement fields on a 16³ voxel grid, unifying whole-shape creation, local editing, and part generation into a single target-domain problem. By encoding voxel displacements as four-dimensional vectors on the unit sphere 𝕊³ and applying flow matching directly to this field, it supports open surfaces and non-manifold structures without inside-outside labels. This architecture enables agents to compose reusable geometric workflows at inference time, with performance evaluated against baselines like TRELLIS.2, Pixal3D, Hi3D 1.0, and UltraShape across 210 cases of 2048³ resolution.",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    },
+    {
+      "id": "c14e5fe5855e",
+      "title": "Does cold email work for a new Shopify app? We emailed 226 shops and three people answered",
+      "summary": "9月至12月间，团队向226家服装店发送了关于Shopify应用Sizecurve的冷邮件，最终仅3人回复且全部拒绝，未能带来任何安装，实际回复率1.3%介于Smartlead（0.74%）与Hunter（3%）的行业平均水平之间，且3.1%的退信率远高于Smartlead典型的1.54%。尽管AI代理在选店、写信和发送全流程中自动化执行，但对比LeadAce等案例表明，邮件列表的精准度与是否针对真实痛点（如指出网站具体问题）是决定转化与否的关键因素，而使用Resend等禁止冷邮件的服务则存在违规风险。",
+      "score": 6,
+      "topic": "OPC/AI赚钱案例",
+      "source": "DEV Community",
+      "url": "https://dev.to/bananafestdestiny/does-cold-email-work-for-a-new-shopify-app-we-emailed-226-shops-and-three-people-answered-3hn5",
+      "tags": [
+        "AI Agent",
+        "Cold Email",
+        "Shopify App",
+        "一人公司",
+        "失败复盘"
+      ],
+      "why_now": "",
+      "why_now_en": "",
+      "summary_en": "",
+      "trend_signal": false,
+      "trend_topic": "",
+      "trend_source_count": 0,
+      "trend_confidence": ""
+    }
+  ],
+  "directions": [
+    {
+      "name": "RAEA 视频工作流编排器",
+      "name_en": "RAEA Video Workflow Orchestrator",
+      "description": "基于开源 RAEA 引擎，为独立开发者提供可视化的 AI 视频生成工作流配置与批量处理工具。",
+      "description_en": "A visual workflow configuration and batch processing tool for AI video generation based on the open-source RAEA engine, designed for independent developers.",
+      "target_user": "需要批量生成视频的独立开发者、内容创作者及一人公司创始人",
+      "target_user_en": "Independent developers, content creators, and solo founders who need to batch-generate videos",
+      "core_features": [
+        "基于 TypeScript 的低代码工作流编辑器",
+        "GPU 渲染任务的自动调度与监控",
+        "Agent 驱动的动态参数调整与预览"
+      ],
+      "core_features_en": [
+        "Low-code workflow editor based on TypeScript",
+        "Automatic scheduling and monitoring of GPU rendering tasks",
+        "Agent-driven dynamic parameter adjustment and preview"
+      ],
+      "related_trends": [
+        "AI 视频生成",
+        "Agent 工作流",
+        "开源 GPU 渲染"
+      ],
+      "related_trends_en": [
+        "AI Video Generation",
+        "Agent Workflows",
+        "Open-source GPU Rendering"
+      ],
+      "why_now": "RAEA 登上 GitHub Trending 并获得 7/10 的高评分，且在 3 个来源中作为热点开源项目被报道，显示社区对轻量级、基于 TypeScript 的 GPU 视频生成方案有强烈需求。当前 AI 视频生成赛道热度极高，但大多数工具门槛高或成本昂贵，RAEA 的开源属性为独立开发者提供了低成本切入视频内容自动化的机会。",
+      "why_now_en": "RAEA has hit GitHub Trending with a high score of 7/10 and was reported as a hot open-source project in 3 sources, indicating strong community demand for lightweight, TypeScript-based GPU video generation. The AI video generation track is currently extremely hot, but most tools have high barriers or costs. RAEA's open-source nature provides independent developers with a low-cost opportunity to enter video content automation.",
+      "monetization": "SaaS 订阅（基础免费，高级工作流与批量处理收费）+ 定制开发服务费",
+      "monetization_en": "SaaS subscription (basic free, advanced workflows and batch processing paid) + custom development service fees",
+      "difficulty": "medium",
+      "estimated_mvp_days": 14,
+      "source_article": "shinyobjectz/raea",
+      "source_article_url": "https://github.com/shinyobjectz/raea",
+      "source_article_score": 7,
+      "source_article_source": "GitHub Trending"
+    }
+  ]
+}
